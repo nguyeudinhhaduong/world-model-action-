@@ -58,7 +58,9 @@ for name in datasets:
             'seeds_improved': int((difference > 0).sum()),
             'exact_edit_counts_equal': bool((edits == 0).all())}
     output['datasets'][name] = out
-(HERE / 'raw_seed_analysis.json').write_text(json.dumps(output, indent=2, allow_nan=False), encoding='utf-8')
+(HERE / 'raw_seed_analysis.json').write_text(
+    json.dumps(output, indent=2, allow_nan=False), encoding='utf-8', newline='\n'
+)
 for name, result in output['datasets'].items():
     print('\n' + name)
     for pair, row in result['pairs'].items():

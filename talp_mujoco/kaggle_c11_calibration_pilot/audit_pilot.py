@@ -48,7 +48,9 @@ for task in ('hopper-medium', 'hopper-expert'):
                                      'seeds_improved': int((diff > 0).sum()),
                                      'exact_edits_matched': bool(np.array_equal(arrays['calibrated_p10']['edits'], arrays[baseline]['edits']))}
     rows[task] = result
-(HERE/'audit_results.json').write_text(json.dumps({'status': 'passed', 'datasets': rows}, indent=2), encoding='utf-8')
+(HERE/'audit_results.json').write_text(
+    json.dumps({'status': 'passed', 'datasets': rows}, indent=2), encoding='utf-8', newline='\n'
+)
 for name, result in rows.items():
     print('\n'+name)
     for mode, d in result['modes'].items():
