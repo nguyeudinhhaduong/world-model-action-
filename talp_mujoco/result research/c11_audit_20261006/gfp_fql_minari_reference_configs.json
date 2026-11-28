@@ -1,0 +1,221 @@
+{
+  "gfp": [
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_halfcheetah_expert_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "target_agg": "actor",
+      "guidance_agg": "actor",
+      "alpha": "3",
+      "eta_temperature": "0.01"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_halfcheetah_medium_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "target_agg": "actor",
+      "guidance_agg": "actor",
+      "alpha": "0.1",
+      "eta_temperature": "0.001"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_halfcheetah_simple_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "target_agg": "actor",
+      "guidance_agg": "actor",
+      "alpha": "0.03",
+      "eta_temperature": "1e-06"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_hopper_expert_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "target_agg": "actor",
+      "guidance_agg": "actor",
+      "alpha": "3",
+      "eta_temperature": "0.01"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_hopper_medium_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "target_agg": "actor",
+      "guidance_agg": "actor",
+      "alpha": "3",
+      "eta_temperature": "0.001"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_hopper_simple_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "target_agg": "actor",
+      "guidance_agg": "actor",
+      "alpha": "3",
+      "eta_temperature": "0.001"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_walker2d_expert_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "target_agg": "actor",
+      "guidance_agg": "actor",
+      "alpha": "3",
+      "eta_temperature": "0.001"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_walker2d_medium_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "target_agg": "actor",
+      "guidance_agg": "actor",
+      "alpha": "0.3",
+      "eta_temperature": "0.01"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_walker2d_simple_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "target_agg": "actor",
+      "guidance_agg": "actor",
+      "alpha": "3",
+      "eta_temperature": "0.1"
+    }
+  ],
+  "fql": [
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_halfcheetah_expert_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "alpha": "1000"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_halfcheetah_medium_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "alpha": "100"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_halfcheetah_simple_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "alpha": "100"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_hopper_expert_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "alpha": "1000"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_hopper_medium_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "alpha": "300"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_hopper_simple_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "alpha": "300"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_walker2d_expert_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "alpha": "300"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_walker2d_medium_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "alpha": "300"
+    },
+    {
+      "benchmark": "Minari",
+      "env_name": "mujoco_walker2d_simple_v0",
+      "offline_steps": "1000000",
+      "batch_size": "1024",
+      "discount": "0.99",
+      "flow_steps": "10",
+      "q_agg": "mean",
+      "alpha": "1000"
+    }
+  ],
+  "commit": "1abbd5f0e287caf9bda70e7bc655d0a499ac8401",
+  "source": "GFP official repository Minari port; original FQL experiments are a separate protocol",
+  "evaluations": {
+    "training_seeds": 8,
+    "episodes_per_seed": 100,
+    "checkpoint": "last",
+    "is_final": true
+  }
+}

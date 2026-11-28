@@ -1,0 +1,244 @@
+--- talp_c11_v5_before_data_fix.py
++++ code/talp_c11_kaggle.py
+@@ -19,7 +19,7 @@
+ import json
+ import math
+ import os
+-from pathlib import Path
++from pathlib import Path, PurePosixPath
+ import platform
+ import shutil
+ import subprocess
+@@ -27,8 +27,9 @@
+ import time
+ import traceback
+ import types
+-
+-VERSION = "talp-c11-standalone-20261006-v5-audited"
++import zipfile
++
++VERSION = "talp-c11-standalone-20261006-v6-data-discovery"
+ ON_KAGGLE = Path("/kaggle/working").is_dir()
+ 
+ # Toàn bộ setting người dùng nằm ở đây. Full = job GPU thực; pilot/smoke cho CPU.
+@@ -54,9 +55,11 @@
+     "auto_install": ON_KAGGLE, "requirements": {"gymnasium": "1.2.3", "mujoco": "3.2.3", "h5py": "3.15.1"},
+     "windows_no_wmi": sys.platform == "win32",
+     "data_root": None,
+-    "data_search": ["/kaggle/input", "data_minari", "../data_minari", "talp_mujoco/data_minari", "minari_mujoco10"],
++    "data_search": ["/kaggle/input", "/kaggle/working/minari_mujoco10", "/kaggle/working/minari_mujoco10.zip",
++                    "data_minari", "../data_minari", "talp_mujoco/data_minari", "minari_mujoco10", "minari_mujoco10.zip"],
++    "auto_extract_zip": True,
+     "resume_search": ["/kaggle/input"], "warmstart_dir": None,
+-    "out_dir": "/kaggle/working/talp_c11" if ON_KAGGLE else "talp_c11_out",
++    "out_dir": "/kaggle/working/talp_c11_v6" if ON_KAGGLE else "talp_c11_v6_out",
+     "sampler_salt_offset": 0,
+     "save_checkpoints": True,
+ }
+@@ -101,6 +104,8 @@
+         raise ValueError(f"Unknown profile {profile}")
+     cfg = deep_merge(deep_merge(deep_merge(CFG, PROFILES[profile]), supplied), explicit)
+     cfg["profile"] = profile
++    if type(cfg['auto_extract_zip']) is not bool:
++        raise ValueError('auto_extract_zip must be boolean')
+     if cfg["critic_variant"] not in VALID_VARIANTS or cfg["anchor"] not in ("head0", "ensemble"):
+         raise ValueError("Invalid critic variant/anchor")
+     if cfg["job"] not in ("train", "foundation", "evaluate") or cfg["value_mode"] != "task_fqe":
+@@ -687,7 +692,7 @@
+ 
+ 
+ def run_signature(cfg, D):
+-    operational = {'out_dir', 'data_root', 'data_search', 'resume_search', 'warmstart_dir',
++    operational = {'out_dir', 'data_root', 'data_search', 'auto_extract_zip', 'resume_search', 'warmstart_dir',
+                    'auto_install', 'windows_no_wmi', 'threads', 'device', 'time_budget_h',
+                    'log_every', 'checkpoint_every', 'save_checkpoints', 'preflight'}
+     alg = {k: v for k, v in cfg.items() if k not in operational}
+@@ -1069,36 +1074,140 @@
+     return result
+ 
+ 
++def extract_corpus_zip(path, names, cache):
++    """Stream only requested HDF5/metadata pairs into canonical, content-bound paths."""
++    outputs = {}
++    with zipfile.ZipFile(path) as archive:
++        members = {name: {f: [] for f in ('main_data.hdf5', 'metadata.json')} for name in names}
++        for info in archive.infolist():
++            filename = info.filename.replace('\\', '/')
++            for name in names:
++                for field in members[name]:
++                    suffix = DATASETS[name]+'/data/'+field
++                    if filename == suffix or filename.endswith('/'+suffix):
++                        parts = PurePosixPath(filename)
++                        if parts.is_absolute() or '..' in parts.parts or ':' in parts.parts[0]:
++                            raise ValueError(f'Invalid corpus member path in {path}: {info.filename}')
++                        if info.is_dir() or (info.external_attr >> 16) & 0o170000 == 0o120000:
++                            raise ValueError(f'Corpus member must be a regular file: {info.filename}')
++                        members[name][field].append(info)
++        selected = {name: fields for name, fields in members.items() if any(fields.values())}
++        if not selected:
++            return outputs
++        for name, fields in selected.items():
++            if any(len(infos) > 1 for infos in fields.values()):
++                raise ValueError(f'Ambiguous corpus for {name} inside {path}; attach one corpus copy')
++            if any(not infos for infos in fields.values()):
++                raise FileNotFoundError(f'Incomplete corpus ZIP {path}: {name} needs main_data.hdf5 and metadata.json')
++            data_parent = PurePosixPath(fields['main_data.hdf5'][0].filename.replace('\\', '/')).parent
++            meta_parent = PurePosixPath(fields['metadata.json'][0].filename.replace('\\', '/')).parent
++            if data_parent != meta_parent:
++                raise ValueError(f'Mismatched HDF5/metadata directories in {path}: {name}')
++            metadata = json.loads(archive.read(fields['metadata.json'][0]).decode('utf-8-sig'))
++            if metadata.get('dataset_id', DATASETS[name]) != DATASETS[name]:
++                raise ValueError(f'ZIP metadata dataset_id mismatch: {path}/{name}')
++        digest = file_hash(path)
++        cache = Path(cache).resolve()
++        for name, fields in selected.items():
++            folder = directory(cache/digest, name)
++            folder.mkdir(parents=True, exist_ok=True)
++            if not folder.resolve().is_relative_to(cache):
++                raise ValueError(f'Cache path escapes extraction directory: {folder}')
++            marker = folder/'extraction.json'
++            previous = json.loads(marker.read_text(encoding='utf-8')) if marker.is_file() else {}
++            saved = previous.get('files', {}) if previous.get('archive_sha256') == digest else {}
++            for field, infos in fields.items():
++                info, dst = infos[0], folder/field
++                known = saved.get(field, {})
++                if dst.is_file() and dst.stat().st_size == info.file_size and known.get('sha256') == file_hash(dst):
++                    continue
++                if shutil.disk_usage(folder).free < info.file_size:
++                    raise OSError(f'Not enough disk space to extract {name}/{field}: need {info.file_size/2**30:.2f} GiB')
++                tmp = dst.with_suffix(dst.suffix+'.extracting')
++                log(f'Extracting {name}/{field} from {path} ({info.file_size/2**20:.1f} MiB)')
++                try:
++                    checksum = hashlib.sha256()
++                    with archive.open(info) as stream, tmp.open('wb') as output:
++                        for block in iter(lambda: stream.read(4*1024*1024), b''):
++                            output.write(block)
++                            checksum.update(block)
++                    if tmp.stat().st_size != info.file_size:
++                        raise ValueError(f'Incomplete ZIP extraction: {path}/{info.filename}')
++                    os.replace(tmp, dst)
++                except Exception:
++                    tmp.unlink(missing_ok=True)
++                    raise
++                saved[field] = {'bytes': info.file_size, 'sha256': checksum.hexdigest(), 'member': info.filename}
++                atomic_json(marker, {'archive': str(Path(path).resolve()), 'archive_sha256': digest, 'files': saved})
++            outputs[name] = folder
++    return outputs
++
++
+ def discover_data(cfg, out):
+-    if cfg['data_root']:
+-        root = Path(cfg['data_root']).expanduser().resolve()
+-        for name in cfg['datasets']:
+-            for filename in ('main_data.hdf5', 'metadata.json'):
+-                if not (directory(root, name)/filename).is_file():
+-                    raise FileNotFoundError(f'Missing {directory(root, name)/filename}')
+-        return root
++    # Explicit data_root restricts discovery to that folder/archive; it never falls back silently.
++    searches = [cfg['data_root']] if cfg['data_root'] else cfg['data_search']
++    found = {name: [] for name in cfg['datasets']}
++    by_id = {DATASETS[name]: name for name in cfg['datasets']}
++    inputs, archives, available, incomplete = {}, set(), set(), []
++    for search in searches:
++        base = Path(search).expanduser().resolve()
++        inputs[str(base)] = sorted(p.name for p in base.iterdir())[:24] if base.is_dir() else ('file' if base.is_file() else 'missing')
++        if base.is_file() and base.suffix.lower() == '.zip':
++            archives.add(base)
++            continue
++        if not base.is_dir():
++            continue
++        archives.update(p.resolve() for pattern in ('*.zip', '*.ZIP') for p in base.rglob(pattern))
++        for data in base.rglob('main_data.hdf5'):
++            folder = data.parent
++            metadata_file = folder/'metadata.json'
++            if not metadata_file.is_file():
++                incomplete.append(str(folder))
++                continue
++            metadata = json.loads(metadata_file.read_text(encoding='utf-8-sig'))
++            inferred = next((dsid for dsid in DATASETS.values() if folder.as_posix().endswith('/'+dsid+'/data')), None)
++            dsid = metadata.get('dataset_id', inferred)
++            if dsid:
++                available.add(dsid)
++            if inferred in by_id and dsid != inferred:
++                raise ValueError(f'Metadata dataset_id does not match corpus path: {folder}')
++            if dsid in by_id:
++                found[by_id[dsid]].append(folder.resolve())
++    # Prefer extracted input pairs. ZIP is a fallback for datasets with no extracted input.
++    missing = [name for name, folders in found.items() if not folders]
++    if missing and cfg['auto_extract_zip']:
++        for archive in sorted(archives):
++            try:
++                extracted = extract_corpus_zip(archive, missing, Path(out)/'dataset_cache')
++            except zipfile.BadZipFile as exc:
++                raise ValueError(f'Unreadable/corrupt ZIP: {archive}') from exc
++            for name, folder in extracted.items():
++                found[name].append(folder)
++                available.add(DATASETS[name])
++    missing = [name for name, folders in found.items() if not folders]
++    report = {'searched_inputs': inputs, 'archives': [str(p) for p in sorted(archives)],
++              'available_dataset_ids': sorted(available), 'missing_datasets': missing,
++              'incomplete_sources': incomplete, 'sources': {name: [str(p) for p in sorted(set(folders))] for name, folders in found.items()},
++              'preference': 'extracted pairs first; ZIP fallback; no dataset selection changes'}
++    atomic_json(Path(out)/'data_discovery.json', report)
++    if missing:
++        input_details = '\n'.join(f'  {path}: {listing}' for path, listing in inputs.items())
++        raise FileNotFoundError(
++            f'Missing Minari datasets: {missing}. No training started.\n'
++            f'Searched inputs:\n{input_details}\n'
++            f'Available dataset IDs: {sorted(available)}; ZIP files: {[str(p) for p in sorted(archives)]}.\n'
++            'Kaggle: Add Input the Minari10 corpus (minari_mujoco10.zip or extracted data), then rerun. '
++            'Source .py files do not include the corpus. Set CFG[data_root] to its folder/ZIP if needed. '
++            'ZIP support requires CFG[auto_extract_zip]=True; inspect data_discovery.json for details.')
+     root = Path(out)/'dataset_links'
+-    for name in cfg['datasets']:
+-        rel = Path(DATASETS[name])/'data'/'main_data.hdf5'
+-        found = []
+-        for search in cfg['data_search']:
+-            base = Path(search).expanduser()
+-            if not base.is_dir():
+-                continue
+-            direct = base/rel
+-            if direct.is_file():
+-                found.append(direct.resolve())
+-            else:
+-                found.extend(p.resolve() for p in base.rglob('main_data.hdf5') if p.as_posix().endswith(rel.as_posix()))
+-        found = sorted(set(found))
+-        if not found:
+-            raise FileNotFoundError(f'{name}: attach/extract Minari10 dataset, then edit CFG[data_root/data_search]')
+-        if len(found) > 1 and len({(file_hash(p), file_hash(p.parent/'metadata.json')) for p in found}) > 1:
++    for name, folders in found.items():
++        folders = sorted(set(folders))
++        if len(folders) > 1 and len({(file_hash(p/'main_data.hdf5'), file_hash(p/'metadata.json')) for p in folders}) > 1:
+             raise ValueError(f'Ambiguous corpus for {name}; set data_root explicitly')
+         target = directory(root, name)
+         target.mkdir(parents=True, exist_ok=True)
+         for filename in ('main_data.hdf5', 'metadata.json'):
+-            src, dst = found[0].parent/filename, target/filename
++            src, dst = folders[0]/filename, target/filename
+             if dst.exists():
+                 if file_hash(src) != file_hash(dst):
+                     raise ValueError(f'Existing data link differs: {dst}')
+@@ -1107,6 +1216,7 @@
+                     dst.symlink_to(src)
+                 except OSError:
+                     shutil.copy2(src, dst)
++        log(f'Data {name}: {folders[0]}')
+     return root.resolve()
+ 
+ 
+@@ -1166,7 +1276,14 @@
+                 'status': 'running', 'claim_status': 'exploratory; SOTA not tested', 'datasets': {}}
+     atomic_json(out/'manifest.json', manifest)
+     log(f'{VERSION} {cfg["profile"]} {cfg["job"]} {cfg["critic_variant"]} device={dev}; argv ignored')
+-    root = discover_data(cfg, out)
++    try:
++        root = discover_data(cfg, out)
++    except Exception as exc:
++        manifest.update(status='failed', stage='data_discovery', error=str(exc), seconds=time.monotonic()-_RUN_START)
++        atomic_json(out/'manifest.json', manifest)
++        atomic_json(out/'startup_error.json', {'stage': 'data_discovery', 'error': traceback.format_exc(), 'config': cfg})
++        log(str(exc))
++        raise
+     failures = []
+     for name in cfg['datasets']:
+         if not time_remaining(cfg):

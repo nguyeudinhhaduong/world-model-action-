@@ -1,0 +1,993 @@
+{
+  "exploratory": true,
+  "statistics": [
+    {
+      "dataset": "ant-medium",
+      "mode": "bc1",
+      "raw_mean": 1914.4988196722697,
+      "delta_norm": -10.906714537608266,
+      "ci_low": -24.404130257224523,
+      "ci_high": 2.275918437857181,
+      "actual_edits": 0,
+      "live_steps": 8963,
+      "edit_percent": 0.0,
+      "seconds": 2.201380729675293
+    },
+    {
+      "dataset": "ant-medium",
+      "mode": "task",
+      "raw_mean": 2373.1588861223104,
+      "delta_norm": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "actual_edits": 0,
+      "live_steps": 12529,
+      "edit_percent": 0.0,
+      "seconds": 3.024068832397461
+    },
+    {
+      "dataset": "ant-medium",
+      "mode": "guard_p10",
+      "raw_mean": 2021.1614351827582,
+      "delta_norm": -8.370329130848027,
+      "ci_low": -14.378706849311834,
+      "ci_high": 2.0030273020448255,
+      "actual_edits": 745,
+      "live_steps": 8392,
+      "edit_percent": 8.877502383222117,
+      "seconds": 7.755603551864624
+    },
+    {
+      "dataset": "ant-medium",
+      "mode": "one_min_p10",
+      "raw_mean": 2549.153000488965,
+      "delta_norm": 4.185054915622067,
+      "ci_low": -11.543560486789447,
+      "ci_high": 18.042620252701465,
+      "actual_edits": 660,
+      "live_steps": 10336,
+      "edit_percent": 6.385448916408668,
+      "seconds": 8.39591360092163
+    },
+    {
+      "dataset": "ant-medium",
+      "mode": "deep_min_p10",
+      "raw_mean": 2718.6243932680923,
+      "delta_norm": 8.215002666772452,
+      "ci_low": -23.581038212522888,
+      "ci_high": 26.413603697127616,
+      "actual_edits": 241,
+      "live_steps": 12247,
+      "edit_percent": 1.9678288560463788,
+      "seconds": 8.758021354675293
+    },
+    {
+      "dataset": "ant-medium",
+      "mode": "horizon_min_p10",
+      "raw_mean": 3191.402137165291,
+      "delta_norm": 19.457428745701403,
+      "ci_low": 12.761044427662368,
+      "ci_high": 30.129844581830252,
+      "actual_edits": 48,
+      "live_steps": 14083,
+      "edit_percent": 0.3408364695022367,
+      "seconds": 9.381738901138306
+    },
+    {
+      "dataset": "ant-medium",
+      "mode": "defect_p10",
+      "raw_mean": 2796.1111446477203,
+      "delta_norm": 10.057600136147473,
+      "ci_low": -0.09209760317547998,
+      "ci_high": 17.933614107988106,
+      "actual_edits": 27,
+      "live_steps": 12799,
+      "edit_percent": 0.21095398077974842,
+      "seconds": 9.617233991622925
+    },
+    {
+      "dataset": "ant-medium",
+      "mode": "random_replay",
+      "raw_mean": 2426.1331244956914,
+      "delta_norm": 1.2597017661850716,
+      "ci_low": -5.6103760979384845,
+      "ci_high": 9.371746691448292,
+      "actual_edits": 25,
+      "live_steps": 11293,
+      "edit_percent": 0.2213760736739573,
+      "seconds": 2.6925179958343506
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "mode": "bc1",
+      "raw_mean": 80.78270869098554,
+      "delta_norm": 0.09085321632466398,
+      "ci_low": -0.1935056824739547,
+      "ci_high": 0.5763649805075018,
+      "actual_edits": 0,
+      "live_steps": 18000,
+      "edit_percent": 0.0,
+      "seconds": 1.2091798782348633
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "mode": "task",
+      "raw_mean": 69.5031192997223,
+      "delta_norm": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "actual_edits": 0,
+      "live_steps": 18000,
+      "edit_percent": 0.0,
+      "seconds": 1.1892943382263184
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "mode": "guard_p10",
+      "raw_mean": 49.25655256496387,
+      "delta_norm": -0.16307913733185497,
+      "ci_low": -0.4183710819322161,
+      "ci_high": -0.0051077991757792,
+      "actual_edits": 1581,
+      "live_steps": 18000,
+      "edit_percent": 8.783333333333333,
+      "seconds": 6.001591205596924
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "mode": "one_min_p10",
+      "raw_mean": 38.065923313114865,
+      "delta_norm": -0.2532158103046187,
+      "ci_low": -0.31537248763596504,
+      "ci_high": -0.17233071500642294,
+      "actual_edits": 1266,
+      "live_steps": 18000,
+      "edit_percent": 7.033333333333333,
+      "seconds": 6.2698023319244385
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "mode": "deep_min_p10",
+      "raw_mean": 71.4469865575695,
+      "delta_norm": 0.015657182753515613,
+      "ci_low": -0.40880655291032064,
+      "ci_high": 0.7498455120020754,
+      "actual_edits": 644,
+      "live_steps": 18000,
+      "edit_percent": 3.577777777777778,
+      "seconds": 6.195391654968262
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "mode": "horizon_min_p10",
+      "raw_mean": 60.54528948197773,
+      "delta_norm": -0.07215224083080975,
+      "ci_low": -0.22537166865270072,
+      "ci_high": 0.0050105293714751056,
+      "actual_edits": 285,
+      "live_steps": 18000,
+      "edit_percent": 1.5833333333333333,
+      "seconds": 5.923560857772827
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "mode": "defect_p10",
+      "raw_mean": 64.6645379913658,
+      "delta_norm": -0.038973109664176823,
+      "ci_low": -0.1165770486007655,
+      "ci_high": 0.0,
+      "actual_edits": 7,
+      "live_steps": 18000,
+      "edit_percent": 0.03888888888888889,
+      "seconds": 5.83465051651001
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "mode": "random_replay",
+      "raw_mean": 102.04043877957199,
+      "delta_norm": 0.26207692698611795,
+      "ci_low": 0.0,
+      "ci_high": 0.7861524381562032,
+      "actual_edits": 7,
+      "live_steps": 18000,
+      "edit_percent": 0.03888888888888889,
+      "seconds": 1.1053316593170166
+    },
+    {
+      "dataset": "hopper-medium",
+      "mode": "bc1",
+      "raw_mean": 2056.967553415279,
+      "delta_norm": 28.14564800041667,
+      "ci_low": 9.711222891670635,
+      "ci_high": 64.24865632976903,
+      "actual_edits": 0,
+      "live_steps": 10358,
+      "edit_percent": 0.0,
+      "seconds": 1.360327959060669
+    },
+    {
+      "dataset": "hopper-medium",
+      "mode": "task",
+      "raw_mean": 1140.947088530932,
+      "delta_norm": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "actual_edits": 0,
+      "live_steps": 5556,
+      "edit_percent": 0.0,
+      "seconds": 0.6396420001983643
+    },
+    {
+      "dataset": "hopper-medium",
+      "mode": "guard_p10",
+      "raw_mean": 1130.7573503260132,
+      "delta_norm": -0.3130899316406059,
+      "ci_low": -2.9278233878611135,
+      "ci_high": 4.312385395973833,
+      "actual_edits": 467,
+      "live_steps": 5517,
+      "edit_percent": 8.464745332608302,
+      "seconds": 2.687852621078491
+    },
+    {
+      "dataset": "hopper-medium",
+      "mode": "one_min_p10",
+      "raw_mean": 1118.9163045799262,
+      "delta_norm": -0.6769179445532622,
+      "ci_low": -3.3534448232548146,
+      "ci_high": 4.01470435209777,
+      "actual_edits": 447,
+      "live_steps": 5472,
+      "edit_percent": 8.168859649122806,
+      "seconds": 2.6284236907958984
+    },
+    {
+      "dataset": "hopper-medium",
+      "mode": "deep_min_p10",
+      "raw_mean": 1203.4608232663265,
+      "delta_norm": 1.920797231616425,
+      "ci_low": -1.49649179378228,
+      "ci_high": 5.565522120757805,
+      "actual_edits": 446,
+      "live_steps": 5839,
+      "edit_percent": 7.638294228463778,
+      "seconds": 3.5698699951171875
+    },
+    {
+      "dataset": "hopper-medium",
+      "mode": "horizon_min_p10",
+      "raw_mean": 1076.3465278989668,
+      "delta_norm": -1.9849170513962466,
+      "ci_low": -6.3768815870297395,
+      "ci_high": 0.547359835507256,
+      "actual_edits": 334,
+      "live_steps": 5315,
+      "edit_percent": 6.284101599247413,
+      "seconds": 2.3858726024627686
+    },
+    {
+      "dataset": "hopper-medium",
+      "mode": "defect_p10",
+      "raw_mean": 1074.2642254104564,
+      "delta_norm": -2.048897884924252,
+      "ci_low": -6.567499092003772,
+      "ci_high": 0.2860229032702602,
+      "actual_edits": 286,
+      "live_steps": 5309,
+      "edit_percent": 5.387078545865512,
+      "seconds": 2.6677494049072266
+    },
+    {
+      "dataset": "hopper-medium",
+      "mode": "random_replay",
+      "raw_mean": 1114.7736201521088,
+      "delta_norm": -0.804206080737941,
+      "ci_low": -2.0024346961425192,
+      "ci_high": 1.0527035304034758,
+      "actual_edits": 259,
+      "live_steps": 5469,
+      "edit_percent": 4.735783507039678,
+      "seconds": 0.5958988666534424
+    },
+    {
+      "dataset": "walker2d-medium",
+      "mode": "bc1",
+      "raw_mean": 1100.0166763216992,
+      "delta_norm": -2.0687057268525173,
+      "ci_low": -17.6194339876202,
+      "ci_high": 20.060287691314944,
+      "actual_edits": 0,
+      "live_steps": 4494,
+      "edit_percent": 0.0,
+      "seconds": 0.6416442394256592
+    },
+    {
+      "dataset": "walker2d-medium",
+      "mode": "task",
+      "raw_mean": 1194.9841500341604,
+      "delta_norm": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "actual_edits": 0,
+      "live_steps": 4757,
+      "edit_percent": 0.0,
+      "seconds": 0.7018630504608154
+    },
+    {
+      "dataset": "walker2d-medium",
+      "mode": "guard_p10",
+      "raw_mean": 1926.9060846594002,
+      "delta_norm": 15.943680910715102,
+      "ci_low": -7.032486970442863,
+      "ci_high": 41.558078058236894,
+      "actual_edits": 597,
+      "live_steps": 6784,
+      "edit_percent": 8.800117924528301,
+      "seconds": 6.719633102416992
+    },
+    {
+      "dataset": "walker2d-medium",
+      "mode": "one_min_p10",
+      "raw_mean": 1844.9908272509695,
+      "delta_norm": 14.159295631282497,
+      "ci_low": -6.903223216116742,
+      "ci_high": 34.65085348356558,
+      "actual_edits": 530,
+      "live_steps": 6583,
+      "edit_percent": 8.051040559015647,
+      "seconds": 6.010022163391113
+    },
+    {
+      "dataset": "walker2d-medium",
+      "mode": "deep_min_p10",
+      "raw_mean": 2363.660620935441,
+      "delta_norm": 25.457639480979832,
+      "ci_low": 18.59409242608034,
+      "ci_high": 34.985496636544916,
+      "actual_edits": 573,
+      "live_steps": 8064,
+      "edit_percent": 7.105654761904762,
+      "seconds": 5.96539044380188
+    },
+    {
+      "dataset": "walker2d-medium",
+      "mode": "horizon_min_p10",
+      "raw_mean": 2859.635972520884,
+      "delta_norm": 36.26162330926468,
+      "ci_low": 25.443981301394427,
+      "ci_high": 43.26876183195795,
+      "actual_edits": 525,
+      "live_steps": 9475,
+      "edit_percent": 5.54089709762533,
+      "seconds": 5.780841827392578
+    },
+    {
+      "dataset": "walker2d-medium",
+      "mode": "defect_p10",
+      "raw_mean": 2207.7770113912125,
+      "delta_norm": 22.0619788070635,
+      "ci_low": -0.38976241940670064,
+      "ci_high": 56.62661129893903,
+      "actual_edits": 319,
+      "live_steps": 7597,
+      "edit_percent": 4.199025931288666,
+      "seconds": 5.7794225215911865
+    },
+    {
+      "dataset": "walker2d-medium",
+      "mode": "random_replay",
+      "raw_mean": 1618.5688223904458,
+      "delta_norm": 9.22707536859974,
+      "ci_low": -1.4684947233015944,
+      "ci_high": 15.176011045115692,
+      "actual_edits": 191,
+      "live_steps": 5982,
+      "edit_percent": 3.192912069541959,
+      "seconds": 0.9692676067352295
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "dataset": "ant-medium",
+      "primary": "defect_p10",
+      "control": "bc1",
+      "delta_norm": 20.96431467375574,
+      "ci_low": 10.05536546577261,
+      "ci_high": 42.337744365212636,
+      "seed_deltas": [
+        10.499834190281979,
+        10.05536546577261,
+        42.337744365212636
+      ]
+    },
+    {
+      "dataset": "ant-medium",
+      "primary": "defect_p10",
+      "control": "task",
+      "delta_norm": 10.057600136147473,
+      "ci_low": -0.09209760317547998,
+      "ci_high": 17.933614107988106,
+      "seed_deltas": [
+        -0.09209760317547998,
+        12.33128390362979,
+        17.933614107988106
+      ]
+    },
+    {
+      "dataset": "ant-medium",
+      "primary": "defect_p10",
+      "control": "guard_p10",
+      "delta_norm": 18.427929266995502,
+      "ci_low": -2.0951249052203047,
+      "ci_high": 30.668921953265183,
+      "seed_deltas": [
+        -2.0951249052203047,
+        26.70999075294162,
+        30.668921953265183
+      ]
+    },
+    {
+      "dataset": "ant-medium",
+      "primary": "defect_p10",
+      "control": "one_min_p10",
+      "delta_norm": 5.872545220525407,
+      "ci_low": -18.134717855876946,
+      "ci_high": 23.87484439041924,
+      "seed_deltas": [
+        -18.134717855876946,
+        23.87484439041924,
+        11.87750912703393
+      ]
+    },
+    {
+      "dataset": "ant-medium",
+      "primary": "defect_p10",
+      "control": "deep_min_p10",
+      "delta_norm": 1.8425974693750196,
+      "ci_low": -21.90454011888811,
+      "ci_high": 41.514652320511,
+      "seed_deltas": [
+        -21.90454011888811,
+        -14.082319793497826,
+        41.514652320511
+      ]
+    },
+    {
+      "dataset": "ant-medium",
+      "primary": "defect_p10",
+      "control": "horizon_min_p10",
+      "delta_norm": -9.399828609553929,
+      "ci_low": -15.573494830787064,
+      "ci_high": -0.4297605240325784,
+      "seed_deltas": [
+        -15.573494830787064,
+        -0.4297605240325784,
+        -12.19623047384214
+      ]
+    },
+    {
+      "dataset": "ant-medium",
+      "primary": "defect_p10",
+      "control": "defect_p10",
+      "delta_norm": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "seed_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dataset": "ant-medium",
+      "primary": "defect_p10",
+      "control": "random_replay",
+      "delta_norm": 8.797898369962402,
+      "ci_low": -0.10983230822088667,
+      "ci_high": 17.941660001568277,
+      "seed_deltas": [
+        -0.10983230822088667,
+        17.941660001568277,
+        8.561867416539814
+      ]
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "primary": "defect_p10",
+      "control": "bc1",
+      "delta_norm": -0.12982632598884083,
+      "ci_low": -0.6929420291082674,
+      "ci_high": 0.1931634020821897,
+      "seed_deltas": [
+        -0.6929420291082674,
+        0.1931634020821897,
+        0.11029964905955521
+      ]
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "primary": "defect_p10",
+      "control": "task",
+      "delta_norm": -0.038973109664176823,
+      "ci_low": -0.1165770486007655,
+      "ci_high": 0.0,
+      "seed_deltas": [
+        -0.1165770486007655,
+        -0.0003422803917649817,
+        0.0
+      ]
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "primary": "defect_p10",
+      "control": "guard_p10",
+      "delta_norm": 0.12410602766767816,
+      "ci_low": -0.05081851771319584,
+      "ci_high": 0.4183710819322161,
+      "seed_deltas": [
+        -0.05081851771319584,
+        0.004765518784014218,
+        0.4183710819322161
+      ]
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "primary": "defect_p10",
+      "control": "one_min_p10",
+      "delta_norm": 0.21424270064044185,
+      "ci_low": 0.05575366640565744,
+      "ci_high": 0.31537248763596504,
+      "seed_deltas": [
+        0.05575366640565744,
+        0.27160194787970315,
+        0.31537248763596504
+      ]
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "primary": "defect_p10",
+      "control": "deep_min_p10",
+      "delta_norm": -0.05463029241769246,
+      "ci_low": -0.866422560602841,
+      "ci_high": 0.40880655291032064,
+      "seed_deltas": [
+        -0.866422560602841,
+        0.2937251304394429,
+        0.40880655291032064
+      ]
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "primary": "defect_p10",
+      "control": "horizon_min_p10",
+      "delta_norm": 0.03317913116663294,
+      "ci_low": -0.0050105293714751056,
+      "ci_high": 0.10879462005193528,
+      "seed_deltas": [
+        0.10879462005193528,
+        -0.004246697180561365,
+        -0.0050105293714751056
+      ]
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "primary": "defect_p10",
+      "control": "defect_p10",
+      "delta_norm": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "seed_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "primary": "defect_p10",
+      "control": "random_replay",
+      "delta_norm": -0.30105003665029473,
+      "ci_low": -0.9027294867569685,
+      "ci_high": 0.0,
+      "seed_deltas": [
+        -0.9027294867569685,
+        -0.00042062319391561546,
+        0.0
+      ]
+    },
+    {
+      "dataset": "hopper-medium",
+      "primary": "defect_p10",
+      "control": "bc1",
+      "delta_norm": -30.194545885340926,
+      "ci_low": -63.96263342649877,
+      "ci_high": -10.342282245849589,
+      "seed_deltas": [
+        -16.27872198367441,
+        -63.96263342649877,
+        -10.342282245849589
+      ]
+    },
+    {
+      "dataset": "hopper-medium",
+      "primary": "defect_p10",
+      "control": "task",
+      "delta_norm": -2.048897884924252,
+      "ci_low": -6.567499092003772,
+      "ci_high": 0.2860229032702602,
+      "seed_deltas": [
+        -6.567499092003772,
+        0.2860229032702602,
+        0.13478253396075626
+      ]
+    },
+    {
+      "dataset": "hopper-medium",
+      "primary": "defect_p10",
+      "control": "guard_p10",
+      "delta_norm": -1.735807953283646,
+      "ci_low": -4.2436672889692355,
+      "ci_high": 3.213846291131373,
+      "seed_deltas": [
+        -4.2436672889692355,
+        3.213846291131373,
+        -4.177602862013075
+      ]
+    },
+    {
+      "dataset": "hopper-medium",
+      "primary": "defect_p10",
+      "control": "one_min_p10",
+      "delta_norm": -1.3719799403709896,
+      "ci_low": -3.879921818137013,
+      "ci_high": 3.639467726525075,
+      "seed_deltas": [
+        -3.875485729501031,
+        3.639467726525075,
+        -3.879921818137013
+      ]
+    },
+    {
+      "dataset": "hopper-medium",
+      "primary": "defect_p10",
+      "control": "deep_min_p10",
+      "delta_norm": -3.9696951165406773,
+      "ci_low": -5.279499217487545,
+      "ci_high": -1.5585788339129936,
+      "seed_deltas": [
+        -5.071007298221493,
+        -5.279499217487545,
+        -1.5585788339129936
+      ]
+    },
+    {
+      "dataset": "hopper-medium",
+      "primary": "defect_p10",
+      "control": "horizon_min_p10",
+      "delta_norm": -0.06398083352800525,
+      "ci_low": -0.4125773015464997,
+      "ci_high": 0.4112523059365168,
+      "seed_deltas": [
+        -0.19061750497403285,
+        0.4112523059365168,
+        -0.4125773015464997
+      ]
+    },
+    {
+      "dataset": "hopper-medium",
+      "primary": "defect_p10",
+      "control": "defect_p10",
+      "delta_norm": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "seed_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dataset": "hopper-medium",
+      "primary": "defect_p10",
+      "control": "random_replay",
+      "delta_norm": -1.2446918041863109,
+      "ci_low": -7.620202622407248,
+      "ci_high": 2.2884575994127796,
+      "seed_deltas": [
+        -7.620202622407248,
+        2.2884575994127796,
+        1.5976696104355357
+      ]
+    },
+    {
+      "dataset": "walker2d-medium",
+      "primary": "defect_p10",
+      "control": "bc1",
+      "delta_norm": 24.130684533916014,
+      "ci_low": 8.25720846484559,
+      "ci_high": 36.56632360762408,
+      "seed_deltas": [
+        27.56852152927837,
+        8.25720846484559,
+        36.56632360762408
+      ]
+    },
+    {
+      "dataset": "walker2d-medium",
+      "primary": "defect_p10",
+      "control": "task",
+      "delta_norm": 22.0619788070635,
+      "ci_low": -0.38976241940670064,
+      "ci_high": 56.62661129893903,
+      "seed_deltas": [
+        9.949087541658175,
+        -0.38976241940670064,
+        56.62661129893903
+      ]
+    },
+    {
+      "dataset": "walker2d-medium",
+      "primary": "defect_p10",
+      "control": "guard_p10",
+      "delta_norm": 6.118297896348396,
+      "ci_low": -3.3563641026931044,
+      "ci_high": 15.068533240702129,
+      "seed_deltas": [
+        -3.3563641026931044,
+        6.642724551036163,
+        15.068533240702129
+      ]
+    },
+    {
+      "dataset": "walker2d-medium",
+      "primary": "defect_p10",
+      "control": "one_min_p10",
+      "delta_norm": 7.902683175781003,
+      "ci_low": -4.781169084740485,
+      "ci_high": 21.975757815373452,
+      "seed_deltas": [
+        -4.781169084740485,
+        6.513460796710042,
+        21.975757815373452
+      ]
+    },
+    {
+      "dataset": "walker2d-medium",
+      "primary": "defect_p10",
+      "control": "deep_min_p10",
+      "delta_norm": -3.3956606739163298,
+      "ci_low": -23.18309179972094,
+      "ci_high": 21.64111466239412,
+      "seed_deltas": [
+        -8.645004884422168,
+        -23.18309179972094,
+        21.64111466239412
+      ]
+    },
+    {
+      "dataset": "walker2d-medium",
+      "primary": "defect_p10",
+      "control": "horizon_min_p10",
+      "delta_norm": -14.19964450220118,
+      "ci_low": -30.12303925278349,
+      "ci_high": 13.357849466981074,
+      "seed_deltas": [
+        -30.12303925278349,
+        -25.833743720801124,
+        13.357849466981074
+      ]
+    },
+    {
+      "dataset": "walker2d-medium",
+      "primary": "defect_p10",
+      "control": "defect_p10",
+      "delta_norm": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "seed_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dataset": "walker2d-medium",
+      "primary": "defect_p10",
+      "control": "random_replay",
+      "delta_norm": 12.834903438463764,
+      "ci_low": -4.0246222423269495,
+      "ci_high": 41.450600253823346,
+      "seed_deltas": [
+        -4.0246222423269495,
+        1.0787323038948935,
+        41.450600253823346
+      ]
+    }
+  ],
+  "oracle": [
+    {
+      "dataset": "ant-medium",
+      "mode": "guard_p10",
+      "states": 3,
+      "edits": 3,
+      "false_positive_edits": 1,
+      "mean_true_advantage_all_states": 401.48083007232685,
+      "random_expected_same_acceptance": 1701.5179155583264
+    },
+    {
+      "dataset": "ant-medium",
+      "mode": "one_min_p10",
+      "states": 3,
+      "edits": 3,
+      "false_positive_edits": 1,
+      "mean_true_advantage_all_states": 401.48083007232685,
+      "random_expected_same_acceptance": 1701.5179155583264
+    },
+    {
+      "dataset": "ant-medium",
+      "mode": "deep_min_p10",
+      "states": 3,
+      "edits": 0,
+      "false_positive_edits": 0,
+      "mean_true_advantage_all_states": 0.0,
+      "random_expected_same_acceptance": 0.0
+    },
+    {
+      "dataset": "ant-medium",
+      "mode": "horizon_min_p10",
+      "states": 3,
+      "edits": 0,
+      "false_positive_edits": 0,
+      "mean_true_advantage_all_states": 0.0,
+      "random_expected_same_acceptance": 0.0
+    },
+    {
+      "dataset": "ant-medium",
+      "mode": "defect_p10",
+      "states": 3,
+      "edits": 0,
+      "false_positive_edits": 0,
+      "mean_true_advantage_all_states": 0.0,
+      "random_expected_same_acceptance": 0.0
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "mode": "guard_p10",
+      "states": 3,
+      "edits": 3,
+      "false_positive_edits": 2,
+      "mean_true_advantage_all_states": -121.71851042190917,
+      "random_expected_same_acceptance": 32.611467086615214
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "mode": "one_min_p10",
+      "states": 3,
+      "edits": 1,
+      "false_positive_edits": 1,
+      "mean_true_advantage_all_states": -31.69673321863308,
+      "random_expected_same_acceptance": 40.24807827798798
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "mode": "deep_min_p10",
+      "states": 3,
+      "edits": 2,
+      "false_positive_edits": 2,
+      "mean_true_advantage_all_states": -83.10381572727222,
+      "random_expected_same_acceptance": 32.49398583043589
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "mode": "horizon_min_p10",
+      "states": 3,
+      "edits": 0,
+      "false_positive_edits": 0,
+      "mean_true_advantage_all_states": 0.0,
+      "random_expected_same_acceptance": 0.0
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "mode": "defect_p10",
+      "states": 3,
+      "edits": 0,
+      "false_positive_edits": 0,
+      "mean_true_advantage_all_states": 0.0,
+      "random_expected_same_acceptance": 0.0
+    },
+    {
+      "dataset": "hopper-medium",
+      "mode": "guard_p10",
+      "states": 3,
+      "edits": 3,
+      "false_positive_edits": 1,
+      "mean_true_advantage_all_states": 23.26481262127815,
+      "random_expected_same_acceptance": 15.306521305877817
+    },
+    {
+      "dataset": "hopper-medium",
+      "mode": "one_min_p10",
+      "states": 3,
+      "edits": 3,
+      "false_positive_edits": 1,
+      "mean_true_advantage_all_states": -0.9975923525870863,
+      "random_expected_same_acceptance": 15.306521305877817
+    },
+    {
+      "dataset": "hopper-medium",
+      "mode": "deep_min_p10",
+      "states": 3,
+      "edits": 2,
+      "false_positive_edits": 0,
+      "mean_true_advantage_all_states": 17.45811306764176,
+      "random_expected_same_acceptance": 20.6872651879218
+    },
+    {
+      "dataset": "hopper-medium",
+      "mode": "horizon_min_p10",
+      "states": 3,
+      "edits": 2,
+      "false_positive_edits": 0,
+      "mean_true_advantage_all_states": 17.45811306764176,
+      "random_expected_same_acceptance": 20.6872651879218
+    },
+    {
+      "dataset": "hopper-medium",
+      "mode": "defect_p10",
+      "states": 3,
+      "edits": 2,
+      "false_positive_edits": 0,
+      "mean_true_advantage_all_states": 17.45811306764176,
+      "random_expected_same_acceptance": 20.6872651879218
+    },
+    {
+      "dataset": "walker2d-medium",
+      "mode": "guard_p10",
+      "states": 3,
+      "edits": 3,
+      "false_positive_edits": 1,
+      "mean_true_advantage_all_states": 85.64617975409537,
+      "random_expected_same_acceptance": 390.5828813531969
+    },
+    {
+      "dataset": "walker2d-medium",
+      "mode": "one_min_p10",
+      "states": 3,
+      "edits": 3,
+      "false_positive_edits": 1,
+      "mean_true_advantage_all_states": 85.64617975409537,
+      "random_expected_same_acceptance": 390.5828813531969
+    },
+    {
+      "dataset": "walker2d-medium",
+      "mode": "deep_min_p10",
+      "states": 3,
+      "edits": 3,
+      "false_positive_edits": 2,
+      "mean_true_advantage_all_states": 49.314070490312055,
+      "random_expected_same_acceptance": 390.5828813531969
+    },
+    {
+      "dataset": "walker2d-medium",
+      "mode": "horizon_min_p10",
+      "states": 3,
+      "edits": 1,
+      "false_positive_edits": 0,
+      "mean_true_advantage_all_states": 1.0097372159384197,
+      "random_expected_same_acceptance": 167.44802676942024
+    },
+    {
+      "dataset": "walker2d-medium",
+      "mode": "defect_p10",
+      "states": 3,
+      "edits": 1,
+      "false_positive_edits": 0,
+      "mean_true_advantage_all_states": 1.0097372159384197,
+      "random_expected_same_acceptance": 167.44802676942024
+    }
+  ],
+  "primary_equals_simple_horizon_gate_states": 12,
+  "total_oracle_states": 12,
+  "decision": "NO_GO: symmetric defect penalty not supported; no general improvement or verified novelty",
+  "limits": "3 training seeds, 6 resets, weak BC subset, 1 oracle state per training seed/dataset; not confirmation"
+}

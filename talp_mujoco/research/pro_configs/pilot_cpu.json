@@ -1,0 +1,12 @@
+{
+  "datasets": ["hopper-medium", "halfcheetah-medium"],
+  "seeds": [501, 502, 503],
+  "batch": 64,
+  "hidden": 64,
+  "depth": 2,
+  "steps": {"task": 1000, "world": 500, "value": 500, "proposal": 200},
+  "log_every": 500,
+  "eval_episodes": 10,
+  "eval_chunk": 10,
+  "modes": ["task", "random_p10", "wvta_p10", "planq_p10", "plan_p10", "guard_p10", "guard_all"]
+}

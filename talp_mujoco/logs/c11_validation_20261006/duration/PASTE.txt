@@ -1,0 +1,26 @@
+TALP-C11 complete; exploratory; SOTA not tested
+code=7ed8c7fdeab9abe6f753d49ec87ade11b428937e2708a45124eb83bca5d5e205; config/seed/episode raw data in JSON files
+hopper-medium task: normalized=78.001; edits=0.0000
+hopper-medium bc_ensemble: normalized=46.034; edits=0.0000
+hopper-medium random_p10: normalized=76.945; edits=0.0934
+hopper-medium proposal_p10: normalized=81.611; edits=0.0932
+hopper-medium planq_p10: normalized=76.088; edits=0.0928
+hopper-medium guard_p10: normalized=79.433; edits=0.0931
+walker2d-medium task: normalized=123.242; edits=0.0000
+walker2d-medium bc_ensemble: normalized=131.716; edits=0.0000
+walker2d-medium random_p10: normalized=110.881; edits=0.0939
+walker2d-medium proposal_p10: normalized=125.387; edits=0.0937
+walker2d-medium planq_p10: normalized=108.325; edits=0.0936
+walker2d-medium guard_p10: normalized=127.059; edits=0.0941
+halfcheetah-medium task: normalized=2.950; edits=0.0000
+halfcheetah-medium bc_ensemble: normalized=4.355; edits=0.0000
+halfcheetah-medium random_p10: normalized=4.237; edits=0.0940
+halfcheetah-medium proposal_p10: normalized=3.297; edits=0.0940
+halfcheetah-medium planq_p10: normalized=3.842; edits=0.0940
+halfcheetah-medium guard_p10: normalized=2.499; edits=0.0940
+ant-medium task: normalized=79.221; edits=0.0000
+ant-medium bc_ensemble: normalized=102.202; edits=0.0000
+ant-medium random_p10: normalized=100.135; edits=0.0936
+ant-medium proposal_p10: normalized=77.196; edits=0.0926
+ant-medium planq_p10: normalized=69.590; edits=0.0912
+ant-medium guard_p10: normalized=79.500; edits=0.0931

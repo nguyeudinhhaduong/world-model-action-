@@ -1,0 +1,13 @@
+{
+  "datasets": ["hopper-medium", "walker2d-medium", "halfcheetah-medium", "ant-medium"],
+  "seeds": [501, 502, 503],
+  "max_episodes": 128,
+  "batch": 64,
+  "hidden": 64,
+  "depth": 2,
+  "steps": {"task": 5000, "world": 2000, "value": 2000, "proposal": 1000},
+  "log_every": 1000,
+  "eval_episodes": 20,
+  "eval_chunk": 5,
+  "modes": ["bc1", "task", "random_p10", "wvta_p10", "wvta_all", "planq_p10", "plan_p10", "plan_all", "guard_p10", "guard_all"]
+}

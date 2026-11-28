@@ -1,0 +1,116 @@
+{"event": "rollout", "dataset": "hopper-medium", "mode": "bc1", "step": 250, "alive": 18, "edits": 0}
+{"event": "rollout", "dataset": "hopper-medium", "mode": "bc1", "step": 500, "alive": 6, "edits": 0}
+{"event": "rollout", "dataset": "hopper-medium", "mode": "bc1", "step": 750, "alive": 6, "edits": 0}
+{"event": "rollout", "dataset": "hopper-medium", "mode": "bc1", "step": 1000, "alive": 0, "edits": 0}
+{"event": "mode_complete", "dataset": "hopper-medium", "mode": "bc1", "raw_mean": 2073.7681634087076, "seconds": 1.1939258575439453}
+{"event": "rollout", "dataset": "hopper-medium", "mode": "task", "step": 250, "alive": 18, "edits": 0}
+{"event": "mode_complete", "dataset": "hopper-medium", "mode": "task", "raw_mean": 1141.967340068056, "seconds": 0.5548970699310303}
+{"event": "rollout", "dataset": "hopper-medium", "mode": "guard_p10", "step": 250, "alive": 18, "edits": 384}
+{"event": "mode_complete", "dataset": "hopper-medium", "mode": "guard_p10", "raw_mean": 1106.0228252411096, "seconds": 1.204085350036621}
+{"event": "rollout", "dataset": "hopper-medium", "mode": "joint_min_p10", "step": 250, "alive": 18, "edits": 369}
+{"event": "mode_complete", "dataset": "hopper-medium", "mode": "joint_min_p10", "raw_mean": 1104.2556685483255, "seconds": 1.2148206233978271}
+{"event": "rollout", "dataset": "hopper-medium", "mode": "transport_mean_p10", "step": 250, "alive": 18, "edits": 384}
+{"event": "mode_complete", "dataset": "hopper-medium", "mode": "transport_mean_p10", "raw_mean": 1103.4001611608146, "seconds": 1.2302031517028809}
+{"event": "rollout", "dataset": "hopper-medium", "mode": "transport_p10", "step": 250, "alive": 18, "edits": 367}
+{"event": "mode_complete", "dataset": "hopper-medium", "mode": "transport_p10", "raw_mean": 1107.1585063703214, "seconds": 1.2459673881530762}
+{"event": "rollout", "dataset": "hopper-medium", "mode": "random_matched", "step": 250, "alive": 16, "edits": 366}
+{"event": "mode_complete", "dataset": "hopper-medium", "mode": "random_matched", "raw_mean": 1070.4019152275605, "seconds": 0.6058914661407471}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "bc1", "step": 250, "alive": 7, "edits": 0}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "bc1", "step": 500, "alive": 1, "edits": 0}
+{"event": "mode_complete", "dataset": "walker2d-medium", "mode": "bc1", "raw_mean": 1031.2314609617035, "seconds": 0.617992639541626}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "task", "step": 250, "alive": 6, "edits": 0}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "task", "step": 500, "alive": 2, "edits": 0}
+{"event": "mode_complete", "dataset": "walker2d-medium", "mode": "task", "raw_mean": 1085.0250082957841, "seconds": 0.6677193641662598}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "guard_p10", "step": 250, "alive": 7, "edits": 305}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "guard_p10", "step": 500, "alive": 4, "edits": 399}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "guard_p10", "step": 750, "alive": 3, "edits": 475}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "guard_p10", "step": 1000, "alive": 0, "edits": 535}
+{"event": "mode_complete", "dataset": "walker2d-medium", "mode": "guard_p10", "raw_mean": 1889.9206848022504, "seconds": 3.0002708435058594}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "joint_min_p10", "step": 250, "alive": 10, "edits": 293}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "joint_min_p10", "step": 500, "alive": 4, "edits": 429}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "joint_min_p10", "step": 750, "alive": 4, "edits": 525}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "joint_min_p10", "step": 1000, "alive": 0, "edits": 605}
+{"event": "mode_complete", "dataset": "walker2d-medium", "mode": "joint_min_p10", "raw_mean": 2196.2080663359043, "seconds": 2.9933762550354004}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "transport_mean_p10", "step": 250, "alive": 10, "edits": 321}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "transport_mean_p10", "step": 500, "alive": 8, "edits": 489}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "transport_mean_p10", "step": 750, "alive": 4, "edits": 641}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "transport_mean_p10", "step": 1000, "alive": 0, "edits": 733}
+{"event": "mode_complete", "dataset": "walker2d-medium", "mode": "transport_mean_p10", "raw_mean": 2585.4009593974756, "seconds": 3.203469753265381}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "transport_p10", "step": 250, "alive": 11, "edits": 287}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "transport_p10", "step": 500, "alive": 5, "edits": 413}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "transport_p10", "step": 750, "alive": 4, "edits": 527}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "transport_p10", "step": 1000, "alive": 0, "edits": 572}
+{"event": "mode_complete", "dataset": "walker2d-medium", "mode": "transport_p10", "raw_mean": 2177.563024660405, "seconds": 3.110241174697876}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "random_matched", "step": 250, "alive": 11, "edits": 276}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "random_matched", "step": 500, "alive": 2, "edits": 350}
+{"event": "mode_complete", "dataset": "walker2d-medium", "mode": "random_matched", "raw_mean": 1557.4324301354545, "seconds": 0.9557976722717285}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "bc1", "step": 250, "alive": 18, "edits": 0}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "bc1", "step": 500, "alive": 18, "edits": 0}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "bc1", "step": 750, "alive": 18, "edits": 0}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "bc1", "step": 1000, "alive": 0, "edits": 0}
+{"event": "mode_complete", "dataset": "halfcheetah-medium", "mode": "bc1", "raw_mean": 126.65503661359205, "seconds": 1.1806564331054688}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "task", "step": 250, "alive": 18, "edits": 0}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "task", "step": 500, "alive": 18, "edits": 0}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "task", "step": 750, "alive": 18, "edits": 0}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "task", "step": 1000, "alive": 0, "edits": 0}
+{"event": "mode_complete", "dataset": "halfcheetah-medium", "mode": "task", "raw_mean": 139.4666255187839, "seconds": 1.1729545593261719}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "guard_p10", "step": 250, "alive": 18, "edits": 384}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "guard_p10", "step": 500, "alive": 18, "edits": 753}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "guard_p10", "step": 750, "alive": 18, "edits": 1185}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "guard_p10", "step": 1000, "alive": 0, "edits": 1608}
+{"event": "mode_complete", "dataset": "halfcheetah-medium", "mode": "guard_p10", "raw_mean": 165.47502502155518, "seconds": 3.173445463180542}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "joint_min_p10", "step": 250, "alive": 18, "edits": 314}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "joint_min_p10", "step": 500, "alive": 18, "edits": 582}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "joint_min_p10", "step": 750, "alive": 18, "edits": 946}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "joint_min_p10", "step": 1000, "alive": 0, "edits": 1310}
+{"event": "mode_complete", "dataset": "halfcheetah-medium", "mode": "joint_min_p10", "raw_mean": 142.64244780145148, "seconds": 3.085927963256836}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "transport_mean_p10", "step": 250, "alive": 18, "edits": 383}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "transport_mean_p10", "step": 500, "alive": 18, "edits": 752}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "transport_mean_p10", "step": 750, "alive": 18, "edits": 1184}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "transport_mean_p10", "step": 1000, "alive": 0, "edits": 1607}
+{"event": "mode_complete", "dataset": "halfcheetah-medium", "mode": "transport_mean_p10", "raw_mean": 180.79837822503015, "seconds": 3.1266040802001953}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "transport_p10", "step": 250, "alive": 18, "edits": 52}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "transport_p10", "step": 500, "alive": 18, "edits": 52}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "transport_p10", "step": 750, "alive": 18, "edits": 52}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "transport_p10", "step": 1000, "alive": 0, "edits": 56}
+{"event": "mode_complete", "dataset": "halfcheetah-medium", "mode": "transport_p10", "raw_mean": 160.27108146126704, "seconds": 3.236626386642456}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "random_matched", "step": 250, "alive": 18, "edits": 52}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "random_matched", "step": 500, "alive": 18, "edits": 52}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "random_matched", "step": 750, "alive": 18, "edits": 52}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "random_matched", "step": 1000, "alive": 0, "edits": 56}
+{"event": "mode_complete", "dataset": "halfcheetah-medium", "mode": "random_matched", "raw_mean": 102.76570096681361, "seconds": 1.1769278049468994}
+{"event": "rollout", "dataset": "ant-medium", "mode": "bc1", "step": 250, "alive": 14, "edits": 0}
+{"event": "rollout", "dataset": "ant-medium", "mode": "bc1", "step": 500, "alive": 10, "edits": 0}
+{"event": "rollout", "dataset": "ant-medium", "mode": "bc1", "step": 750, "alive": 9, "edits": 0}
+{"event": "rollout", "dataset": "ant-medium", "mode": "bc1", "step": 1000, "alive": 0, "edits": 0}
+{"event": "mode_complete", "dataset": "ant-medium", "mode": "bc1", "raw_mean": 2587.0338549091916, "seconds": 2.752394914627075}
+{"event": "rollout", "dataset": "ant-medium", "mode": "task", "step": 250, "alive": 14, "edits": 0}
+{"event": "rollout", "dataset": "ant-medium", "mode": "task", "step": 500, "alive": 11, "edits": 0}
+{"event": "rollout", "dataset": "ant-medium", "mode": "task", "step": 750, "alive": 9, "edits": 0}
+{"event": "rollout", "dataset": "ant-medium", "mode": "task", "step": 1000, "alive": 0, "edits": 0}
+{"event": "mode_complete", "dataset": "ant-medium", "mode": "task", "raw_mean": 2484.6456807496106, "seconds": 3.0366785526275635}
+{"event": "rollout", "dataset": "ant-medium", "mode": "guard_p10", "step": 250, "alive": 10, "edits": 244}
+{"event": "rollout", "dataset": "ant-medium", "mode": "guard_p10", "step": 500, "alive": 8, "edits": 442}
+{"event": "rollout", "dataset": "ant-medium", "mode": "guard_p10", "step": 750, "alive": 5, "edits": 577}
+{"event": "rollout", "dataset": "ant-medium", "mode": "guard_p10", "step": 1000, "alive": 0, "edits": 686}
+{"event": "mode_complete", "dataset": "ant-medium", "mode": "guard_p10", "raw_mean": 1464.8999985147104, "seconds": 5.088602542877197}
+{"event": "rollout", "dataset": "ant-medium", "mode": "joint_min_p10", "step": 250, "alive": 11, "edits": 199}
+{"event": "rollout", "dataset": "ant-medium", "mode": "joint_min_p10", "step": 500, "alive": 7, "edits": 332}
+{"event": "rollout", "dataset": "ant-medium", "mode": "joint_min_p10", "step": 750, "alive": 4, "edits": 403}
+{"event": "rollout", "dataset": "ant-medium", "mode": "joint_min_p10", "step": 1000, "alive": 0, "edits": 459}
+{"event": "mode_complete", "dataset": "ant-medium", "mode": "joint_min_p10", "raw_mean": 2054.1459292017444, "seconds": 4.889169931411743}
+{"event": "rollout", "dataset": "ant-medium", "mode": "transport_mean_p10", "step": 250, "alive": 13, "edits": 290}
+{"event": "rollout", "dataset": "ant-medium", "mode": "transport_mean_p10", "step": 500, "alive": 10, "edits": 524}
+{"event": "rollout", "dataset": "ant-medium", "mode": "transport_mean_p10", "step": 750, "alive": 6, "edits": 694}
+{"event": "rollout", "dataset": "ant-medium", "mode": "transport_mean_p10", "step": 1000, "alive": 0, "edits": 826}
+{"event": "mode_complete", "dataset": "ant-medium", "mode": "transport_mean_p10", "raw_mean": 2244.4982932208004, "seconds": 5.068910121917725}
+{"event": "rollout", "dataset": "ant-medium", "mode": "transport_p10", "step": 250, "alive": 14, "edits": 93}
+{"event": "rollout", "dataset": "ant-medium", "mode": "transport_p10", "step": 500, "alive": 12, "edits": 179}
+{"event": "rollout", "dataset": "ant-medium", "mode": "transport_p10", "step": 750, "alive": 11, "edits": 278}
+{"event": "rollout", "dataset": "ant-medium", "mode": "transport_p10", "step": 1000, "alive": 0, "edits": 349}
+{"event": "mode_complete", "dataset": "ant-medium", "mode": "transport_p10", "raw_mean": 2990.2121694427924, "seconds": 5.869095087051392}
+{"event": "rollout", "dataset": "ant-medium", "mode": "random_matched", "step": 250, "alive": 14, "edits": 87}
+{"event": "rollout", "dataset": "ant-medium", "mode": "random_matched", "step": 500, "alive": 13, "edits": 163}
+{"event": "rollout", "dataset": "ant-medium", "mode": "random_matched", "step": 750, "alive": 10, "edits": 227}
+{"event": "rollout", "dataset": "ant-medium", "mode": "random_matched", "step": 1000, "alive": 0, "edits": 272}
+{"event": "mode_complete", "dataset": "ant-medium", "mode": "random_matched", "raw_mean": 3156.3234634739933, "seconds": 3.1575121879577637}

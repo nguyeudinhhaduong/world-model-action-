@@ -1,0 +1,35 @@
+{
+  "seeds": [
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408
+  ],
+  "eval_episodes": 100,
+  "eval_seed0": 810000,
+  "eval_chunk": 50,
+  "batch": 1024,
+  "hidden": 256,
+  "depth": 3,
+  "task_heads": 3,
+  "world_members": 4,
+  "steps": {
+    "task": 150000,
+    "world": 60000,
+    "value": 60000,
+    "fqe": 40000,
+    "wv99": 30000,
+    "wvta": 30000
+  },
+  "lr": 0.0003,
+  "world_lr": 0.001,
+  "val_frac": 0.05,
+  "fqe_gamma": 0.99,
+  "member": "code/talp10_kaggle.py",
+  "member_sha256": "36241a8a3b5ea5230876a6d7fdc6ad306522909ca95d2e3f3d18471cd0055ebf",
+  "cosine_lr_present": true
+}

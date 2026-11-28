@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "datasets": 4,
+  "training_seeds": [
+    501,
+    502,
+    503
+  ],
+  "modes": 10,
+  "reset_episodes_per_seed": 20,
+  "finite_episode_returns": 2400,
+  "source_data_config_signature_verified": true,
+  "episode_splits_disjoint": true,
+  "preprocessing_fit_split": "train",
+  "files": [
+    {
+      "file": "ant-medium_validation.json",
+      "sha256": "ffecced0130fbdbc08a81981f827529f91f92fcb47174d9eb5f2e42a1edbdd67",
+      "episodes": {
+        "train": 116,
+        "validation": 6,
+        "test": 6
+      },
+      "transitions": {
+        "train": 110463,
+        "validation": 5763,
+        "test": 5687
+      }
+    },
+    {
+      "file": "halfcheetah-medium_validation.json",
+      "sha256": "8733f4a778498d2cd275bc3da63228b77e3adc215aaa1330811142f5f9b8add3",
+      "episodes": {
+        "train": 116,
+        "validation": 6,
+        "test": 6
+      },
+      "transitions": {
+        "train": 116000,
+        "validation": 6000,
+        "test": 6000
+      }
+    },
+    {
+      "file": "hopper-medium_validation.json",
+      "sha256": "e116b68e89a6157ba40202370b049d2089bb3af53c59bba05fe0437b2a72faa6",
+      "episodes": {
+        "train": 116,
+        "validation": 6,
+        "test": 6
+      },
+      "transitions": {
+        "train": 83406,
+        "validation": 5438,
+        "test": 3718
+      }
+    },
+    {
+      "file": "walker2d-medium_validation.json",
+      "sha256": "d400e3600b8944c00134b5eb7604813c2765dea9b7fcc65c38f98607bc417831",
+      "episodes": {
+        "train": 116,
+        "validation": 6,
+        "test": 6
+      },
+      "transitions": {
+        "train": 108607,
+        "validation": 6000,
+        "test": 6000
+      }
+    }
+  ]
+}

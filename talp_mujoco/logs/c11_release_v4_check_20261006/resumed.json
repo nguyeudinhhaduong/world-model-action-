@@ -1,0 +1,17 @@
+{
+  "profile": "smoke",
+  "data_root": "E:\\World model\\talp_mujoco\\data_minari",
+  "preflight": false,
+  "resume_search": [],
+  "time_budget_h": 0.2,
+  "steps": {
+    "task": 200,
+    "world": 200,
+    "value_mc": 200,
+    "value": 200,
+    "proposal": 200
+  },
+  "checkpoint_every": 100,
+  "log_every": 200,
+  "out_dir": "E:\\World model\\talp_mujoco\\logs\\c11_release_v4_check_20261006\\partial"
+}

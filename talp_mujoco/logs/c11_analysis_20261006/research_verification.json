@@ -1,0 +1,201 @@
+{
+  "datasets": {
+    "plain/hopper-medium": {
+      "norm": {
+        "task": 78.00081805543927,
+        "bc_ensemble": 46.03439889831873,
+        "random_p10": 73.18429765857432,
+        "proposal_p10": 80.54289210512464,
+        "planq_p10": 78.54740297417669,
+        "guard_p10": 75.49714808047338
+      },
+      "checkpoint_sha256": "69ee96c89c6e810b3547875953c6b0be2d9481a9402d0fbab39967b99ed57271"
+    },
+    "plain/walker2d-medium": {
+      "norm": {
+        "task": 123.24245387523352,
+        "bc_ensemble": 131.71636135584558,
+        "random_p10": 110.44034212068067,
+        "proposal_p10": 78.49901770050583,
+        "planq_p10": 88.75937742853722,
+        "guard_p10": 81.85871650747427
+      },
+      "checkpoint_sha256": "db10fc9f5fcf0b9e5d0c21015d9815638c17d444e0311f5808075c856da1cc2e"
+    },
+    "plain/halfcheetah-medium": {
+      "norm": {
+        "task": 2.9503841845939003,
+        "bc_ensemble": 4.354992555613772,
+        "random_p10": 4.476994044778222,
+        "proposal_p10": 3.3765319421437034,
+        "planq_p10": 3.8156843720663782,
+        "guard_p10": 4.661038152171844
+      },
+      "checkpoint_sha256": "0b2bb73f7562ab48c4439310473605d506bf376a7ba557bfbfaf6dcdf11b1252"
+    },
+    "plain/ant-medium": {
+      "norm": {
+        "task": 79.22053169711135,
+        "bc_ensemble": 102.20154851962782,
+        "random_p10": 80.97695256811778,
+        "proposal_p10": 96.70257871267823,
+        "planq_p10": 82.1793715353067,
+        "guard_p10": 88.63310065887929
+      },
+      "checkpoint_sha256": "d327e9d2b2c2cbaf0326236b25f9c9e62ef767009254aa03dd3dff20644f1350"
+    },
+    "mc_init/hopper-medium": {
+      "norm": {
+        "task": 78.00081805543927,
+        "bc_ensemble": 46.03439889831873,
+        "random_p10": 74.89442223409681,
+        "proposal_p10": 82.99826045266873,
+        "planq_p10": 82.61478783750523,
+        "guard_p10": 80.30607517591378
+      },
+      "checkpoint_sha256": "ecef211b7d7ef48a87573872ac73e01668b0f18c516683c734f3398905c2d7c5"
+    },
+    "mc_init/walker2d-medium": {
+      "norm": {
+        "task": 123.24245387523352,
+        "bc_ensemble": 131.71636135584558,
+        "random_p10": 99.82394863997615,
+        "proposal_p10": 104.58953831533474,
+        "planq_p10": 84.378903358426,
+        "guard_p10": 91.89921451800866
+      },
+      "checkpoint_sha256": "8ec54758a16a5e366c93b47c189941d2c18c398a6e39e10c15858f809ed8c991"
+    },
+    "mc_init/halfcheetah-medium": {
+      "norm": {
+        "task": 2.9503841845939003,
+        "bc_ensemble": 4.354992555613772,
+        "random_p10": 3.8830936453624285,
+        "proposal_p10": 4.209365514737999,
+        "planq_p10": 4.3231112294858,
+        "guard_p10": 3.63912076564867
+      },
+      "checkpoint_sha256": "978bcec1f64e92b99539eab280c5a5ad2d3132ec872ebde229cf9a8d4fd0c87d"
+    },
+    "mc_init/ant-medium": {
+      "norm": {
+        "task": 79.22053169711135,
+        "bc_ensemble": 102.20154851962782,
+        "random_p10": 87.41833587524,
+        "proposal_p10": 86.68573314515875,
+        "planq_p10": 81.58454208955483,
+        "guard_p10": 73.35214320274942
+      },
+      "checkpoint_sha256": "da73ea5187142e04b41cbb35d3c71dbc1a08237441933840df22b8c55a67dbb4"
+    },
+    "duration/hopper-medium": {
+      "norm": {
+        "task": 78.00081805543927,
+        "bc_ensemble": 46.03439889831873,
+        "random_p10": 76.94489694523405,
+        "proposal_p10": 81.61060891348579,
+        "planq_p10": 76.08840692916628,
+        "guard_p10": 79.43311492032869
+      },
+      "checkpoint_sha256": "0466b93b7e155fa6701077dd7f8331b849b08ea0bdccaa9c1050d920e02b7839"
+    },
+    "duration/walker2d-medium": {
+      "norm": {
+        "task": 123.24245387523352,
+        "bc_ensemble": 131.71636135584558,
+        "random_p10": 110.88135863828109,
+        "proposal_p10": 125.3872028328352,
+        "planq_p10": 108.32456461700751,
+        "guard_p10": 127.05944052200755
+      },
+      "checkpoint_sha256": "d7f48971656b30407156983eda71757276f45b81ffb1d5c9f512b2a8d853bd16"
+    },
+    "duration/halfcheetah-medium": {
+      "norm": {
+        "task": 2.9503841845939003,
+        "bc_ensemble": 4.354992555613772,
+        "random_p10": 4.2366778486986405,
+        "proposal_p10": 3.2974979611508908,
+        "planq_p10": 3.841956081658187,
+        "guard_p10": 2.49921612735414
+      },
+      "checkpoint_sha256": "0f4dc7009ddbc2c5c744579da4e5948c843db295a097f007270a720b2c86fdab"
+    },
+    "duration/ant-medium": {
+      "norm": {
+        "task": 79.22053169711135,
+        "bc_ensemble": 102.20154851962782,
+        "random_p10": 100.1347480894965,
+        "proposal_p10": 77.19600557902423,
+        "planq_p10": 69.58995588891847,
+        "guard_p10": 79.49990091430284
+      },
+      "checkpoint_sha256": "6a2b3e172c65ec8bc0befaccba44a0cc1f157e9c06fdc3732b91993d2818e7ed"
+    },
+    "double_raw/hopper-medium": {
+      "norm": {
+        "task": 78.00081805543927,
+        "bc_ensemble": 46.03439889831873,
+        "random_p10": 77.47710108414815,
+        "proposal_p10": 77.16569957054554,
+        "planq_p10": 70.59861814227419,
+        "guard_p10": 67.43536935246105
+      },
+      "checkpoint_sha256": "b6b9bfb5cfdfff64b5e726d7ca2d532e2129cc89018df5ba792fb989f032b5ba"
+    },
+    "double_raw/walker2d-medium": {
+      "norm": {
+        "task": 123.24245387523352,
+        "bc_ensemble": 131.71636135584558,
+        "random_p10": 107.44431593240638,
+        "proposal_p10": 108.59649792290843,
+        "planq_p10": 104.03935529798552,
+        "guard_p10": 109.98291277422258
+      },
+      "checkpoint_sha256": "0bf296a7d2824e21601eac236fa89c236dd1ff18eaf879763c980deda7265aa5"
+    },
+    "double_raw/halfcheetah-medium": {
+      "norm": {
+        "task": 2.9503841845939003,
+        "bc_ensemble": 4.354992555613772,
+        "random_p10": 3.6735559389700967,
+        "proposal_p10": 3.238764229197838,
+        "planq_p10": 5.18285781033316,
+        "guard_p10": 2.447826677656868
+      },
+      "checkpoint_sha256": "8a8984fd91bf052bb1a0367c923306103c5db77d6ce46524c0124ad703ae1155"
+    },
+    "double_raw/ant-medium": {
+      "norm": {
+        "task": 79.22053169711135,
+        "bc_ensemble": 102.20154851962782,
+        "random_p10": 103.30636899018786,
+        "proposal_p10": 67.1403176981001,
+        "planq_p10": 72.15537225536237,
+        "guard_p10": 61.7110591901037
+      },
+      "checkpoint_sha256": "cc89ac6770a424c768eafe9490390fea3722ff3e2e6302bcad78541659efded4"
+    },
+    "support/subset128": {
+      "norm": {
+        "task": 4.850842594661196,
+        "bc_ensemble": 1.5906830507800143
+      },
+      "train_transitions": 116000
+    },
+    "support/full": {
+      "norm": {
+        "task": 2.5590855261582743,
+        "bc_ensemble": 3.0682301296014685
+      },
+      "train_transitions": 901000
+    }
+  },
+  "episodes": 6120,
+  "training_seconds": 1414.9059999998717,
+  "run_seconds": 2281.7790000000095,
+  "optimizer_updates_grouped": 334000,
+  "oracle_states": 12,
+  "oracle_branches": 192,
+  "final_online_test_used": false
+}

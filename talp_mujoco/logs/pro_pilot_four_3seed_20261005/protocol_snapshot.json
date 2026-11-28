@@ -1,0 +1,95 @@
+{
+  "signature": "3d4160d577fe5306c5e644d91b7025f733a387abe929b3d362b7d0d7919dd843",
+  "protocol": {
+    "version": "talp10-pro-v2.2-20261005",
+    "config": {
+      "datasets": [
+        "hopper-medium",
+        "walker2d-medium",
+        "halfcheetah-medium",
+        "ant-medium"
+      ],
+      "seeds": [
+        501,
+        502,
+        503
+      ],
+      "split_seed": 20261005,
+      "val_frac": 0.05,
+      "test_frac": 0.05,
+      "max_episodes": 128,
+      "batch": 64,
+      "hidden": 64,
+      "depth": 2,
+      "task_heads": 3,
+      "world_members": 4,
+      "lr": 0.0003,
+      "world_lr": 0.001,
+      "steps": {
+        "task": 5000,
+        "world": 2000,
+        "value": 2000,
+        "proposal": 1000
+      },
+      "log_every": 1000,
+      "wv_radius": 0.3,
+      "cand_radius": 0.15,
+      "candidates": 16,
+      "kappa": 0.5,
+      "value_gamma": 1.0,
+      "value_mode": "task_fqe",
+      "proposal_time": true,
+      "termination_loss": "balanced_corrected",
+      "p_edit": 0.1,
+      "edit_budget": 0.1,
+      "gate_margin": 0.0,
+      "modes": [
+        "bc1",
+        "task",
+        "random_p10",
+        "wvta_p10",
+        "wvta_all",
+        "planq_p10",
+        "plan_p10",
+        "plan_all",
+        "guard_p10",
+        "guard_all"
+      ],
+      "eval_episodes": 20,
+      "eval_chunk": 5,
+      "validation_seed0": 1810000,
+      "test_seed0": 2810000
+    },
+    "source_sha256": {
+      "talp10_pro.py": "4d48feb4d6d010ab1ace51965cd8eadbaecf5d31198fd4a917abf807bb42dcfe",
+      "talp10_protocol.py": "0a66bc2ab5bfb20e13e3007085cfaa7ebffb5cad4f801b72c4ad6d679b22b9d3",
+      "talp10_core.py": "a5f74ec61dfca83e068b5ae27ff2ce31fc5cdc3901dc90f1421bd5b872a30b49"
+    },
+    "datasets": {
+      "hopper-medium": {
+        "data_sha256": "17c1b07d01ce461bb9b2866ad0356c542678b66b886b5ed6c066733a75c52c84",
+        "metadata_sha256": "28a2dc4dfa9d152be726b7726eec5c817fa3be984f1b60393cad215625a600b6"
+      },
+      "walker2d-medium": {
+        "data_sha256": "f90c7cf09bb410713422b6e8a4bb554ffc295940491d0ecb8d1974cea2c68e10",
+        "metadata_sha256": "41e1b9a5560eaffdc414a97c2ccf004535e50a10dd1855bbb386980e10cd686b"
+      },
+      "halfcheetah-medium": {
+        "data_sha256": "db46045497395bc621f2b409089e495f0e51a1182e6257f2f319f7d6654f66c5",
+        "metadata_sha256": "c622c34764eb243eaff19a6aa5c3ab75991434c0ad05c42abdf2a53281a4f277"
+      },
+      "ant-medium": {
+        "data_sha256": "c8b0b02ba2c04431dfc47e3519c47f8794800980edeaac4153b8e2d3c4ef2851",
+        "metadata_sha256": "db531cb7fba8e9c5bf7a9aec715eb4338d8bd4bd8090161c0ad736d54761fc60"
+      }
+    },
+    "packages": {
+      "torch": "2.7.1",
+      "numpy": "2.5.3",
+      "h5py": "3.15.1",
+      "gymnasium": "1.2.3",
+      "mujoco": "3.2.3"
+    }
+  },
+  "status": "Post-run provenance snapshot verified against every result; validation only, not a frozen confirmatory protocol."
+}

@@ -1,0 +1,26 @@
+[C11 0.0s] talp-c11-candidate-20261006-v2 pilot evaluate duration device=cpu; argv ignored
+[C11 3.4s] hopper-medium duration task: raw=2518.321 edits=0
+[C11 4.6s] hopper-medium duration bc_ensemble: raw=1477.950 edits=0
+[C11 7.1s] hopper-medium duration random_p10: raw=2483.955 edits=1879
+[C11 9.6s] hopper-medium duration proposal_p10: raw=2635.804 edits=2024
+[C11 12.3s] hopper-medium duration planq_p10: raw=2456.080 edits=1869
+[C11 16.8s] hopper-medium duration guard_p10: raw=2564.936 edits=1948
+[C11 21.2s] walker2d-medium duration task: raw=5659.285 edits=0
+[C11 24.8s] walker2d-medium duration bc_ensemble: raw=6048.294 edits=0
+[C11 28.1s] walker2d-medium duration random_p10: raw=5091.827 edits=2427
+[C11 31.5s] walker2d-medium duration proposal_p10: raw=5757.743 edits=2699
+[C11 35.0s] walker2d-medium duration planq_p10: raw=4974.453 edits=2381
+[C11 40.5s] walker2d-medium duration guard_p10: raw=5834.510 edits=2766
+[C11 43.6s] halfcheetah-medium duration task: raw=86.117 edits=0
+[C11 45.9s] halfcheetah-medium duration bc_ensemble: raw=260.501 edits=0
+[C11 48.2s] halfcheetah-medium duration random_p10: raw=245.812 edits=2820
+[C11 50.4s] halfcheetah-medium duration proposal_p10: raw=129.211 edits=2820
+[C11 52.9s] halfcheetah-medium duration planq_p10: raw=196.807 edits=2820
+[C11 57.1s] halfcheetah-medium duration guard_p10: raw=30.103 edits=2820
+[C11 64.0s] ant-medium duration task: raw=3005.861 edits=0
+[C11 69.8s] ant-medium duration bc_ensemble: raw=3972.282 edits=0
+[C11 75.6s] ant-medium duration random_p10: raw=3885.367 edits=2079
+[C11 80.2s] ant-medium duration proposal_p10: raw=2920.724 edits=1567
+[C11 84.5s] ant-medium duration planq_p10: raw=2600.866 edits=1370
+[C11 91.7s] ant-medium duration guard_p10: raw=3017.609 edits=1629
+[C11 91.7s] Finished complete; outputs=E:\World model\talp_mujoco\logs\c11_validation_20261006\duration

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# Preserve byte-level provenance for runners, snapshots and evaluated outputs.
+*.py -text
+/legacy_parallel_world_rl/runs/kaggle_v2_smoke/package/** -text
+/talp_mujoco/logs/** -text
+/talp_mujoco/kaggle_run_c11_20261103/user_outputs/** -text
+/talp_mujoco/kaggle_c11_calibration_pilot/output/** -text
+*.png binary

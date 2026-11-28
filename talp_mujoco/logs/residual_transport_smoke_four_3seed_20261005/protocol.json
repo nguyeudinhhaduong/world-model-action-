@@ -1,0 +1,53 @@
+{
+  "version": "talp10-residual-transport-exploratory-v1",
+  "exploratory": true,
+  "arguments": {
+    "checkpoint_dir": "E:\\World model\\talp_mujoco\\logs\\pro_pilot_four_3seed_20261005",
+    "datasets": [
+      "hopper-medium",
+      "walker2d-medium",
+      "halfcheetah-medium",
+      "ant-medium"
+    ],
+    "data_root": "E:\\World model\\talp_mujoco\\data_minari",
+    "out": "C:\\MinGW\\bin\\talp_residual_transport_smoke_four_3seed_20261005",
+    "episodes": 6,
+    "bank_size": 64,
+    "neighbors": 4,
+    "oracle_times": [
+      20,
+      100,
+      250
+    ],
+    "skip_oracle": false,
+    "validation_seed0": 3810000,
+    "oracle_seed0": 4810000,
+    "threads": 4
+  },
+  "primary_method": "transport_p10",
+  "modes": [
+    "bc1",
+    "task",
+    "guard_p10",
+    "joint_min_p10",
+    "transport_mean_p10",
+    "transport_p10",
+    "random_matched"
+  ],
+  "source_sha256": {
+    "talp10_residual_transport.py": "13b1f98cf6853ef641c19abbc8cf32e7b160d3f73a42005192f4042f1ece1d5f",
+    "talp10_pro.py": "4d48feb4d6d010ab1ace51965cd8eadbaecf5d31198fd4a917abf807bb42dcfe",
+    "talp10_core.py": "a5f74ec61dfca83e068b5ae27ff2ce31fc5cdc3901dc90f1421bd5b872a30b49",
+    "talp10_protocol.py": "0a66bc2ab5bfb20e13e3007085cfaa7ebffb5cad4f801b72c4ad6d679b22b9d3"
+  },
+  "checkpoint_sha256": {
+    "hopper-medium": "5963f26cc2f8695e9399da48f70ff75cf1ab04a77dafcab61c84effe5ed2abfe",
+    "walker2d-medium": "5e585eab3b96c58a24a95d248b4b71d810aec61b0938be4f4f23ef5b96389fac",
+    "halfcheetah-medium": "d52392ef46ae2bfeb346056c5feb91e726a1b7cac4c6ed287718baab54232246",
+    "ant-medium": "ce36f7664b02d7d932ec601b8f581f49d1462a5ea293712a632fc7849ac267f2"
+  },
+  "oracle_use": "diagnostics only; computed after selectors and rollout; never model inputs or fitting targets",
+  "calibration_use": "offline validation labels define the residual scenario bank; no test labels used",
+  "not_a_guarantee": "minimum over a finite residual bank is not a confidence interval or proof of policy improvement",
+  "signature": "d4df2ea1a3e856d4d405d085746dcdf218636b19867343d710bc8d1429108273"
+}

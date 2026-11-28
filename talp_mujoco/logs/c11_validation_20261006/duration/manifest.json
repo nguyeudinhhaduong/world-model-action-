@@ -1,0 +1,122 @@
+{
+  "version": "talp-c11-candidate-20261006-v2",
+  "config": {
+    "profile": "pilot",
+    "job": "evaluate",
+    "datasets": [
+      "hopper-medium",
+      "walker2d-medium",
+      "halfcheetah-medium",
+      "ant-medium"
+    ],
+    "seeds": [
+      501,
+      502,
+      503
+    ],
+    "split_seed": 20261005,
+    "val_frac": 0.05,
+    "test_frac": 0.05,
+    "max_episodes": 128,
+    "batch": 128,
+    "hidden": 64,
+    "depth": 2,
+    "task_heads": 3,
+    "world_members": 4,
+    "lr": 0.0003,
+    "world_lr": 0.001,
+    "target_rate": 0.005,
+    "grad_clip": 10.0,
+    "steps": {
+      "task": 0,
+      "world": 0,
+      "value_mc": 2000,
+      "value": 4000,
+      "proposal": 1500
+    },
+    "log_every": 1000,
+    "checkpoint_every": 2000,
+    "validation_transitions": 4096,
+    "critic_variant": "duration",
+    "anchor": "head0",
+    "value_mode": "task_fqe",
+    "value_gamma": 1.0,
+    "termination_loss": "balanced_corrected",
+    "proposal_time": true,
+    "wv_radius": 0.3,
+    "cand_radius": 0.15,
+    "candidates": 16,
+    "kappa": 0.5,
+    "p_edit": 0.1,
+    "edit_budget": 0.1,
+    "gate_margin": 0.0,
+    "modes": [
+      "task",
+      "bc_ensemble",
+      "random_p10",
+      "proposal_p10",
+      "planq_p10",
+      "guard_p10"
+    ],
+    "eval_episodes": 10,
+    "eval_chunk": 5,
+    "validation_seed0": 11810000,
+    "test_seed0": 2810000,
+    "reserved_panel_size": 100,
+    "device": "auto",
+    "threads": 2,
+    "time_budget_h": 1.5,
+    "preflight": true,
+    "auto_install": false,
+    "requirements": {
+      "gymnasium": "1.2.3",
+      "mujoco": "3.2.3",
+      "h5py": null
+    },
+    "windows_no_wmi": true,
+    "data_root": "E:\\World model\\talp_mujoco\\data_minari",
+    "data_search": [
+      "/kaggle/input",
+      "data_minari",
+      "../data_minari",
+      "talp_mujoco/data_minari",
+      "minari_mujoco10"
+    ],
+    "resume_search": [],
+    "warmstart_dir": "E:\\World model\\talp_mujoco\\logs\\c11_foundation_four_3seed_20261006_v1b",
+    "out_dir": "E:\\World model\\talp_mujoco\\logs\\c11_validation_20261006\\duration",
+    "sampler_salt_offset": 0,
+    "save_checkpoints": true
+  },
+  "code_fingerprint": "7ed8c7fdeab9abe6f753d49ec87ade11b428937e2708a45124eb83bca5d5e205",
+  "source_sha256": "aaef33cfc400b437e8704b54603157c97b6307223067756540ca80cf1032be3c",
+  "device": "cpu",
+  "packages": {
+    "torch": "2.7.1",
+    "numpy": "2.5.3",
+    "h5py": "3.15.1",
+    "gymnasium": "1.2.3",
+    "mujoco": "3.2.3"
+  },
+  "status": "complete",
+  "claim_status": "exploratory; SOTA not tested",
+  "datasets": {
+    "hopper-medium": {
+      "status": "complete",
+      "path": "E:\\World model\\talp_mujoco\\logs\\c11_validation_20261006\\duration\\hopper-medium.json"
+    },
+    "walker2d-medium": {
+      "status": "complete",
+      "path": "E:\\World model\\talp_mujoco\\logs\\c11_validation_20261006\\duration\\walker2d-medium.json"
+    },
+    "halfcheetah-medium": {
+      "status": "complete",
+      "path": "E:\\World model\\talp_mujoco\\logs\\c11_validation_20261006\\duration\\halfcheetah-medium.json"
+    },
+    "ant-medium": {
+      "status": "complete",
+      "path": "E:\\World model\\talp_mujoco\\logs\\c11_validation_20261006\\duration\\ant-medium.json"
+    }
+  },
+  "seconds": 91.68700000000536
+}

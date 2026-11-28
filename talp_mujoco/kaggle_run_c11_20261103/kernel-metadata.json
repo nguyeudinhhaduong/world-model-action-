@@ -1,0 +1,18 @@
+{
+  "competition_sources": [],
+  "id": "duong125/talp-c11-full-20261103-79a20f",
+  "enable_gpu": true,
+  "kernel_type": "script",
+  "kernel_sources": [],
+  "dataset_sources": [
+    "duong125/mujicoco"
+  ],
+  "is_private": true,
+  "model_sources": [],
+  "enable_internet": true,
+  "language": "python",
+  "title": "TALP C11 Full 20261103 79a20f",
+  "code_file": "talp_c11_kaggle.py",
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+  "docker_image_pinning_type": "original"
+}

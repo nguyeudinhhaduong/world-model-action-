@@ -1,0 +1,12 @@
+{
+  "pid": 12484,
+  "cmdline": [
+    "C:\\Users\\DUONG\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-c",
+    "import torch,pytest; torch.set_num_threads(2); raise SystemExit(pytest.main(['-q','-p','no:cacheprovider','test_talp10_pro.py','test_talp10_residual_transport.py','test_talp10_pro_kaggle.py']))"
+  ],
+  "cwd": "E:\\World model\\talp_mujoco\\code",
+  "create_time": 1791216584.9097664,
+  "stopped": true,
+  "stopped_unix": 1791219026.0212123
+}

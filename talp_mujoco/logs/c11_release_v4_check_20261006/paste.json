@@ -1,0 +1,7 @@
+{
+  "profile": "smoke",
+  "data_root": "E:\\World model\\talp_mujoco\\data_minari",
+  "preflight": true,
+  "resume_search": [],
+  "out_dir": "E:\\World model\\talp_mujoco\\logs\\c11_release_v4_check_20261006\\pasted_output"
+}

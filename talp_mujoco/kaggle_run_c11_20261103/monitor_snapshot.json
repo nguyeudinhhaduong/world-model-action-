@@ -1,0 +1,158 @@
+{
+  "captured_utc": "2026-11-03T10:05:43.045578+00:00",
+  "kernel": "duong125/talp-c11-full-20261103-79a20f",
+  "version": 2,
+  "status": "{\"status\": \"RUNNING\", \"failureMessage\": null}",
+  "events": [
+    {
+      "stream_name": "stdout",
+      "time": 1.732417018,
+      "data": "[C11 0.0s] Installing ['gymnasium==1.2.3', 'mujoco==3.2.3', 'h5py==3.15.1']\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 7.819306451,
+      "data": "     \u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081 44.4/44.4 kB 1.1 MB/s eta 0:00:00\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 8.251208825,
+      "data": "   \u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081 952.1/952.1 kB 15.7 MB/s eta 0:00:00\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 8.340692447,
+      "data": "   \u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081 6.2/6.2 MB 86.3 MB/s eta 0:00:00\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 8.416186102,
+      "data": "   \u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081 5.1/5.1 MB 93.6 MB/s eta 0:00:00\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 8.465359299,
+      "data": "   \u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081\u00e2\u0094\u0081 248.5/248.5 kB 7.7 MB/s eta 0:00:00\n"
+    },
+    {
+      "stream_name": "stderr",
+      "time": 12.724230994,
+      "data": "ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"
+    },
+    {
+      "stream_name": "stderr",
+      "time": 12.724258062,
+      "data": "kaggle-environments 1.29.3 requires gymnasium==1.2.0, but you have gymnasium 1.2.3 which is incompatible.\n"
+    },
+    {
+      "stream_name": "stderr",
+      "time": 12.724263024999999,
+      "data": "dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 28.304997754,
+      "data": "[C11 0.0s] talp-c11-standalone-20261006-v6-data-discovery full train duration device=cuda; argv ignored\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 30.103800671,
+      "data": "[C11 1.8s] Data hopper-simple: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/hopper/simple-v0/data\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 30.104082677,
+      "data": "[C11 1.8s] Data hopper-medium: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/hopper/medium-v0/data\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 30.106765161,
+      "data": "[C11 1.8s] Data hopper-expert: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/hopper/expert-v0/data\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 30.106776984,
+      "data": "[C11 1.8s] Data walker2d-simple: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/walker2d/simple-v0/data\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 30.106781705,
+      "data": "[C11 1.8s] Data walker2d-medium: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/walker2d/medium-v0/data\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 30.10678568,
+      "data": "[C11 1.8s] Data walker2d-expert: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/walker2d/expert-v0/data\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 30.106825937,
+      "data": "[C11 1.8s] Data halfcheetah-simple: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/halfcheetah/simple-v0/data\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 30.106831338,
+      "data": "[C11 1.8s] Data halfcheetah-medium: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/halfcheetah/medium-v0/data\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 30.107103846,
+      "data": "[C11 1.8s] Data halfcheetah-expert: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/halfcheetah/expert-v0/data\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 30.107479073,
+      "data": "[C11 1.8s] Data ant-medium: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/ant/medium-v0/data\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 199.882188446,
+      "data": "[C11 171.6s] hopper-simple duration task 10000/150000 loss=0.367582\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 322.045795857,
+      "data": "[C11 293.8s] hopper-simple duration task 20000/150000 loss=0.352968\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 447.956789103,
+      "data": "[C11 419.7s] hopper-simple duration task 30000/150000 loss=0.34943\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 574.317355122,
+      "data": "[C11 546.0s] hopper-simple duration task 40000/150000 loss=0.351837\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 700.527771238,
+      "data": "[C11 672.2s] hopper-simple duration task 50000/150000 loss=0.347978\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 826.629683328,
+      "data": "[C11 798.3s] hopper-simple duration task 60000/150000 loss=0.348358\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 952.683914391,
+      "data": "[C11 924.4s] hopper-simple duration task 70000/150000 loss=0.342744\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 1078.735776925,
+      "data": "[C11 1050.4s] hopper-simple duration task 80000/150000 loss=0.338937\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 1204.737717421,
+      "data": "[C11 1176.4s] hopper-simple duration task 90000/150000 loss=0.339185\n"
+    },
+    {
+      "stream_name": "stdout",
+      "time": 1330.75879363,
+      "data": "[C11 1302.5s] hopper-simple duration task 100000/150000 loss=0.336737\n"
+    }
+  ]
+}

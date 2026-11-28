@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "horizon_zero": true,
+  "finite_targets": true,
+  "candidate_bounds": true,
+  "environment_shapes": true,
+  "reset_seed": 11810000
+}

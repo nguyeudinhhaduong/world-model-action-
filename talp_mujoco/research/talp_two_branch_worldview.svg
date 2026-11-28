@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 700" width="1180" height="700" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="1180" height="700" fill="#ffffff"/>
+
+  <text x="30" y="38" font-size="22" font-weight="700" fill="#0f172a">TALP hai nhánh — chế độ worldview (cấu hình mạnh nhất, pilot 25/09/2026)</text>
+  <text x="30" y="62" font-size="13.5" fill="#475569">Đường liền: dùng lúc suy luận. Đường đứt: chỉ dùng lúc train. Mọi thành phần học từ dữ liệu Minari cố định; MuJoCo chỉ để chấm.</text>
+
+  <!-- Input -->
+  <rect x="30" y="200" width="130" height="80" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="95" y="232" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">state sₜ</text>
+  <text x="95" y="254" text-anchor="middle" font-size="12" fill="#475569">chuẩn hóa z-score</text>
+  <text x="95" y="270" text-anchor="middle" font-size="12" fill="#475569">không a₍ₜ₋₁₎, r₍ₜ₋₁₎</text>
+
+  <!-- Task branch -->
+  <rect x="220" y="95" width="330" height="120" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="385" y="122" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">Nhánh task — BC state-only</text>
+  <text x="385" y="146" text-anchor="middle" font-size="12.5" fill="#1e3a8a">Linear 256 → LayerNorm → SiLU</text>
+  <text x="385" y="164" text-anchor="middle" font-size="12.5" fill="#1e3a8a">Linear 256 → SiLU → Linear → tanh</text>
+  <text x="385" y="186" text-anchor="middle" font-size="12" fill="#334155">encoder riêng, nhận gradient BC</text>
+  <text x="385" y="203" text-anchor="middle" font-size="12" fill="#334155">loss ‖π_task(s) − a_data‖², 5.000 update</text>
+
+  <!-- Worldview branch -->
+  <rect x="220" y="265" width="330" height="130" rx="12" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="385" y="292" text-anchor="middle" font-size="16" font-weight="700" fill="#7c2d12">Nhánh worldview — residual</text>
+  <text x="385" y="316" text-anchor="middle" font-size="12.5" fill="#7c2d12">g(s): Linear 256 → SiLU → Linear 256 → SiLU → Linear</text>
+  <text x="385" y="340" text-anchor="middle" font-size="13" fill="#7c2d12">a_wv = clip(a_task + 0,3·tanh g(s), −1, 1)</text>
+  <text x="385" y="362" text-anchor="middle" font-size="12" fill="#334155">loss TD3+BC: −λ·min Q(s, a_wv) + ‖a_wv − a_data‖²</text>
+  <text x="385" y="380" text-anchor="middle" font-size="12" fill="#334155">λ = 2,5 / mean|Q|, 3.000 update</text>
+
+  <!-- a_task / a_wv nodes -->
+  <rect x="600" y="130" width="110" height="46" rx="23" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="655" y="159" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">a_task</text>
+  <rect x="600" y="306" width="110" height="46" rx="23" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+  <text x="655" y="335" text-anchor="middle" font-size="15" font-weight="700" fill="#7c2d12">a_wv</text>
+
+  <!-- Schedule / selector -->
+  <rect x="770" y="185" width="190" height="120" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+  <text x="865" y="212" text-anchor="middle" font-size="16" font-weight="700" fill="#064e3b">Bộ trộn</text>
+  <text x="865" y="236" text-anchor="middle" font-size="12.5" fill="#064e3b">lịch sửa chung p = 0,1:</text>
+  <text x="865" y="256" text-anchor="middle" font-size="12.5" fill="#064e3b">bước được lịch chọn → a_wv</text>
+  <text x="865" y="276" text-anchor="middle" font-size="12.5" fill="#064e3b">bước còn lại → a_task</text>
+  <text x="865" y="294" text-anchor="middle" font-size="11.5" fill="#475569">coverage thực tế 9–10%</text>
+
+  <!-- Env -->
+  <rect x="1010" y="200" width="140" height="90" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="1080" y="232" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">MuJoCo</text>
+  <text x="1080" y="253" text-anchor="middle" font-size="12" fill="#475569">chỉ chấm policy</text>
+  <text x="1080" y="270" text-anchor="middle" font-size="12" fill="#475569">đã khóa</text>
+
+  <!-- inference arrows -->
+  <path d="M160,225 C190,225 190,155 218,155" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M160,255 C190,255 190,330 218,330" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="550" y1="153" x2="598" y2="153" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="550" y1="329" x2="598" y2="329" stroke="#c2410c" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- a_task feeds worldview residual -->
+  <path d="M640,176 C640,230 470,230 470,263" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="0" marker-end="url(#arr)"/>
+  <text x="560" y="222" font-size="11.5" fill="#1d4ed8">a_task làm gốc residual (detach)</text>
+  <path d="M710,153 C745,153 740,220 768,220" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M710,329 C745,329 740,270 768,270" fill="none" stroke="#c2410c" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="960" y1="245" x2="1008" y2="245" stroke="#047857" stroke-width="2.2" marker-end="url(#arr)"/>
+  <text x="984" y="236" text-anchor="middle" font-size="13" font-weight="700" fill="#064e3b">aₜ</text>
+  <path d="M1080,200 L1080,86 L95,86 L95,198" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="3 4" marker-end="url(#arr)"/>
+  <text x="640" y="80" text-anchor="middle" font-size="12" fill="#475569">sₜ₊₁ (vòng kín)</text>
+
+  <!-- Training-only region -->
+  <rect x="220" y="440" width="740" height="160" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="240" y="466" font-size="14" font-weight="700" fill="#475569">Chỉ lúc train</text>
+
+  <rect x="240" y="480" width="330" height="104" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.8"/>
+  <text x="405" y="506" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">Critic ensemble Q₁, Q₂</text>
+  <text x="405" y="528" text-anchor="middle" font-size="12.5" fill="#4c1d95">FQE của π_task, γ = 0,99, 10.000 update</text>
+  <text x="405" y="548" text-anchor="middle" font-size="12.5" fill="#4c1d95">target r + γ(1−d)·min Q̄(s′, π_task(s′))</text>
+  <text x="405" y="570" text-anchor="middle" font-size="11.5" fill="#b91c1c">γ = 0,99 lệch eval 1.000 bước — nguồn hại chính</text>
+
+  <rect x="610" y="480" width="330" height="104" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="1.8"/>
+  <text x="775" y="506" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12">World model ensemble × 4</text>
+  <text x="775" y="528" text-anchor="middle" font-size="12.5" fill="#713f12">(s, a) → Δs, r, logit done; 4.000 update</text>
+  <text x="775" y="548" text-anchor="middle" font-size="12.5" fill="#713f12">dùng cho chẩn đoán và bộ chọn đối chứng</text>
+  <text x="775" y="570" text-anchor="middle" font-size="11.5" fill="#713f12">không nằm trên đường action của chế độ này</text>
+
+  <path d="M405,480 C405,430 430,420 430,397" fill="none" stroke="#6d28d9" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+  <text x="440" y="428" font-size="11.5" fill="#6d28d9">gradient −λ·min Q</text>
+
+  <!-- Dataset -->
+  <rect x="30" y="480" width="150" height="104" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="105" y="510" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Minari</text>
+  <text x="105" y="530" text-anchor="middle" font-size="12" fill="#475569">split episode 90/10</text>
+  <text x="105" y="548" text-anchor="middle" font-size="12" fill="#475569">(s, a, r, s′, done)</text>
+  <text x="105" y="566" text-anchor="middle" font-size="12" fill="#475569">~1 triệu transition</text>
+  <line x1="180" y1="532" x2="238" y2="532" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+  <path d="M130,480 C130,420 205,410 218,215" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+
+  <!-- Results -->
+  <text x="30" y="636" font-size="13.5" font-weight="700" fill="#0f172a">Pilot (normalized D4RL, 30 ep/seed, reset 141007+):</text>
+  <text x="30" y="658" font-size="13" fill="#334155">Walker2d-medium 131,2 vs task 128,4 (3 seed) · Hopper-simple 94,0 vs 90,9 · Ant-medium 118,3 / 119,0 vs 108,7 / 102,7 (seed 201/202)</text>
+  <text x="30" y="680" font-size="13" fill="#334155">Không thắng: Hopper-medium 103,2 vs 105,6 · HalfCheetah-medium 12,7 vs 14,1. Chưa cùng protocol GFP (1 triệu update, 8 seed).</text>
+</svg>

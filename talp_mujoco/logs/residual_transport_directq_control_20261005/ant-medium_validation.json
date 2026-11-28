@@ -1,0 +1,540 @@
+{
+  "version": "talp10-residual-transport-exploratory-v1",
+  "exploratory": true,
+  "signature": "974f754b976d1cc1144905db48627984605b506a92b4471c0f52c82d20c71750",
+  "dataset": "ant-medium",
+  "config": {
+    "datasets": [
+      "hopper-medium",
+      "walker2d-medium",
+      "halfcheetah-medium",
+      "ant-medium"
+    ],
+    "seeds": [
+      501,
+      502,
+      503
+    ],
+    "split_seed": 20261005,
+    "val_frac": 0.05,
+    "test_frac": 0.05,
+    "max_episodes": 128,
+    "batch": 64,
+    "hidden": 64,
+    "depth": 2,
+    "task_heads": 3,
+    "world_members": 4,
+    "lr": 0.0003,
+    "world_lr": 0.001,
+    "steps": {
+      "task": 5000,
+      "world": 2000,
+      "value": 2000,
+      "proposal": 1000
+    },
+    "log_every": 1000,
+    "wv_radius": 0.3,
+    "cand_radius": 0.15,
+    "candidates": 16,
+    "kappa": 0.5,
+    "value_gamma": 1.0,
+    "value_mode": "task_fqe",
+    "proposal_time": true,
+    "termination_loss": "balanced_corrected",
+    "p_edit": 0.1,
+    "edit_budget": 0.1,
+    "gate_margin": 0.0,
+    "modes": [
+      "bc1",
+      "task",
+      "random_p10",
+      "wvta_p10",
+      "wvta_all",
+      "planq_p10",
+      "plan_p10",
+      "plan_all",
+      "guard_p10",
+      "guard_all"
+    ],
+    "eval_episodes": 20,
+    "eval_chunk": 5,
+    "validation_seed0": 1810000,
+    "test_seed0": 2810000
+  },
+  "data": {
+    "dataset_id": "mujoco/ant/medium-v0",
+    "data_sha256": "c8b0b02ba2c04431dfc47e3519c47f8794800980edeaac4153b8e2d3c4ef2851",
+    "metadata_sha256": "db531cb7fba8e9c5bf7a9aec715eb4338d8bd4bd8090161c0ad736d54761fc60",
+    "split_sha256": "9ce78fd5bbb0cacc720a36b1e7848b14da4da3412360ec0d6e8c5d7c3100e4f7"
+  },
+  "calibration": {
+    "source_split": "offline validation, used for method calibration; not an evaluation test",
+    "selection": "fixed reward-independent random transition subset",
+    "transition_indices": [
+      108984,
+      117482,
+      116981,
+      117036,
+      78189,
+      94435,
+      74620,
+      117201,
+      74470,
+      41072,
+      94786,
+      117260,
+      117156,
+      95015,
+      109718,
+      40439,
+      109911,
+      117049,
+      74505,
+      117111,
+      117856,
+      94256,
+      78629,
+      78354,
+      109200,
+      109396,
+      94927,
+      74597,
+      94411,
+      109152,
+      94378,
+      41214,
+      77929,
+      117015,
+      95197,
+      75174,
+      78136,
+      95039,
+      41092,
+      94349,
+      94652,
+      74706,
+      40605,
+      78733,
+      117437,
+      78125,
+      78700,
+      41240,
+      41135,
+      109804,
+      117863,
+      41288,
+      77974,
+      41213,
+      94719,
+      40462,
+      94655,
+      109298,
+      109461,
+      78331,
+      109817,
+      109737,
+      40618,
+      78068
+    ],
+    "indices_sha256": "c95762b72ea96843bd9d88317d57684c29f1e8f0628bdb030bfe29cee43c16cc",
+    "bank_size": 64,
+    "neighbors": 4,
+    "model_parameters_updated": false,
+    "assumption": "local logged-action residuals approximate common additive next-state errors for candidate pairs",
+    "coverage_guarantee": null
+  },
+  "original_train_validation": {
+    "task_rmse": [
+      0.22182191908359528,
+      0.2215968370437622,
+      0.22207993268966675
+    ],
+    "world_next_rmse": [
+      0.5579166412353516,
+      0.5576944351196289,
+      0.556563675403595
+    ],
+    "termination_brier": [
+      0.00017348636174574494,
+      0.00017349765403196216,
+      0.00017351201677229255
+    ],
+    "termination_brier_constant_train_prevalence": [
+      0.00017349749396089464,
+      0.00017349749396089464,
+      0.00017349749396089464
+    ],
+    "termination_prob_on_positive": [
+      0.00027262914227321744,
+      0.00016634432540740818,
+      0.0002064784348476678
+    ],
+    "termination_prob_on_negative": [
+      0.00010388265218352899,
+      8.429094305029139e-05,
+      9.232459706254303e-05
+    ],
+    "termination_positive_count": [
+      1,
+      1,
+      1
+    ],
+    "termination_prevalence": [
+      0.00017352073336951435,
+      0.00017352073336951435,
+      0.00017352073336951435
+    ],
+    "world_reward_rmse_raw": [
+      0.2248086929321289,
+      0.21962317824363708,
+      0.242429718375206
+    ],
+    "task_fqe_bellman_rmse_raw": [
+      22.952207565307617,
+      27.15153694152832,
+      48.86909866333008
+    ]
+  },
+  "evaluation": {
+    "phase": "exploratory_online_validation",
+    "reset_seeds": [
+      3810000,
+      3810001,
+      3810002,
+      3810003,
+      3810004,
+      3810005
+    ],
+    "modes": {
+      "task": {
+        "returns": [
+          [
+            145.66368666573027,
+            2035.0240810705975,
+            4727.873485675068,
+            582.8686324564154,
+            5711.340558477549,
+            3361.916145177858
+          ],
+          [
+            77.28022063687948,
+            2331.1114473593498,
+            4401.234396159702,
+            2999.804269594743,
+            1340.4303032062319,
+            2384.7813805799638
+          ],
+          [
+            4996.488917283603,
+            4630.092057221129,
+            2148.213393168925,
+            -109.29499696349068,
+            85.20224006059217,
+            2873.592035662142
+          ]
+        ],
+        "lengths": [
+          [
+            47,
+            1000,
+            1000,
+            150,
+            1000,
+            616
+          ],
+          [
+            32,
+            421,
+            768,
+            584,
+            316,
+            399
+          ],
+          [
+            1000,
+            831,
+            1000,
+            1000,
+            38,
+            1000
+          ]
+        ],
+        "terminated": [
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "truncated": [
+          [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        ],
+        "edits": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "seconds": 2.9255142211914062
+      },
+      "planq_p10": {
+        "returns": [
+          [
+            4097.048913268898,
+            858.404313755664,
+            838.9136553933813,
+            2574.1552497048533,
+            5452.545167429063,
+            534.9313456210881
+          ],
+          [
+            142.81164274901337,
+            147.46602036586017,
+            923.4301266272319,
+            1218.9874889430216,
+            906.7531771061676,
+            225.42113984299826
+          ],
+          [
+            3603.267905397361,
+            3067.7465797523782,
+            3441.1617563295904,
+            4478.829625316605,
+            2150.1551717604452,
+            979.2942785663681
+          ]
+        ],
+        "lengths": [
+          [
+            825,
+            185,
+            174,
+            517,
+            1000,
+            115
+          ],
+          [
+            46,
+            43,
+            230,
+            1000,
+            180,
+            50
+          ],
+          [
+            661,
+            1000,
+            609,
+            1000,
+            446,
+            215
+          ]
+        ],
+        "terminated": [
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ]
+        ],
+        "truncated": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        "edits": [
+          [
+            72,
+            13,
+            14,
+            50,
+            89,
+            8
+          ],
+          [
+            4,
+            2,
+            21,
+            87,
+            14,
+            2
+          ],
+          [
+            55,
+            81,
+            56,
+            87,
+            34,
+            15
+          ]
+        ],
+        "seconds": 4.554635763168335
+      }
+    },
+    "summary": {
+      "task": {
+        "norm_mean": 66.82628304162867,
+        "norm_sd_seed": 6.082793672607023,
+        "norm_ci_seed": [
+          61.38381731599358,
+          73.39264970998192
+        ],
+        "norm_iqm_seed": 66.82628304162867,
+        "terminal_rate": 0.6111111111111112,
+        "edit_rate": 0.0
+      },
+      "planq_p10": {
+        "norm_mean": 54.82780136960765,
+        "norm_sd_seed": 29.30970497152323,
+        "norm_ci_seed": [
+          21.871089639400648,
+          77.97325326422511
+        ],
+        "norm_iqm_seed": 54.82780136960765,
+        "terminal_rate": 0.7777777777777778,
+        "edit_rate": 0.08486017357762778,
+        "paired_delta_norm": -11.99848167202102,
+        "paired_delta_ci_seed": [
+          -39.51272767659294,
+          12.270871165314597
+        ],
+        "paired_delta_seed": [
+          -8.753588504784716,
+          -39.51272767659294,
+          12.270871165314597
+        ],
+        "seeds_improved": 1,
+        "paired_episode_delta_p05": -84.16706545656321
+      }
+    },
+    "diagnostics": {
+      "task": {
+        "scheduled_live_opportunities": 0,
+        "positive_gate_rejections": 0,
+        "accepted_edits": 0,
+        "means_over_live_opportunities": {
+          "selected_gain": null,
+          "nearest_distance": null,
+          "residual_rms": null,
+          "sign_fraction": null,
+          "clipped_fraction": null
+        }
+      },
+      "planq_p10": {
+        "scheduled_live_opportunities": 757,
+        "positive_gate_rejections": 0,
+        "accepted_edits": 704,
+        "means_over_live_opportunities": {
+          "selected_gain": 7.299216581619243,
+          "nearest_distance": 4.018144451130964,
+          "residual_rms": 0.2702165508404118,
+          "sign_fraction": 0.6567040938450961,
+          "clipped_fraction": 0.0014638375147040367
+        }
+      }
+    },
+    "uncertainty_unit": "training seed, conditional on a small fixed reset panel; no confirmatory significance claim"
+  }
+}

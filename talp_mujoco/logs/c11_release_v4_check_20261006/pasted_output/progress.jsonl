@@ -1,0 +1,5 @@
+{"dataset": "hopper-medium", "phase": "task", "update": 4, "loss": 0.4860802888870239, "elapsed_s": 2.2030000000086147}
+{"dataset": "hopper-medium", "phase": "world", "update": 4, "loss": 14.007554054260254, "elapsed_s": 2.2179999999934807}
+{"dataset": "hopper-medium", "phase": "value", "update": 4, "loss": 0.03852636739611626, "elapsed_s": 2.2339999999967404}
+{"dataset": "hopper-medium", "phase": "value", "update": 8, "loss": 0.04479282349348068, "elapsed_s": 2.25}
+{"dataset": "hopper-medium", "phase": "proposal", "update": 4, "loss": -4.359957695007324, "elapsed_s": 2.2809999999881256}

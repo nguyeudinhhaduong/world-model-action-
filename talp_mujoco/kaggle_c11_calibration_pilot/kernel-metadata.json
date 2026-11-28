@@ -1,0 +1,20 @@
+{
+  "id": "duong125/talp-c11-calibration-pilot-20261103-827e97",
+  "title": "TALP C11 Calibration Pilot 20261103 827e97",
+  "code_file": "talp_c11_calibration_pilot.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "duong125/mujicoco"
+  ],
+  "kernel_sources": [
+    "duong125/fork-of-world-model"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+  "docker_image_pinning_type": "original"
+}

@@ -1,0 +1,39 @@
+{
+  "audit_date_local": "2026-10-06",
+  "version": "talp-c11-standalone-20261006-v5-audited",
+  "code_fingerprint": "c9387b344aa5d53b2e2c91d512557b7c203b061d26626795d56f5d4d60452348",
+  "source_before_sha256": "6cd24df7fddd2205d8d28767a7caa41da47e581b86a6bd712f73188185c53030",
+  "source_after_sha256": "9a6902b2365807ea6eb05b9072add068904600ff3e5b25e9b46edabd993d048e",
+  "full_training_seeds_before": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "full_training_seeds_after": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508
+  ],
+  "full_eval_episodes_before": 50,
+  "full_eval_episodes_after": 100,
+  "nominal_optimizer_updates_per_seed_dataset": 300000,
+  "expected_rollouts_full": 48000,
+  "audit_script_runs_training_or_rollouts": false,
+  "historical_analysis_exact_match": true,
+  "corpus_datasets_checked": 10,
+  "packages": {
+    "torch": "2.7.1",
+    "numpy": "2.5.3",
+    "h5py": "3.15.1",
+    "gymnasium": "1.2.3",
+    "mujoco": "3.2.3"
+  },
+  "gfp_commit": "1abbd5f0e287caf9bda70e7bc655d0a499ac8401"
+}

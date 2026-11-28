@@ -1,0 +1,540 @@
+{
+  "version": "talp10-residual-transport-exploratory-v1",
+  "exploratory": true,
+  "signature": "974f754b976d1cc1144905db48627984605b506a92b4471c0f52c82d20c71750",
+  "dataset": "walker2d-medium",
+  "config": {
+    "datasets": [
+      "hopper-medium",
+      "walker2d-medium",
+      "halfcheetah-medium",
+      "ant-medium"
+    ],
+    "seeds": [
+      501,
+      502,
+      503
+    ],
+    "split_seed": 20261005,
+    "val_frac": 0.05,
+    "test_frac": 0.05,
+    "max_episodes": 128,
+    "batch": 64,
+    "hidden": 64,
+    "depth": 2,
+    "task_heads": 3,
+    "world_members": 4,
+    "lr": 0.0003,
+    "world_lr": 0.001,
+    "steps": {
+      "task": 5000,
+      "world": 2000,
+      "value": 2000,
+      "proposal": 1000
+    },
+    "log_every": 1000,
+    "wv_radius": 0.3,
+    "cand_radius": 0.15,
+    "candidates": 16,
+    "kappa": 0.5,
+    "value_gamma": 1.0,
+    "value_mode": "task_fqe",
+    "proposal_time": true,
+    "termination_loss": "balanced_corrected",
+    "p_edit": 0.1,
+    "edit_budget": 0.1,
+    "gate_margin": 0.0,
+    "modes": [
+      "bc1",
+      "task",
+      "random_p10",
+      "wvta_p10",
+      "wvta_all",
+      "planq_p10",
+      "plan_p10",
+      "plan_all",
+      "guard_p10",
+      "guard_all"
+    ],
+    "eval_episodes": 20,
+    "eval_chunk": 5,
+    "validation_seed0": 1810000,
+    "test_seed0": 2810000
+  },
+  "data": {
+    "dataset_id": "mujoco/walker2d/medium-v0",
+    "data_sha256": "f90c7cf09bb410713422b6e8a4bb554ffc295940491d0ecb8d1974cea2c68e10",
+    "metadata_sha256": "41e1b9a5560eaffdc414a97c2ccf004535e50a10dd1855bbb386980e10cd686b",
+    "split_sha256": "986eef5918c2b79fdbc430bfc7331e92a1d58f0a6e3acb70e8534e3498a4c855"
+  },
+  "calibration": {
+    "source_split": "offline validation, used for method calibration; not an evaluation test",
+    "selection": "fixed reward-independent random transition subset",
+    "transition_indices": [
+      94878,
+      117145,
+      116624,
+      116679,
+      75325,
+      94005,
+      44275,
+      116851,
+      44118,
+      22673,
+      94370,
+      116912,
+      116806,
+      94608,
+      111349,
+      22014,
+      111550,
+      116693,
+      44155,
+      116759,
+      117535,
+      76066,
+      75783,
+      75497,
+      110808,
+      111014,
+      94517,
+      44251,
+      93981,
+      110760,
+      93945,
+      22821,
+      44967,
+      116659,
+      94799,
+      44852,
+      75270,
+      94633,
+      22694,
+      93915,
+      94230,
+      44365,
+      22187,
+      75892,
+      117097,
+      75259,
+      75858,
+      22848,
+      22739,
+      111438,
+      117541,
+      22898,
+      45014,
+      22820,
+      94301,
+      22038,
+      94235,
+      110912,
+      111081,
+      75472,
+      111451,
+      111369,
+      22200,
+      75199
+    ],
+    "indices_sha256": "e5344e06fe9ef1a5301618c67d06d36143fc0806462a4bfff436138430b2f9c6",
+    "bank_size": 64,
+    "neighbors": 4,
+    "model_parameters_updated": false,
+    "assumption": "local logged-action residuals approximate common additive next-state errors for candidate pairs",
+    "coverage_guarantee": null
+  },
+  "original_train_validation": {
+    "task_rmse": [
+      0.22679325938224792,
+      0.2280646562576294,
+      0.22828641533851624
+    ],
+    "world_next_rmse": [
+      0.1813488006591797,
+      0.1810452789068222,
+      0.1773134469985962
+    ],
+    "termination_brier": [
+      7.044609873219088e-08,
+      6.581485649803653e-07,
+      4.5419736238727637e-07
+    ],
+    "termination_brier_constant_train_prevalence": [
+      6.86703405250455e-09,
+      6.86703405250455e-09,
+      6.86703405250455e-09
+    ],
+    "termination_prob_on_positive": [
+      null,
+      null,
+      null
+    ],
+    "termination_prob_on_negative": [
+      5.300852717482485e-05,
+      9.777178638614714e-05,
+      0.00010443762585055083
+    ],
+    "termination_positive_count": [
+      0,
+      0,
+      0
+    ],
+    "termination_prevalence": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "world_reward_rmse_raw": [
+      0.06273535639047623,
+      0.07143998891115189,
+      0.06266365945339203
+    ],
+    "task_fqe_bellman_rmse_raw": [
+      42.7369270324707,
+      49.27433395385742,
+      40.24265670776367
+    ]
+  },
+  "evaluation": {
+    "phase": "exploratory_online_validation",
+    "reset_seeds": [
+      3810000,
+      3810001,
+      3810002,
+      3810003,
+      3810004,
+      3810005
+    ],
+    "modes": {
+      "task": {
+        "returns": [
+          [
+            3015.0913186406874,
+            1127.1832729654645,
+            905.1984169374742,
+            1162.4266050061576,
+            1200.1813548344246,
+            1158.505472471036
+          ],
+          [
+            419.5900595684671,
+            524.9748004582528,
+            505.8479789705555,
+            522.4377228913006,
+            511.60345991719134,
+            521.4650500566535
+          ],
+          [
+            3194.6994917999805,
+            1044.8877506303788,
+            938.5425969210235,
+            890.5927458017192,
+            976.0738829363983,
+            911.1481685169489
+          ]
+        ],
+        "lengths": [
+          [
+            568,
+            251,
+            220,
+            258,
+            263,
+            257
+          ],
+          [
+            132,
+            153,
+            148,
+            150,
+            147,
+            152
+          ],
+          [
+            598,
+            239,
+            229,
+            215,
+            231,
+            219
+          ]
+        ],
+        "terminated": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "truncated": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "edits": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "seconds": 0.6658623218536377
+      },
+      "planq_p10": {
+        "returns": [
+          [
+            1373.5839897713818,
+            569.9846445335023,
+            1000.0322505840801,
+            2094.6625934598796,
+            2806.2278778004156,
+            1126.7419722192237
+          ],
+          [
+            1994.7455369421357,
+            2315.7820692286327,
+            453.04809711196344,
+            769.1815152112611,
+            514.3646319915008,
+            3008.7316467678884
+          ],
+          [
+            879.6817218908835,
+            3756.395852458465,
+            2351.8443938358664,
+            641.8596713315022,
+            959.0767991857205,
+            2089.939254997461
+          ]
+        ],
+        "lengths": [
+          [
+            302,
+            157,
+            238,
+            402,
+            521,
+            251
+          ],
+          [
+            399,
+            440,
+            137,
+            194,
+            148,
+            559
+          ],
+          [
+            217,
+            668,
+            452,
+            171,
+            230,
+            408
+          ]
+        ],
+        "terminated": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "truncated": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "edits": [
+          [
+            24,
+            10,
+            22,
+            38,
+            38,
+            20
+          ],
+          [
+            34,
+            31,
+            12,
+            18,
+            10,
+            45
+          ],
+          [
+            13,
+            56,
+            45,
+            15,
+            20,
+            33
+          ]
+        ],
+        "seconds": 2.1108877658843994
+      }
+    },
+    "summary": {
+      "task": {
+        "norm_mean": 23.599948726096468,
+        "norm_sd_seed": 11.073811555308918,
+        "norm_ci_seed": [
+          10.87765829542746,
+          31.07320769944954
+        ],
+        "norm_iqm_seed": 23.599948726096468,
+        "terminal_rate": 1.0,
+        "edit_rate": 0.0
+      },
+      "planq_p10": {
+        "norm_mean": 34.70391053858696,
+        "norm_sd_seed": 3.493917459151389,
+        "norm_ci_seed": [
+          32.535037891647725,
+          38.73443796594016
+        ],
+        "norm_iqm_seed": 34.70391053858696,
+        "terminal_rate": 1.0,
+        "edit_rate": 0.0821174075330845,
+        "paired_delta_norm": 11.103961812490487,
+        "paired_delta_ci_seed": [
+          1.4618301921981818,
+          21.96459746274552
+        ],
+        "paired_delta_seed": [
+          1.4618301921981818,
+          21.96459746274552,
+          9.885457782527759
+        ],
+        "seeds_improved": 3,
+        "paired_episode_delta_p05": -37.95815248058348
+      }
+    },
+    "diagnostics": {
+      "task": {
+        "scheduled_live_opportunities": 0,
+        "positive_gate_rejections": 0,
+        "accepted_edits": 0,
+        "means_over_live_opportunities": {
+          "selected_gain": null,
+          "nearest_distance": null,
+          "residual_rms": null,
+          "sign_fraction": null,
+          "clipped_fraction": null
+        }
+      },
+      "planq_p10": {
+        "scheduled_live_opportunities": 510,
+        "positive_gate_rejections": 0,
+        "accepted_edits": 484,
+        "means_over_live_opportunities": {
+          "selected_gain": 23.292159878973866,
+          "nearest_distance": 1.1914997886501106,
+          "residual_rms": 0.1489484660619614,
+          "sign_fraction": 0.7616176480171727,
+          "clipped_fraction": 0.0
+        }
+      }
+    },
+    "uncertainty_unit": "training seed, conditional on a small fixed reset panel; no confirmatory significance claim"
+  }
+}

@@ -1,0 +1,225 @@
+[{"stream_name":"stderr","time":6.554880865,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.55494603,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.55495353,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.5549580899999995,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.115363847,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.115404401,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.115409846,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.115413819,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":8.37318612,"data":"[C11 0.0s] Installing ['gymnasium==1.2.3', 'mujoco==3.2.3', 'h5py==3.15.1']\n"}
+,{"stream_name":"stdout","time":10.542927773,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.4/44.4 kB 2.2 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":10.745162803,"data":"     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.4/44.4 kB 2.2 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":10.865791825,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 952.1/952.1 kB 39.4 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":10.945222856000001,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 88.7 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":11.010568082,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.1/5.1 MB 99.3 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":11.039010017,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 248.5/248.5 kB 12.1 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":11.06783997,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 952.1/952.1 kB 39.4 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":11.067878758,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 88.7 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":11.067884223,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.1/5.1 MB 99.3 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":11.067888701,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 248.5/248.5 kB 12.1 MB/s eta 0:00:00\n"}
+,{"stream_name":"stderr","time":14.872042626,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":14.872067748,"data":"kaggle-environments 1.29.3 requires gymnasium==1.2.0, but you have gymnasium 1.2.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":14.872071848000001,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":16.850516503,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":16.850554741,"data":"kaggle-environments 1.29.3 requires gymnasium==1.2.0, but you have gymnasium 1.2.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":16.8505594,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":16.850563359,"data":"\n"}
+,{"stream_name":"stderr","time":16.850566734,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":16.850570618,"data":"kaggle-environments 1.29.3 requires gymnasium==1.2.0, but you have gymnasium 1.2.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":16.850574179,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stdout","time":21.515030396,"data":"[C11 0.0s] talp-c11-standalone-20261006-v6-data-discovery full train duration device=cuda; argv ignored\n"}
+,{"stream_name":"stdout","time":22.064695155,"data":"[C11 0.6s] Data hopper-simple: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/hopper/simple-v0/data\n"}
+,{"stream_name":"stdout","time":22.065895987,"data":"[C11 0.6s] Data hopper-medium: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/hopper/medium-v0/data\n"}
+,{"stream_name":"stdout","time":22.066174344,"data":"[C11 0.6s] Data hopper-expert: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/hopper/expert-v0/data\n"}
+,{"stream_name":"stdout","time":22.067609233,"data":"[C11 0.6s] Data walker2d-simple: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/walker2d/simple-v0/data\n"}
+,{"stream_name":"stdout","time":22.068583452,"data":"[C11 0.6s] Data walker2d-medium: /kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/walker2d/medium-v0/data\n"}
+,{"stream_name":"stdout","time":174.210591663,"data":"[C11 152.7s] hopper-simple duration task 10000/150000 loss=0.367582\n"}
+,{"stream_name":"stdout","time":301.697517516,"data":"[C11 280.2s] hopper-simple duration task 20000/150000 loss=0.352968\n"}
+,{"stream_name":"stdout","time":428.900425609,"data":"[C11 407.4s] hopper-simple duration task 30000/150000 loss=0.34943\n"}
+,{"stream_name":"stdout","time":556.132526323,"data":"[C11 534.6s] hopper-simple duration task 40000/150000 loss=0.351837\n"}
+,{"stream_name":"stdout","time":683.684534008,"data":"[C11 662.2s] hopper-simple duration task 50000/150000 loss=0.347978\n"}
+,{"stream_name":"stdout","time":811.112930648,"data":"[C11 789.6s] hopper-simple duration task 60000/150000 loss=0.348358\n"}
+,{"stream_name":"stdout","time":938.449653514,"data":"[C11 916.9s] hopper-simple duration task 70000/150000 loss=0.342744\n"}
+,{"stream_name":"stdout","time":1065.590074074,"data":"[C11 1044.1s] hopper-simple duration task 80000/150000 loss=0.338937\n"}
+,{"stream_name":"stdout","time":1192.596942825,"data":"[C11 1171.1s] hopper-simple duration task 90000/150000 loss=0.339185\n"}
+,{"stream_name":"stdout","time":1319.631510602,"data":"[C11 1298.1s] hopper-simple duration task 100000/150000 loss=0.336737\n"}
+,{"stream_name":"stdout","time":1446.62760261,"data":"[C11 1425.1s] hopper-simple duration task 110000/150000 loss=0.34625\n"}
+,{"stream_name":"stdout","time":1573.664472258,"data":"[C11 1552.2s] hopper-simple duration task 120000/150000 loss=0.336658\n"}
+,{"stream_name":"stdout","time":1700.728929501,"data":"[C11 1679.2s] hopper-simple duration task 130000/150000 loss=0.338938\n"}
+,{"stream_name":"stdout","time":1827.866620763,"data":"[C11 1806.4s] hopper-simple duration task 140000/150000 loss=0.336358\n"}
+,{"stream_name":"stdout","time":1955.103732985,"data":"[C11 1933.6s] hopper-simple duration task 150000/150000 loss=0.333751\n"}
+,{"stream_name":"stdout","time":2126.262940328,"data":"[C11 2104.8s] hopper-simple duration world 10000/60000 loss=0.0275751\n"}
+,{"stream_name":"stdout","time":2297.400853312,"data":"[C11 2275.9s] hopper-simple duration world 20000/60000 loss=0.0252392\n"}
+,{"stream_name":"stdout","time":2468.612153755,"data":"[C11 2447.1s] hopper-simple duration world 30000/60000 loss=0.0152196\n"}
+,{"stream_name":"stdout","time":2639.930238836,"data":"[C11 2618.4s] hopper-simple duration world 40000/60000 loss=0.0174841\n"}
+,{"stream_name":"stdout","time":2811.354800228,"data":"[C11 2789.8s] hopper-simple duration world 50000/60000 loss=0.0207208\n"}
+,{"stream_name":"stdout","time":2982.792941438,"data":"[C11 2961.3s] hopper-simple duration world 60000/60000 loss=0.0148051\n"}
+,{"stream_name":"stdout","time":3154.852415249,"data":"[C11 3133.3s] hopper-simple duration value 10000/60000 loss=0.000560425\n"}
+,{"stream_name":"stdout","time":3326.636674614,"data":"[C11 3305.1s] hopper-simple duration value 20000/60000 loss=0.000821538\n"}
+,{"stream_name":"stdout","time":3498.097530907,"data":"[C11 3476.6s] hopper-simple duration value 30000/60000 loss=0.00149868\n"}
+,{"stream_name":"stdout","time":3669.839737669,"data":"[C11 3648.3s] hopper-simple duration value 40000/60000 loss=0.00158366\n"}
+,{"stream_name":"stdout","time":3841.526549386,"data":"[C11 3820.0s] hopper-simple duration value 50000/60000 loss=0.000997038\n"}
+,{"stream_name":"stdout","time":4012.915278551,"data":"[C11 3991.4s] hopper-simple duration value 60000/60000 loss=0.00138235\n"}
+,{"stream_name":"stdout","time":4822.599542072,"data":"[C11 4801.1s] hopper-simple duration proposal 10000/30000 loss=-19.6465\n"}
+,{"stream_name":"stdout","time":5632.870718968,"data":"[C11 5611.4s] hopper-simple duration proposal 20000/30000 loss=-19.6432\n"}
+,{"stream_name":"stdout","time":6441.629506059,"data":"[C11 6420.1s] hopper-simple duration proposal 30000/30000 loss=-19.6452\n"}
+,{"stream_name":"stdout","time":6580.331167575,"data":"[C11 6558.8s] hopper-simple duration task: raw=3175.757 edits=0\n"}
+,{"stream_name":"stdout","time":6722.209886083,"data":"[C11 6700.7s] hopper-simple duration bc_ensemble: raw=3179.312 edits=0\n"}
+,{"stream_name":"stdout","time":6865.703838079,"data":"[C11 6844.2s] hopper-simple duration random_p10: raw=3146.472 edits=71918\n"}
+,{"stream_name":"stdout","time":7009.356461952,"data":"[C11 6987.8s] hopper-simple duration proposal_p10: raw=3174.766 edits=72714\n"}
+,{"stream_name":"stdout","time":7160.574069825,"data":"[C11 7139.1s] hopper-simple duration planq_p10: raw=3177.274 edits=72538\n"}
+,{"stream_name":"stdout","time":7354.678017755,"data":"[C11 7333.2s] hopper-simple duration guard_p10: raw=3164.367 edits=72188\n"}
+,{"stream_name":"stdout","time":7498.460805648,"data":"[C11 7476.9s] hopper-medium duration task 10000/150000 loss=0.404739\n"}
+,{"stream_name":"stdout","time":7625.764905173,"data":"[C11 7604.3s] hopper-medium duration task 20000/150000 loss=0.389306\n"}
+,{"stream_name":"stdout","time":7753.100464539,"data":"[C11 7731.6s] hopper-medium duration task 30000/150000 loss=0.375718\n"}
+,{"stream_name":"stdout","time":7880.645386688,"data":"[C11 7859.1s] hopper-medium duration task 40000/150000 loss=0.371195\n"}
+,{"stream_name":"stdout","time":8008.038544497,"data":"[C11 7986.5s] hopper-medium duration task 50000/150000 loss=0.36305\n"}
+,{"stream_name":"stdout","time":8135.188303892,"data":"[C11 8113.7s] hopper-medium duration task 60000/150000 loss=0.363279\n"}
+,{"stream_name":"stdout","time":8262.42361585,"data":"[C11 8240.9s] hopper-medium duration task 70000/150000 loss=0.361914\n"}
+,{"stream_name":"stdout","time":8389.56798767,"data":"[C11 8368.1s] hopper-medium duration task 80000/150000 loss=0.355718\n"}
+,{"stream_name":"stdout","time":8516.691798639,"data":"[C11 8495.2s] hopper-medium duration task 90000/150000 loss=0.354389\n"}
+,{"stream_name":"stdout","time":8643.786843488,"data":"[C11 8622.3s] hopper-medium duration task 100000/150000 loss=0.355173\n"}
+,{"stream_name":"stdout","time":8771.249076452,"data":"[C11 8749.7s] hopper-medium duration task 110000/150000 loss=0.348321\n"}
+,{"stream_name":"stdout","time":8898.839545828,"data":"[C11 8877.3s] hopper-medium duration task 120000/150000 loss=0.346638\n"}
+,{"stream_name":"stdout","time":9026.187386151,"data":"[C11 9004.7s] hopper-medium duration task 130000/150000 loss=0.349383\n"}
+,{"stream_name":"stdout","time":9153.36789754,"data":"[C11 9131.9s] hopper-medium duration task 140000/150000 loss=0.346937\n"}
+,{"stream_name":"stdout","time":9280.870074618,"data":"[C11 9259.4s] hopper-medium duration task 150000/150000 loss=0.347119\n"}
+,{"stream_name":"stdout","time":9452.34265021,"data":"[C11 9430.8s] hopper-medium duration world 10000/60000 loss=0.0158555\n"}
+,{"stream_name":"stdout","time":9623.45431002,"data":"[C11 9601.9s] hopper-medium duration world 20000/60000 loss=0.0129038\n"}
+,{"stream_name":"stdout","time":9794.935458642,"data":"[C11 9773.4s] hopper-medium duration world 30000/60000 loss=0.0107242\n"}
+,{"stream_name":"stdout","time":9966.399377588,"data":"[C11 9944.9s] hopper-medium duration world 40000/60000 loss=0.00924535\n"}
+,{"stream_name":"stdout","time":10137.861137326,"data":"[C11 10116.3s] hopper-medium duration world 50000/60000 loss=0.0101199\n"}
+,{"stream_name":"stdout","time":10309.294253997,"data":"[C11 10287.8s] hopper-medium duration world 60000/60000 loss=0.00895882\n"}
+,{"stream_name":"stdout","time":10481.214284823,"data":"[C11 10459.7s] hopper-medium duration value 10000/60000 loss=0.000670273\n"}
+,{"stream_name":"stdout","time":10653.414292013,"data":"[C11 10631.9s] hopper-medium duration value 20000/60000 loss=0.00081319\n"}
+,{"stream_name":"stdout","time":10825.125177749,"data":"[C11 10803.6s] hopper-medium duration value 30000/60000 loss=0.000836603\n"}
+,{"stream_name":"stdout","time":10997.297091556,"data":"[C11 10975.8s] hopper-medium duration value 40000/60000 loss=0.00327138\n"}
+,{"stream_name":"stdout","time":11169.163446219,"data":"[C11 11147.7s] hopper-medium duration value 50000/60000 loss=0.00447341\n"}
+,{"stream_name":"stdout","time":11341.258521393,"data":"[C11 11319.7s] hopper-medium duration value 60000/60000 loss=0.0126585\n"}
+,{"stream_name":"stdout","time":12151.404651717,"data":"[C11 12129.9s] hopper-medium duration proposal 10000/30000 loss=-19.6223\n"}
+,{"stream_name":"stdout","time":12960.654864589,"data":"[C11 12939.1s] hopper-medium duration proposal 20000/30000 loss=-19.6157\n"}
+,{"stream_name":"stdout","time":13769.503713991,"data":"[C11 13748.0s] hopper-medium duration proposal 30000/30000 loss=-19.6362\n"}
+,{"stream_name":"stdout","time":13870.523032973,"data":"[C11 13849.0s] hopper-medium duration task: raw=2760.725 edits=0\n"}
+,{"stream_name":"stdout","time":13975.678077976,"data":"[C11 13954.2s] hopper-medium duration bc_ensemble: raw=2790.916 edits=0\n"}
+,{"stream_name":"stdout","time":14067.933971644,"data":"[C11 14046.4s] hopper-medium duration random_p10: raw=2327.811 edits=43664\n"}
+,{"stream_name":"stdout","time":14184.714978452,"data":"[C11 14163.2s] hopper-medium duration proposal_p10: raw=3076.468 edits=59995\n"}
+,{"stream_name":"stdout","time":14307.531151405,"data":"[C11 14286.0s] hopper-medium duration planq_p10: raw=3030.280 edits=58771\n"}
+,{"stream_name":"stdout","time":14471.583323658,"data":"[C11 14450.1s] hopper-medium duration guard_p10: raw=3064.389 edits=59371\n"}
+,{"stream_name":"stdout","time":14614.732807221,"data":"[C11 14593.2s] hopper-expert duration task 10000/150000 loss=0.391944\n"}
+,{"stream_name":"stdout","time":14741.965192326,"data":"[C11 14720.5s] hopper-expert duration task 20000/150000 loss=0.374753\n"}
+,{"stream_name":"stdout","time":14869.252413163,"data":"[C11 14847.7s] hopper-expert duration task 30000/150000 loss=0.361424\n"}
+,{"stream_name":"stdout","time":14996.246063622,"data":"[C11 14974.7s] hopper-expert duration task 40000/150000 loss=0.353331\n"}
+,{"stream_name":"stdout","time":15123.494858142,"data":"[C11 15102.0s] hopper-expert duration task 50000/150000 loss=0.349409\n"}
+,{"stream_name":"stdout","time":15250.894377502,"data":"[C11 15229.4s] hopper-expert duration task 60000/150000 loss=0.342132\n"}
+,{"stream_name":"stdout","time":15378.353788436,"data":"[C11 15356.8s] hopper-expert duration task 70000/150000 loss=0.340116\n"}
+,{"stream_name":"stdout","time":15505.854949703,"data":"[C11 15484.3s] hopper-expert duration task 80000/150000 loss=0.335078\n"}
+,{"stream_name":"stdout","time":15633.373377753,"data":"[C11 15611.9s] hopper-expert duration task 90000/150000 loss=0.341865\n"}
+,{"stream_name":"stdout","time":15760.686897725,"data":"[C11 15739.2s] hopper-expert duration task 100000/150000 loss=0.334676\n"}
+,{"stream_name":"stdout","time":15887.781064979,"data":"[C11 15866.3s] hopper-expert duration task 110000/150000 loss=0.339746\n"}
+,{"stream_name":"stdout","time":16014.987393434,"data":"[C11 15993.5s] hopper-expert duration task 120000/150000 loss=0.33923\n"}
+,{"stream_name":"stdout","time":16142.252273387,"data":"[C11 16120.7s] hopper-expert duration task 130000/150000 loss=0.336778\n"}
+,{"stream_name":"stdout","time":16269.739651288,"data":"[C11 16248.2s] hopper-expert duration task 140000/150000 loss=0.338799\n"}
+,{"stream_name":"stdout","time":16397.007737975,"data":"[C11 16375.5s] hopper-expert duration task 150000/150000 loss=0.329964\n"}
+,{"stream_name":"stdout","time":16568.112518841,"data":"[C11 16546.6s] hopper-expert duration world 10000/60000 loss=0.014684\n"}
+,{"stream_name":"stdout","time":16739.001843306,"data":"[C11 16717.5s] hopper-expert duration world 20000/60000 loss=0.00776759\n"}
+,{"stream_name":"stdout","time":16910.165299261,"data":"[C11 16888.7s] hopper-expert duration world 30000/60000 loss=0.0110185\n"}
+,{"stream_name":"stdout","time":17081.343975946,"data":"[C11 17059.8s] hopper-expert duration world 40000/60000 loss=0.00966127\n"}
+,{"stream_name":"stdout","time":17252.234253225,"data":"[C11 17230.7s] hopper-expert duration world 50000/60000 loss=0.00651427\n"}
+,{"stream_name":"stdout","time":17423.588681759,"data":"[C11 17402.1s] hopper-expert duration world 60000/60000 loss=0.0077339\n"}
+,{"stream_name":"stdout","time":17595.14987824,"data":"[C11 17573.6s] hopper-expert duration value 10000/60000 loss=0.000692644\n"}
+,{"stream_name":"stdout","time":17766.498012208,"data":"[C11 17745.0s] hopper-expert duration value 20000/60000 loss=0.00122044\n"}
+,{"stream_name":"stdout","time":17938.327069319,"data":"[C11 17916.8s] hopper-expert duration value 30000/60000 loss=0.000865371\n"}
+,{"stream_name":"stdout","time":18110.334845401,"data":"[C11 18088.8s] hopper-expert duration value 40000/60000 loss=0.000846335\n"}
+,{"stream_name":"stdout","time":18282.102400786,"data":"[C11 18260.6s] hopper-expert duration value 50000/60000 loss=0.000908098\n"}
+,{"stream_name":"stdout","time":18453.892031266,"data":"[C11 18432.4s] hopper-expert duration value 60000/60000 loss=0.00056372\n"}
+,{"stream_name":"stdout","time":19263.010326572,"data":"[C11 19241.5s] hopper-expert duration proposal 10000/30000 loss=-19.6625\n"}
+,{"stream_name":"stdout","time":20072.426857161,"data":"[C11 20050.9s] hopper-expert duration proposal 20000/30000 loss=-19.6658\n"}
+,{"stream_name":"stdout","time":20880.820909542,"data":"[C11 20859.3s] hopper-expert duration proposal 30000/30000 loss=-19.6687\n"}
+,{"stream_name":"stdout","time":21009.527593544,"data":"[C11 20988.0s] hopper-expert duration task: raw=3997.620 edits=0\n"}
+,{"stream_name":"stdout","time":21145.544517289,"data":"[C11 21124.0s] hopper-expert duration bc_ensemble: raw=4103.149 edits=0\n"}
+,{"stream_name":"stdout","time":21267.64712568,"data":"[C11 21246.1s] hopper-expert duration random_p10: raw=3561.098 edits=61302\n"}
+,{"stream_name":"stdout","time":21396.126903646,"data":"[C11 21374.6s] hopper-expert duration proposal_p10: raw=3862.461 edits=67077\n"}
+,{"stream_name":"stdout","time":21516.992137328,"data":"[C11 21495.5s] hopper-expert duration planq_p10: raw=3318.502 edits=56723\n"}
+,{"stream_name":"stdout","time":21688.853845965,"data":"[C11 21667.3s] hopper-expert duration guard_p10: raw=3605.746 edits=61614\n"}
+,{"stream_name":"stdout","time":21834.566384698,"data":"[C11 21813.1s] walker2d-simple duration task 10000/150000 loss=0.361715\n"}
+,{"stream_name":"stdout","time":21962.494212661,"data":"[C11 21941.0s] walker2d-simple duration task 20000/150000 loss=0.350945\n"}
+,{"stream_name":"stdout","time":22090.634608535,"data":"[C11 22069.1s] walker2d-simple duration task 30000/150000 loss=0.347848\n"}
+,{"stream_name":"stdout","time":22218.588989896,"data":"[C11 22197.1s] walker2d-simple duration task 40000/150000 loss=0.342114\n"}
+,{"stream_name":"stdout","time":22346.61292822,"data":"[C11 22325.1s] walker2d-simple duration task 50000/150000 loss=0.339521\n"}
+,{"stream_name":"stdout","time":22474.745175989,"data":"[C11 22453.2s] walker2d-simple duration task 60000/150000 loss=0.335936\n"}
+,{"stream_name":"stdout","time":22602.910857374,"data":"[C11 22581.4s] walker2d-simple duration task 70000/150000 loss=0.334236\n"}
+,{"stream_name":"stdout","time":22731.0392508,"data":"[C11 22709.5s] walker2d-simple duration task 80000/150000 loss=0.336162\n"}
+,{"stream_name":"stdout","time":22859.254934776,"data":"[C11 22837.7s] walker2d-simple duration task 90000/150000 loss=0.33307\n"}
+,{"stream_name":"stdout","time":22987.441534596,"data":"[C11 22965.9s] walker2d-simple duration task 100000/150000 loss=0.333911\n"}
+,{"stream_name":"stdout","time":23115.652640248,"data":"[C11 23094.1s] walker2d-simple duration task 110000/150000 loss=0.328795\n"}
+,{"stream_name":"stdout","time":23243.747415132,"data":"[C11 23222.2s] walker2d-simple duration task 120000/150000 loss=0.333695\n"}
+,{"stream_name":"stdout","time":23372.059163618,"data":"[C11 23350.5s] walker2d-simple duration task 130000/150000 loss=0.332593\n"}
+,{"stream_name":"stdout","time":23500.221805072,"data":"[C11 23478.7s] walker2d-simple duration task 140000/150000 loss=0.331089\n"}
+,{"stream_name":"stdout","time":23628.26374289,"data":"[C11 23606.7s] walker2d-simple duration task 150000/150000 loss=0.327899\n"}
+,{"stream_name":"stdout","time":23801.254279461,"data":"[C11 23779.7s] walker2d-simple duration world 10000/60000 loss=0.0533427\n"}
+,{"stream_name":"stdout","time":23974.253899893,"data":"[C11 23952.7s] walker2d-simple duration world 20000/60000 loss=0.0385731\n"}
+,{"stream_name":"stdout","time":24147.438307668,"data":"[C11 24125.9s] walker2d-simple duration world 30000/60000 loss=0.0303357\n"}
+,{"stream_name":"stdout","time":24320.544221191,"data":"[C11 24299.0s] walker2d-simple duration world 40000/60000 loss=0.0280685\n"}
+,{"stream_name":"stdout","time":24493.633442801,"data":"[C11 24472.1s] walker2d-simple duration world 50000/60000 loss=0.0287928\n"}
+,{"stream_name":"stdout","time":24666.714644534,"data":"[C11 24645.2s] walker2d-simple duration world 60000/60000 loss=0.0246014\n"}
+,{"stream_name":"stdout","time":24839.448495201,"data":"[C11 24817.9s] walker2d-simple duration value 10000/60000 loss=0.00204368\n"}
+,{"stream_name":"stdout","time":25012.007267269,"data":"[C11 24990.5s] walker2d-simple duration value 20000/60000 loss=0.00353567\n"}
+,{"stream_name":"stdout","time":25184.647987641,"data":"[C11 25163.1s] walker2d-simple duration value 30000/60000 loss=0.00404923\n"}
+,{"stream_name":"stdout","time":25357.225006763,"data":"[C11 25335.7s] walker2d-simple duration value 40000/60000 loss=0.00365012\n"}
+,{"stream_name":"stdout","time":25529.740912539,"data":"[C11 25508.2s] walker2d-simple duration value 50000/60000 loss=0.00435839\n"}
+,{"stream_name":"stdout","time":25702.413310292,"data":"[C11 25680.9s] walker2d-simple duration value 60000/60000 loss=0.00313332\n"}
+,{"stream_name":"stdout","time":26513.103551117,"data":"[C11 26491.6s] walker2d-simple duration proposal 10000/30000 loss=-19.6482\n"}
+,{"stream_name":"stdout","time":27323.546034957,"data":"[C11 27302.0s] walker2d-simple duration proposal 20000/30000 loss=-19.6429\n"}
+,{"stream_name":"stdout","time":28133.894356477,"data":"[C11 28112.4s] walker2d-simple duration proposal 30000/30000 loss=-19.6371\n"}
+,{"stream_name":"stdout","time":28289.32344151,"data":"[C11 28267.8s] walker2d-simple duration task: raw=4155.789 edits=0\n"}
+,{"stream_name":"stdout","time":28446.951550125,"data":"[C11 28425.4s] walker2d-simple duration bc_ensemble: raw=4155.832 edits=0\n"}
+,{"stream_name":"stdout","time":28608.141305752,"data":"[C11 28586.6s] walker2d-simple duration random_p10: raw=4153.423 edits=72610\n"}
+,{"stream_name":"stdout","time":28767.729604205,"data":"[C11 28746.2s] walker2d-simple duration proposal_p10: raw=4155.051 edits=72643\n"}
+,{"stream_name":"stdout","time":28934.876647942,"data":"[C11 28913.4s] walker2d-simple duration planq_p10: raw=4153.199 edits=72519\n"}
+,{"stream_name":"stdout","time":29145.41931345,"data":"[C11 29123.9s] walker2d-simple duration guard_p10: raw=4143.319 edits=72240\n"}
+,{"stream_name":"stdout","time":29292.720592854,"data":"[C11 29271.2s] walker2d-medium duration task 10000/150000 loss=0.268398\n"}
+,{"stream_name":"stdout","time":29420.735298316,"data":"[C11 29399.2s] walker2d-medium duration task 20000/150000 loss=0.254598\n"}
+,{"stream_name":"stdout","time":29548.884528841,"data":"[C11 29527.4s] walker2d-medium duration task 30000/150000 loss=0.25248\n"}
+,{"stream_name":"stdout","time":29676.658719219,"data":"[C11 29655.1s] walker2d-medium duration task 40000/150000 loss=0.247701\n"}
+,{"stream_name":"stdout","time":29804.505981875,"data":"[C11 29783.0s] walker2d-medium duration task 50000/150000 loss=0.245015\n"}
+,{"stream_name":"stdout","time":29932.689790308,"data":"[C11 29911.2s] walker2d-medium duration task 60000/150000 loss=0.246061\n"}
+,{"stream_name":"stdout","time":30061.018172944,"data":"[C11 30039.5s] walker2d-medium duration task 70000/150000 loss=0.241667\n"}
+,{"stream_name":"stdout","time":30189.415374218,"data":"[C11 30167.9s] walker2d-medium duration task 80000/150000 loss=0.240231\n"}
+,{"stream_name":"stdout","time":30317.88060207,"data":"[C11 30296.4s] walker2d-medium duration task 90000/150000 loss=0.239435\n"}
+,{"stream_name":"stdout","time":30445.943178083,"data":"[C11 30424.4s] walker2d-medium duration task 100000/150000 loss=0.240294\n"}
+,{"stream_name":"stdout","time":30573.858014422,"data":"[C11 30552.3s] walker2d-medium duration task 110000/150000 loss=0.240581\n"}
+,{"stream_name":"stdout","time":30702.231095419,"data":"[C11 30680.7s] walker2d-medium duration task 120000/150000 loss=0.238421\n"}
+,{"stream_name":"stdout","time":30830.604497092,"data":"[C11 30809.1s] walker2d-medium duration task 130000/150000 loss=0.238036\n"}
+,{"stream_name":"stdout","time":30959.026222583,"data":"[C11 30937.5s] walker2d-medium duration task 140000/150000 loss=0.237453\n"}
+,{"stream_name":"stdout","time":31087.42929915,"data":"[C11 31065.9s] walker2d-medium duration task 150000/150000 loss=0.236988\n"}
+,{"stream_name":"stdout","time":31260.890936612,"data":"[C11 31239.4s] walker2d-medium duration world 10000/60000 loss=0.0407628\n"}
+,{"stream_name":"stdout","time":31433.774972087,"data":"[C11 31412.3s] walker2d-medium duration world 20000/60000 loss=0.0256151\n"}
+,{"stream_name":"stdout","time":31606.682656697,"data":"[C11 31585.2s] walker2d-medium duration world 30000/60000 loss=0.0217916\n"}
+,{"stream_name":"stdout","time":31780.070947673,"data":"[C11 31758.6s] walker2d-medium duration world 40000/60000 loss=0.0190299\n"}
+,{"stream_name":"stdout","time":31953.147463852,"data":"[C11 31931.6s] walker2d-medium duration world 50000/60000 loss=0.0184551\n"}
+,{"stream_name":"stdout","time":32126.232533754,"data":"[C11 32104.7s] walker2d-medium duration world 60000/60000 loss=0.0159652\n"}
+,{"stream_name":"stdout","time":32298.953035727,"data":"[C11 32277.4s] walker2d-medium duration value 10000/60000 loss=0.00151282\n"}
+,{"stream_name":"stdout","time":32471.62353296,"data":"[C11 32450.1s] walker2d-medium duration value 20000/60000 loss=0.00323214\n"}
+,{"stream_name":"stdout","time":32644.52476677,"data":"[C11 32623.0s] walker2d-medium duration value 30000/60000 loss=0.00232394\n"}
+,{"stream_name":"stdout","time":32817.613437761,"data":"[C11 32796.1s] walker2d-medium duration value 40000/60000 loss=0.00209051\n"}
+,{"stream_name":"stdout","time":32991.065456855,"data":"[C11 32969.6s] walker2d-medium duration value 50000/60000 loss=0.00180466\n"}
+,{"stream_name":"stdout","time":33163.839563014,"data":"[C11 33142.3s] walker2d-medium duration value 60000/60000 loss=0.00127955\n"}
+,{"stream_name":"stdout","time":33974.321316083,"data":"[C11 33952.8s] walker2d-medium duration proposal 10000/30000 loss=-19.7373\n"}
+,{"stream_name":"stdout","time":34784.687682397,"data":"[C11 34763.2s] walker2d-medium duration proposal 20000/30000 loss=-19.7372\n"}
+,{"stream_name":"stdout","time":35595.094222226,"data":"[C11 35573.6s] walker2d-medium duration proposal 30000/30000 loss=-19.7318\n"}
+,{"stream_name":"stdout","time":35749.63651657,"data":"[C11 35728.1s] walker2d-medium duration task: raw=6047.016 edits=0\n"}
+,{"stream_name":"stdout","time":35922.842232725,"data":"[C11 35901.3s] walker2d-medium duration bc_ensemble: raw=6094.961 edits=0\n"}
+,{"stream_name":"stdout","time":36100.051288035,"data":"[C11 36078.5s] walker2d-medium duration random_p10: raw=6019.695 edits=72676\n"}
+,{"stream_name":"stdout","time":36266.378515384,"data":"[C11 36244.9s] walker2d-medium duration proposal_p10: raw=6059.925 edits=72726\n"}
+,{"stream_name":"stdout","time":36439.730416015,"data":"[C11 36418.2s] walker2d-medium duration planq_p10: raw=6021.100 edits=72523\n"}
+,{"stream_name":"stdout","time":36655.603274734,"data":"[C11 36634.1s] walker2d-medium duration guard_p10: raw=6022.825 edits=72543\n"}
+,{"stream_name":"stdout","time":36655.741190463,"data":"[C11 36634.2s] Finished complete; outputs=/kaggle/working/talp_c11_v6\n"}
+,{"stream_name":"stderr","time":36661.630331166,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":36661.63036297,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":36661.777928359,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":36661.777969466,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":36662.381521208,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":36662.704344501,"data":"[NbConvertApp] Writing 107082 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":36665.051964807,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":36666.255416111,"data":"[NbConvertApp] Writing 757270 bytes to __results__.html\n"}
+]

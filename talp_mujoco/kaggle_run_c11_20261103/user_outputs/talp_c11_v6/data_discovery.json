@@ -1,0 +1,45 @@
+{
+  "searched_inputs": {
+    "/kaggle/input": [
+      "datasets"
+    ],
+    "/kaggle/working/minari_mujoco10": "missing",
+    "/kaggle/working/minari_mujoco10.zip": "missing",
+    "/kaggle/working/data_minari": "missing",
+    "/kaggle/data_minari": "missing",
+    "/kaggle/working/talp_mujoco/data_minari": "missing"
+  },
+  "archives": [],
+  "available_dataset_ids": [
+    "mujoco/ant/medium-v0",
+    "mujoco/halfcheetah/expert-v0",
+    "mujoco/halfcheetah/medium-v0",
+    "mujoco/halfcheetah/simple-v0",
+    "mujoco/hopper/expert-v0",
+    "mujoco/hopper/medium-v0",
+    "mujoco/hopper/simple-v0",
+    "mujoco/walker2d/expert-v0",
+    "mujoco/walker2d/medium-v0",
+    "mujoco/walker2d/simple-v0"
+  ],
+  "missing_datasets": [],
+  "incomplete_sources": [],
+  "sources": {
+    "hopper-simple": [
+      "/kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/hopper/simple-v0/data"
+    ],
+    "hopper-medium": [
+      "/kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/hopper/medium-v0/data"
+    ],
+    "hopper-expert": [
+      "/kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/hopper/expert-v0/data"
+    ],
+    "walker2d-simple": [
+      "/kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/walker2d/simple-v0/data"
+    ],
+    "walker2d-medium": [
+      "/kaggle/input/datasets/duong125/mujicoco/minari_mujoco10/mujoco/walker2d/medium-v0/data"
+    ]
+  },
+  "preference": "extracted pairs first; ZIP fallback; no dataset selection changes"
+}

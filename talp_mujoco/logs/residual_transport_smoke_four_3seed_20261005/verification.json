@@ -1,0 +1,14 @@
+{
+  "datasets_completed": [
+    "hopper-medium",
+    "walker2d-medium",
+    "halfcheetah-medium",
+    "ant-medium"
+  ],
+  "finite_returns": true,
+  "original_checkpoints_unchanged": true,
+  "source_unchanged_during_run": true,
+  "online_test_used": false,
+  "oracle_labels_used_for_training": false,
+  "offline_validation_used_for_calibration": true
+}

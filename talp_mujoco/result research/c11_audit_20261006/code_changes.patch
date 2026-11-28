@@ -1,0 +1,137 @@
+--- talp_c11_v4_before_audit.py
++++ code/talp_c11_kaggle.py
+@@ -28,7 +28,7 @@
+ import traceback
+ import types
+ 
+-VERSION = "talp-c11-standalone-20261006-v4"
++VERSION = "talp-c11-standalone-20261006-v5-audited"
+ ON_KAGGLE = Path("/kaggle/working").is_dir()
+ 
+ # Toàn bộ setting người dùng nằm ở đây. Full = job GPU thực; pilot/smoke cho CPU.
+@@ -37,7 +37,7 @@
+     "datasets": ["hopper-simple", "hopper-medium", "hopper-expert", "walker2d-simple",
+                  "walker2d-medium", "walker2d-expert", "halfcheetah-simple", "halfcheetah-medium",
+                  "halfcheetah-expert", "ant-medium"],
+-    "seeds": [501, 502, 503, 504, 505],
++    "seeds": [501, 502, 503, 504, 505, 506, 507, 508],
+     "split_seed": 20261005, "val_frac": .05, "test_frac": .05, "max_episodes": None,
+     "batch": 1024, "hidden": 256, "depth": 3, "task_heads": 3, "world_members": 4,
+     "lr": 3e-4, "world_lr": 1e-3, "target_rate": .005, "grad_clip": 10.,
+@@ -48,10 +48,10 @@
+     "wv_radius": .3, "cand_radius": .15, "candidates": 16, "kappa": .5,
+     "p_edit": .1, "edit_budget": .1, "gate_margin": 0.,
+     "modes": ["task", "bc_ensemble", "random_p10", "proposal_p10", "planq_p10", "guard_p10"],
+-    "eval_episodes": 50, "eval_chunk": 10, "validation_seed0": 12_810_000,
++    "eval_episodes": 100, "eval_chunk": 10, "validation_seed0": 12_810_000,
+     "test_seed0": 2_810_000, "reserved_panel_size": 100,
+     "device": "auto", "threads": 2, "time_budget_h": 11.3, "preflight": True,
+-    "auto_install": ON_KAGGLE, "requirements": {"gymnasium": "1.2.3", "mujoco": "3.2.3", "h5py": None},
++    "auto_install": ON_KAGGLE, "requirements": {"gymnasium": "1.2.3", "mujoco": "3.2.3", "h5py": "3.15.1"},
+     "windows_no_wmi": sys.platform == "win32",
+     "data_root": None,
+     "data_search": ["/kaggle/input", "data_minari", "../data_minari", "talp_mujoco/data_minari", "minari_mujoco10"],
+@@ -260,9 +260,9 @@
+     """x [S,N,f] theo seed, idx [S,M] -> [S,M,f]."""
+     return x[torch.arange(x.shape[0], device=x.device)[:, None], idx]
+ 
+-def boot_ci(x: np.ndarray, n: int=5000, seed: int=0) -> tuple[float, float]:
++def boot_ci(x: np.ndarray, n: int=5000, seed: int=0) -> tuple[float | None, float | None]:
+     if len(x) < 2:
+-        return (float(x.mean()), float(x.mean()))
++        return (None, None)  # One training seed cannot estimate between-seed uncertainty.
+     rng = np.random.default_rng(seed)
+     mm = x[rng.integers(0, len(x), (n, len(x)))].mean(1)
+     return (float(np.percentile(mm, 2.5)), float(np.percentile(mm, 97.5)))
+@@ -402,8 +402,8 @@
+     if any((r['truncated'] and (not r['terminated']) and (r['length'] < t_max) for r in records)):
+         raise ValueError('Early truncation: explicitly define partial-episode targets before training')
+     collection_seeds = {r['seed'] for r in records if r['seed'] is not None}
+-    for key in ('validation_seed0', 'test_seed0'):
+-        if collection_seeds & set(range(cfg[key], cfg[key] + cfg['eval_episodes'])):
++    for key, size in (('validation_seed0', cfg['eval_episodes']), ('test_seed0', cfg['reserved_panel_size'])):
++        if collection_seeds & set(range(cfg[key], cfg[key] + size)):
+             raise ValueError('Evaluation reset seed overlaps offline collection')
+     cap = cfg['max_episodes']
+     if cap is not None and len(records) > cap:
+@@ -609,7 +609,9 @@
+         z = net(grouped(torch.cat((o, a, self.tau_feat(tau)), -1), 2)).view(S, 2, N, -1)
+         mask = (tau > 0).unsqueeze(1)
+         if self.variant == 'duration':
+-            L = self.duration_bound(tau).unsqueeze(1) * z[..., 0].sigmoid() * mask
++            bound = self.duration_bound(tau).unsqueeze(1)
++            # A live state includes this transition: L>=1, with L(s,a,1)=1 exactly.
++            L = (1 + (bound-1).clamp(min=0) * z[..., 0].sigmoid()) * mask
+             U = z[..., 1] * mask  # centered return, normalized by TRAIN return scale
+             return L, U
+         if self.variant == 'double_raw':
+@@ -747,7 +749,7 @@
+     o, a, tau = D.obs[idx], D.act[idx], D.tau[idx]
+     x, u = m.components(o, a, tau)
+     if phase == 'value_mc':
+-        return F.mse_loss(m.q_members(o, a, tau), D.rtg[idx].unsqueeze(1).expand_as(x))
++        return seed_mse(m.q_members(o, a, tau), D.rtg[idx].unsqueeze(1).expand_as(x), m.S)
+     with torch.no_grad():
+         tn = (tau-1).clamp(min=0)
+         an = m.base(D.nxt[idx])
+@@ -760,10 +762,30 @@
+             qn = m.q_members(D.nxt[idx], an, tn, target=True).mean(1)
+             y = D.rew[idx]*(D.rs/D.vs) + m.gamma*alive*qn
+     if m.variant == 'duration':
+-        return F.mse_loss(x/m.t_max, ly.unsqueeze(1).expand_as(x)/m.t_max) + F.mse_loss(u, uy.unsqueeze(1).expand_as(u))
++        return seed_mse(x/m.t_max, ly.unsqueeze(1).expand_as(x)/m.t_max, m.S) + seed_mse(u, uy.unsqueeze(1).expand_as(u), m.S)
+     if m.variant == 'double_raw':
+-        return F.mse_loss(x, y.unsqueeze(1).expand_as(x)) + F.mse_loss(u, y.unsqueeze(1).expand_as(u))
+-    return F.mse_loss(x, y.unsqueeze(1).expand_as(x))
++        return seed_mse(x, y.unsqueeze(1).expand_as(x), m.S) + seed_mse(u, y.unsqueeze(1).expand_as(u), m.S)
++    return seed_mse(x, y.unsqueeze(1).expand_as(x), m.S)
++
++
++def seed_mse(prediction, target, seeds):
++    """Mean within each training seed, then sum: gradients do not scale with S."""
++    return (prediction-target).square().reshape(seeds, -1).mean(1).sum()
++
++
++@torch.no_grad()
++def clip_seed_grad_norm_(params, seeds, max_norm):
++    """Clip each training seed separately, retaining coupling only within its heads."""
++    params = [p for p in params if p.grad is not None]
++    squared = torch.stack([p.grad.reshape(seeds, -1).square().sum(1) for p in params]).sum(0)
++    norms = squared.sqrt()
++    if not torch.isfinite(norms).all():
++        raise FloatingPointError('Nonfinite gradient norm')
++    scale = (max_norm/(norms+1e-6)).clamp(max=1.)
++    for p in params:
++        # Grouped BLinear weights/biases have consecutive groups for each seed.
++        p.grad.reshape(seeds, -1).mul_(scale.unsqueeze(1))
++    return norms
+ 
+ 
+ @torch.no_grad()
+@@ -869,13 +891,14 @@
+             opt.zero_grad(set_to_none=True)
+             if phase == 'task':
+                 flat = idx.reshape(m.S*m.K, cfg['batch'])
+-                loss = F.mse_loss(m.task(D.obs[flat]), D.act[flat])
++                loss = seed_mse(m.task(D.obs[flat]), D.act[flat], m.S)
+             elif phase == 'world':
+                 flat = idx.reshape(m.S*m.E, cfg['batch'])
+                 o = D.obs[flat]
+                 prediction = m.world(torch.cat((o, D.act[flat]), -1))
+-                loss = F.mse_loss(prediction[..., :m.d], D.nxt[flat]-o) + F.mse_loss(prediction[..., m.d], D.rew[flat])
+-                loss = loss+.1*F.binary_cross_entropy_with_logits(prediction[..., m.d+1], D.done[flat], pos_weight=m.termination_weight)
++                loss = seed_mse(prediction[..., :m.d], D.nxt[flat]-o, m.S) + seed_mse(prediction[..., m.d], D.rew[flat], m.S)
++                bce = F.binary_cross_entropy_with_logits(prediction[..., m.d+1], D.done[flat], pos_weight=m.termination_weight, reduction='none')
++                loss = loss+.1*bce.reshape(m.S, -1).mean(1).sum()
+             elif phase in ('value', 'value_mc'):
+                 loss = critic_loss(m, D, idx, phase)
+             else:
+@@ -889,7 +912,7 @@
+                 raise FloatingPointError(f'{D.name} {phase} nonfinite loss')
+             loss.backward()
+             if cfg['grad_clip']:
+-                norm = nn.utils.clip_grad_norm_(params, cfg['grad_clip'], error_if_nonfinite=True)
++                clip_seed_grad_norm_(params, m.S, cfg['grad_clip'])
+             opt.step()
+             if phase == 'value':
+                 with torch.no_grad():

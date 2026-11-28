@@ -1,0 +1,22 @@
+{
+  "version": "talp-c11-standalone-20261006-v6-data-discovery",
+  "source_sha256": "3ddea589c52c5b793238fb4de01150c4b50c2aff51aad7bacb7cf59730d08864",
+  "code_fingerprint": "84817ea4349c5cd94358bd26f268f2e83fe62ccdcae6e5fcc5c790a9b7190e70",
+  "execution": "pasted Kaggle cell; no __file__; notebook argv ignored",
+  "input": "E:\\World model\\talp_mujoco\\archives\\minari_mujoco10.zip",
+  "requested_datasets": [
+    "hopper-medium"
+  ],
+  "cached_hdf5_files": 1,
+  "new_weights_equal_v5_bitwise": true,
+  "raw_episode_fields_equal_v5_bitwise": true,
+  "data_provenance_equal_v5": true,
+  "status": "complete",
+  "rollouts": 96,
+  "shape_each_mode": [
+    8,
+    2
+  ],
+  "seconds": 5.95299999999952,
+  "claim_status": "technical smoke, not efficacy or GPU validation"
+}

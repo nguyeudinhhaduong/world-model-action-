@@ -1,0 +1,9 @@
+{
+  "datasets": ["hopper-simple", "hopper-medium", "hopper-expert", "walker2d-simple", "walker2d-medium", "walker2d-expert", "halfcheetah-simple", "halfcheetah-medium", "halfcheetah-expert", "ant-medium"],
+  "seeds": [501, 502, 503, 504, 505, 506, 507, 508],
+  "value_mode": "task_fqe",
+  "value_gamma": 1.0,
+  "proposal_time": true,
+  "validation_seed0": 1810000,
+  "test_seed0": 2810000
+}

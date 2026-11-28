@@ -1,0 +1,14 @@
+[C11 232.4s] hopper-medium duration task: raw=2716.722 edits=0
+[C11 253.4s] hopper-medium duration bc_ensemble: raw=2774.655 edits=0
+[C11 277.2s] hopper-medium duration proposal_p10: raw=3128.630 edits=12474
+[C11 309.4s] hopper-medium duration guard_p10: raw=2972.594 edits=11714
+[C11 339.4s] hopper-medium duration modelgate_p10: raw=3079.173 edits=9885
+[C11 360.9s] hopper-medium duration randomhalf_p10: raw=2851.135 edits=5558
+[C11 391.5s] hopper-medium duration calibrated_p10: raw=3132.910 edits=10470
+[C11 613.3s] hopper-expert duration task: raw=4051.011 edits=0
+[C11 639.4s] hopper-expert duration bc_ensemble: raw=4067.690 edits=0
+[C11 664.7s] hopper-expert duration proposal_p10: raw=3863.418 edits=13665
+[C11 698.5s] hopper-expert duration guard_p10: raw=3629.768 edits=12581
+[C11 730.4s] hopper-expert duration modelgate_p10: raw=3846.380 edits=11130
+[C11 755.8s] hopper-expert duration randomhalf_p10: raw=3935.089 edits=6937
+[C11 787.7s] hopper-expert duration calibrated_p10: raw=3936.063 edits=12453

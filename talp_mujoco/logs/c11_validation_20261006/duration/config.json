@@ -1,0 +1,24 @@
+{
+  "profile": "pilot",
+  "job": "evaluate",
+  "critic_variant": "duration",
+  "warmstart_dir": "E:\\World model\\talp_mujoco\\logs\\c11_foundation_four_3seed_20261006_v1b",
+  "data_root": "E:\\World model\\talp_mujoco\\data_minari",
+  "out_dir": "E:\\World model\\talp_mujoco\\logs\\c11_validation_20261006\\duration",
+  "steps": {
+    "task": 0,
+    "world": 0,
+    "value_mc": 2000,
+    "value": 4000,
+    "proposal": 1500
+  },
+  "validation_seed0": 11810000,
+  "sampler_salt_offset": 0,
+  "grad_clip": 10.0,
+  "time_budget_h": 1.5,
+  "windows_no_wmi": true,
+  "preflight": true,
+  "resume_search": [],
+  "eval_episodes": 10,
+  "eval_chunk": 5
+}

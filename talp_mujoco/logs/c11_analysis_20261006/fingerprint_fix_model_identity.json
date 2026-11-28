@@ -1,0 +1,42 @@
+{
+  "plain/hopper-medium": {
+    "parameters_bitwise_equal": true,
+    "phase1": "complete",
+    "phase2": "complete"
+  },
+  "plain/walker2d-medium": {
+    "parameters_bitwise_equal": true,
+    "phase1": "complete",
+    "phase2": "complete"
+  },
+  "plain/halfcheetah-medium": {
+    "parameters_bitwise_equal": true,
+    "phase1": "complete",
+    "phase2": "complete"
+  },
+  "plain/ant-medium": {
+    "parameters_bitwise_equal": true,
+    "phase1": "complete",
+    "phase2": "complete"
+  },
+  "mc_init/hopper-medium": {
+    "parameters_bitwise_equal": true,
+    "phase1": "complete",
+    "phase2": "complete"
+  },
+  "mc_init/walker2d-medium": {
+    "parameters_bitwise_equal": true,
+    "phase1": "complete",
+    "phase2": "complete"
+  },
+  "mc_init/halfcheetah-medium": {
+    "parameters_bitwise_equal": true,
+    "phase1": "complete",
+    "phase2": "complete"
+  },
+  "mc_init/ant-medium": {
+    "parameters_bitwise_equal": true,
+    "phase1": "complete",
+    "phase2": "complete"
+  }
+}

@@ -1,0 +1,402 @@
+﻿{
+    "workspace":  "E:\\World model",
+    "project":  "E:\\World model\\talp_mujoco",
+    "archive":  "E:\\World model\\talp_mujoco\\archives\\legacy_talp_before_pro_cleanup_20261005.zip",
+    "archive_sha256":  "0ad201def87923834390680ca28a672fdfe4668752e5d1ca79ee1e649c51b3bf",
+    "archived_files":  {
+                           "code/ablate_consensus_checkpoint.py":  {
+                                                                       "sha256":  "a610edd02f0734ef72a4c2f99561abc76c347c631d3e8ed57fce2527c2a006dd",
+                                                                       "bytes":  5454
+                                                                   },
+                           "code/aggregate_bc_hopper_pilot.py":  {
+                                                                     "sha256":  "e0e645f858fbeaed3d047013478396cca7f21fce85d98dc686ba6872813fb2d6",
+                                                                     "bytes":  2979
+                                                                 },
+                           "code/bc_compute_control_suite.py":  {
+                                                                    "sha256":  "9a369e5d956ae661b8364766d0ed96d6b76418776c8ab45266317b718c79162f",
+                                                                    "bytes":  4267
+                                                                },
+                           "code/bc_re_evaluate.py":  {
+                                                          "sha256":  "3a2aa7ed8eb0cafd2470fab05909b04feee783710536c242a3d17e9d004d2269",
+                                                          "bytes":  2717
+                                                      },
+                           "code/benchmark_suite.py":  {
+                                                           "sha256":  "716886c747fad87748fef3628c407962f427f7189c793e0291711c626679f6e8",
+                                                           "bytes":  5640
+                                                       },
+                           "code/consensus_five_suite.py":  {
+                                                                "sha256":  "6eeeae03af67d5089e452fcb4bde7e871b6ec250f66fd2dd1258302d19e740ef",
+                                                                "bytes":  5205
+                                                            },
+                           "code/continue_bc_from_consensus.py":  {
+                                                                      "sha256":  "3ffade3e01b031417ab77caeb23c928d4da7188beedec387a09aff312b0628b6",
+                                                                      "bytes":  4463
+                                                                  },
+                           "code/crossfit_five_suite.py":  {
+                                                               "sha256":  "fbadadd0a56e4cb9c244493da85f0ce24f9651f108040f2f039cb4b0beaf0183",
+                                                               "bytes":  6799
+                                                           },
+                           "code/episode_crossfit_bc.py":  {
+                                                               "sha256":  "fe0491216fba125eeefa88fac6f2826362f137b76a2274e2e55f6318db8a0d8f",
+                                                               "bytes":  11905
+                                                           },
+                           "code/eval_fold_mean_five.py":  {
+                                                               "sha256":  "82da357e4e8973536cf2608ec2a6a6a7d20c7841195819f28ebcecbf9e7b7bf4",
+                                                               "bytes":  4884
+                                                           },
+                           "code/fold_consensus_bc.py":  {
+                                                             "sha256":  "9abecb89657fc29557ee81625c61229f788ca5aae5d48aeae4b3c058cd14bef8",
+                                                             "bytes":  9527
+                                                         },
+                           "code/nghien_cuu_talp_mujoco.py":  {
+                                                                  "sha256":  "a38313d95fb8e122f36dbafa72d985eab5a0b0ee5d500101daf548067c9726f2",
+                                                                  "bytes":  129500
+                                                              },
+                           "code/offline_bc_baseline.py":  {
+                                                               "sha256":  "272ed808512d4dbceafc8df5bd7ffb7779a0340f36753f7640347ad8995eeb4e",
+                                                               "bytes":  5381
+                                                           },
+                           "code/organize_workspace.py":  {
+                                                              "sha256":  "a2903239fb97107e5359ae16d384f5a88d9401eb003559e9d1d0a60e3444bc86",
+                                                              "bytes":  6092
+                                                          },
+                           "code/reevaluate_bc_variants.py":  {
+                                                                  "sha256":  "e30e5674661fd00ddfaa95023cd43dc2d4b219e1af1deb50885d65f426ca843b",
+                                                                  "bytes":  3182
+                                                              },
+                           "code/summarize_selection_curse.py":  {
+                                                                     "sha256":  "f91f4a81fe6686ab30978e21ee9537c9a644d121fa34a006101da1ea009e5a06",
+                                                                     "bytes":  3437
+                                                                 },
+                           "code/talp10_kaggle.py":  {
+                                                         "sha256":  "36241a8a3b5ea5230876a6d7fdc6ad306522909ca95d2e3f3d18471cd0055ebf",
+                                                         "bytes":  50146
+                                                     },
+                           "code/talp_closed_loop_repair.py":  {
+                                                                   "sha256":  "647dc9404dc007d49a7dada7792395510870a3d5f5d47951e5f6ddab0e75bbba",
+                                                                   "bytes":  17758
+                                                               },
+                           "code/talp_closure_experiment.py":  {
+                                                                   "sha256":  "57def3d1447ee303ce8f6918ed985a2e3dc37bade9bc77d6c2e1ad90ffde3830",
+                                                                   "bytes":  3739
+                                                               },
+                           "code/talp_compare_studies.py":  {
+                                                                "sha256":  "dcc00f7df92bf10c9c8810bbbcb8a1703fb89f21cd4e9f88ae924ae0abea4166",
+                                                                "bytes":  5083
+                                                            },
+                           "code/talp_factual_action_grounding.py":  {
+                                                                         "sha256":  "e007fce4a83ae98c2db7d79b37218275f90651dde565cf5cb8d7b2347743fd6c",
+                                                                         "bytes":  10115
+                                                                     },
+                           "code/talp_fresh_holdout.py":  {
+                                                              "sha256":  "0f9ae8e9fa59cc18b9f68c4052f2db5d3a579d462127188e0d7e2bda65749dc0",
+                                                              "bytes":  3246
+                                                          },
+                           "code/talp_heldout_path_verifier.py":  {
+                                                                      "sha256":  "7dcf47709af1bc35189d6d4cff977f432ffe6daff71184d6aef5e9f941937933",
+                                                                      "bytes":  25383
+                                                                  },
+                           "code/talp_mode_offline_audit.py":  {
+                                                                   "sha256":  "24348582744b07386de4c91928420faae3200bcb941543a1474d912fc86e5797",
+                                                                   "bytes":  4336
+                                                               },
+                           "code/talp_realized_error_budget.py":  {
+                                                                      "sha256":  "9984ac8f31bd63ddde2ee49ba9a6d3ee09cc96d1744cc1227b4ebe1b5dbbac5e",
+                                                                      "bytes":  13672
+                                                                  },
+                           "code/talp_rollout_audit.py":  {
+                                                              "sha256":  "43943246c71dcb9ed26b88140d65daac976dc8be158ff5cee956ff7d4d0bda70",
+                                                              "bytes":  4564
+                                                          },
+                           "code/talp_saturation_guard.py":  {
+                                                                 "sha256":  "0057af734cf393eb68d68ded0e99c46186e4b332311d1b1c21a4fea5cad5e307",
+                                                                 "bytes":  3554
+                                                             },
+                           "code/talp_selection_curse.py":  {
+                                                                "sha256":  "88191d5d6f55f9904f6f07445d8aeb80f3d339b08c48ab4560c5af620acff481",
+                                                                "bytes":  22173
+                                                            },
+                           "code/talp_selection_horizon.py":  {
+                                                                  "sha256":  "37397731a3093993a2a7f2412b3a721c19e600f366e71ca293bdb06726259c73",
+                                                                  "bytes":  4506
+                                                              },
+                           "code/talp_summarize_fresh.py":  {
+                                                                "sha256":  "fa68a78b03884540eb9c2d4fb13783ecad7b96382cc0040bf9cca43275ea6612",
+                                                                "bytes":  3082
+                                                            },
+                           "code/talp_support_audit.py":  {
+                                                              "sha256":  "f3e780196aa9cfe4e13cee5e5bc7b19aae39f6185686b8456b26231bf5b163dd",
+                                                              "bytes":  5566
+                                                          },
+                           "code/talp_task_feedback_jacobian.py":  {
+                                                                       "sha256":  "eb04b5456e7e6e529ef6874ee3271d82263286d795295c4387f80d1f0750bb75",
+                                                                       "bytes":  3574
+                                                                   },
+                           "code/talp_task_head_refit.py":  {
+                                                                "sha256":  "2559217ceb538b08159b3f223928c704203cc1b8b9f90defdb3f0793914b9928",
+                                                                "bytes":  8603
+                                                            },
+                           "code/talp_task_history_audit.py":  {
+                                                                   "sha256":  "1a33e821c76a55d94bca8e6e198b9f1dacaffe9750d726c6b3b889069276ec0f",
+                                                                   "bytes":  6971
+                                                               },
+                           "code/talp_transport_experiment.py":  {
+                                                                     "sha256":  "2b39620396879f37b9099fc69caacc97f80d255904b03ebe5e59685320154020",
+                                                                     "bytes":  3902
+                                                                 },
+                           "code/talp_online_closure/cem_online.py":  {
+                                                                          "sha256":  "adf5be144417fc2495b8c0f4f81f37357646c0f0ef9bc3a8af0ce1be91c60644",
+                                                                          "bytes":  9646
+                                                                      },
+                           "code/talp_online_closure/distill_to_talp.py":  {
+                                                                               "sha256":  "ba1c0f82d611d45ccb8549ca3e09fe47a851250a6d8f229844adb2448e832ed8",
+                                                                               "bytes":  10144
+                                                                           },
+                           "code/talp_online_closure/linear_probe.py":  {
+                                                                            "sha256":  "4d5691190732990a23c3ccaa531b097a85f2a8cd49f7502096866fc5a7031b1d",
+                                                                            "bytes":  3138
+                                                                        },
+                           "code/talp_online_closure/run_online.py":  {
+                                                                          "sha256":  "06c5c5766b59503dae100c67277937422bcbf7aed5326110597416c5220c70bf",
+                                                                          "bytes":  17039
+                                                                      },
+                           "logs/runs_benchmark_ant_methods_smoke_20260925/suite_protocol.json":  {
+                                                                                                      "sha256":  "5040db60ce74faef8d0d3ec9fa69c43306f31c2ead87fe84f17c80051142c0c6",
+                                                                                                      "bytes":  474
+                                                                                                  },
+                           "logs/runs_benchmark_ant_methods_smoke_20260925/ant-medium/legacy/legacy_seed7.eval.json":  {
+                                                                                                                           "sha256":  "e56b8224a42ba6a9e73ba07e2fc5c30a240ae17d1c644e4f291c963e0e5beab6",
+                                                                                                                           "bytes":  29670
+                                                                                                                       },
+                           "logs/runs_benchmark_ant_methods_smoke_20260925/ant-medium/legacy/legacy_seed7.jsonl":  {
+                                                                                                                       "sha256":  "39170bb624f3c15dc4922afb3bda98c67f6889112a3b6592a1e0b3fd21ffeb9a",
+                                                                                                                       "bytes":  33431
+                                                                                                                   },
+                           "logs/runs_benchmark_ant_methods_smoke_20260925/ant-medium/legacy/legacy_seed7.pt":  {
+                                                                                                                    "sha256":  "c5e95ce8e9f08c49f782bc8d5639fd9879176657a015edbf597e1b32681d21ec",
+                                                                                                                    "bytes":  2809985
+                                                                                                                },
+                           "logs/runs_benchmark_ant_methods_smoke_20260925/ant-medium/legacy/report.json":  {
+                                                                                                                "sha256":  "cb35776a58564f85e0e442938e89fa5ff0651393f19fe8af39cd368191894627",
+                                                                                                                "bytes":  51913
+                                                                                                            },
+                           "logs/runs_benchmark_ant_methods_smoke_20260925/ant-medium/transport/report.json":  {
+                                                                                                                   "sha256":  "50d2efe53b29383f62ddc62acabe5a04336c426ce489a53d789bb7cd977a1bfa",
+                                                                                                                   "bytes":  60480
+                                                                                                               },
+                           "logs/runs_benchmark_ant_methods_smoke_20260925/ant-medium/transport/transport_seed7.eval.json":  {
+                                                                                                                                 "sha256":  "67739f54fca7ba055a30fede37a962af9549606e42a75eee4f119c040dda4f7a",
+                                                                                                                                 "bytes":  36319
+                                                                                                                             },
+                           "logs/runs_benchmark_ant_methods_smoke_20260925/ant-medium/transport/transport_seed7.jsonl":  {
+                                                                                                                             "sha256":  "7eb3dd886b9c209b031833270d27c96c9833b48e6e3f6610a947876f4f9b8c05",
+                                                                                                                             "bytes":  33851
+                                                                                                                         },
+                           "logs/runs_benchmark_ant_methods_smoke_20260925/ant-medium/transport/transport_seed7.pt":  {
+                                                                                                                          "sha256":  "f1a2b0c07760f07428517f94b407c203d3fc867d1d32438354b7566b5d0409ac",
+                                                                                                                          "bytes":  2809985
+                                                                                                                      },
+                           "logs/runs_benchmark_hopper_smoke_20260925/suite_protocol.json":  {
+                                                                                                 "sha256":  "f2635552a1a193f208e65c6c7191686a05a29b6498d0b3ad03f633aba34a129e",
+                                                                                                 "bytes":  463
+                                                                                             },
+                           "logs/runs_benchmark_hopper_smoke_20260925/hopper-medium/closure/closure_seed7.jsonl":  {
+                                                                                                                       "sha256":  "715bd27fb55d7f3a156cab040d658bb6e9699bd7871841edd4a3a6cc7d89cda5",
+                                                                                                                       "bytes":  29958
+                                                                                                                   },
+                           "logs/runs_benchmark_hopper_smoke_20260925/hopper-medium/closure/closure_seed7.pt":  {
+                                                                                                                    "sha256":  "90e1560d5405cf06fd1667130214c75080d685fdaff41adeeea1ce323dd1e4a2",
+                                                                                                                    "bytes":  2532161
+                                                                                                                },
+                           "logs/runs_benchmark_hopper_smoke_fixed_20260925/suite_protocol.json":  {
+                                                                                                       "sha256":  "f2635552a1a193f208e65c6c7191686a05a29b6498d0b3ad03f633aba34a129e",
+                                                                                                       "bytes":  463
+                                                                                                   },
+                           "logs/runs_benchmark_hopper_smoke_fixed_20260925/hopper-medium/closure/closure_seed7.eval.json":  {
+                                                                                                                                 "sha256":  "f473e9c8c4b866f38b6d92691b408398adacc30cc95eeb66022a51f7cbb83775",
+                                                                                                                                 "bytes":  15562
+                                                                                                                             },
+                           "logs/runs_benchmark_hopper_smoke_fixed_20260925/hopper-medium/closure/closure_seed7.jsonl":  {
+                                                                                                                             "sha256":  "7c992d601711f58ac6309339157813a3deec556555a6f5a5d1190872fbbbf5b3",
+                                                                                                                             "bytes":  29969
+                                                                                                                         },
+                           "logs/runs_benchmark_hopper_smoke_fixed_20260925/hopper-medium/closure/closure_seed7.pt":  {
+                                                                                                                          "sha256":  "dd637e605c274310f3fc0646dff162c740e833389d087934ac07a841d0319261",
+                                                                                                                          "bytes":  2532161
+                                                                                                                      },
+                           "logs/runs_benchmark_hopper_smoke_fixed_20260925/hopper-medium/closure/report.json":  {
+                                                                                                                     "sha256":  "8fcd7b99d179bd6969702d4fd645a1bc156b0fbe10029214ffef3a94e09b18dc",
+                                                                                                                     "bytes":  33724
+                                                                                                                 },
+                           "logs/runs_benchmark_other4_smoke_20260925/suite_protocol.json":  {
+                                                                                                 "sha256":  "de12a65dce402c591ff60fe96eebd78ebc2fac8ac7689e41914cfb4db566de02",
+                                                                                                 "bytes":  618
+                                                                                             },
+                           "logs/runs_benchmark_other4_smoke_20260925/ant-medium/closure/closure_seed7.eval.json":  {
+                                                                                                                        "sha256":  "30d6fcba9ec7ff98e5adfe000d4f941c77b5eb4885671e1e0054a44f41fcdb7c",
+                                                                                                                        "bytes":  36559
+                                                                                                                    },
+                           "logs/runs_benchmark_other4_smoke_20260925/ant-medium/closure/closure_seed7.jsonl":  {
+                                                                                                                    "sha256":  "fe39a15ea789595de3d07c5fcd8b44762f678a021972da9ba03086f5d210810e",
+                                                                                                                    "bytes":  34250
+                                                                                                                },
+                           "logs/runs_benchmark_other4_smoke_20260925/ant-medium/closure/closure_seed7.pt":  {
+                                                                                                                 "sha256":  "932db3ce9aeeb8d7a96657601f75bf02101a223a8018eb276eeec534072ca732",
+                                                                                                                 "bytes":  2809985
+                                                                                                             },
+                           "logs/runs_benchmark_other4_smoke_20260925/ant-medium/closure/report.json":  {
+                                                                                                            "sha256":  "377b7bbddb3d90ce5c926bba52cd28c15d26212d89f1294baa2f65224a94ca89",
+                                                                                                            "bytes":  60814
+                                                                                                        },
+                           "logs/runs_benchmark_other4_smoke_20260925/halfcheetah-medium/closure/closure_seed7.eval.json":  {
+                                                                                                                                "sha256":  "f4d06ee9a7d19eb4f1949c4147a807d42b08510922ca0d6a8c85346d5024b497",
+                                                                                                                                "bytes":  18011
+                                                                                                                            },
+                           "logs/runs_benchmark_other4_smoke_20260925/halfcheetah-medium/closure/closure_seed7.jsonl":  {
+                                                                                                                            "sha256":  "37aeaa1dfb65f93dd12698bddbe216ced8b4864bd56aba1b7fbeefca13573142",
+                                                                                                                            "bytes":  31315
+                                                                                                                        },
+                           "logs/runs_benchmark_other4_smoke_20260925/halfcheetah-medium/closure/closure_seed7.pt":  {
+                                                                                                                         "sha256":  "249bfa5bb1fc4b6057068b9bb44f6cbaedd246ad6f5d87d431c5090bcd43a1b9",
+                                                                                                                         "bytes":  2595329
+                                                                                                                     },
+                           "logs/runs_benchmark_other4_smoke_20260925/halfcheetah-medium/closure/report.json":  {
+                                                                                                                    "sha256":  "9899ae5ec1539cfaeb2b385eddcda8a78533246e204369a75fbdccf11376ade1",
+                                                                                                                    "bytes":  36980
+                                                                                                                },
+                           "logs/runs_benchmark_other4_smoke_20260925/hopper-simple/closure/closure_seed7.eval.json":  {
+                                                                                                                           "sha256":  "c73f2cd3b433c8cde65672cc8ff36c6597ee8771cee1b240018f257f5229f10f",
+                                                                                                                           "bytes":  15533
+                                                                                                                       },
+                           "logs/runs_benchmark_other4_smoke_20260925/hopper-simple/closure/closure_seed7.jsonl":  {
+                                                                                                                       "sha256":  "6de7163fe6cd8a282fef82ce88a9071e0b68e2330f5e3608853e0e4e009c6cb6",
+                                                                                                                       "bytes":  30054
+                                                                                                                   },
+                           "logs/runs_benchmark_other4_smoke_20260925/hopper-simple/closure/closure_seed7.pt":  {
+                                                                                                                    "sha256":  "1c2002cba3a30257114715e3d7b4ea4e9fefd9a00c38fa53e7d484c83b27a53b",
+                                                                                                                    "bytes":  2532161
+                                                                                                                },
+                           "logs/runs_benchmark_other4_smoke_20260925/hopper-simple/closure/report.json":  {
+                                                                                                               "sha256":  "4e012900dbee01ff35aa94717efb11154475746dff1e7af9bc09e57661965204",
+                                                                                                               "bytes":  33682
+                                                                                                           },
+                           "logs/runs_benchmark_other4_smoke_20260925/walker2d-medium/closure/closure_seed7.eval.json":  {
+                                                                                                                             "sha256":  "8a6dc73d67c481cb1622237392e5812edd14a224dff158fa95f760e4c8c7c212",
+                                                                                                                             "bytes":  17626
+                                                                                                                         },
+                           "logs/runs_benchmark_other4_smoke_20260925/walker2d-medium/closure/closure_seed7.jsonl":  {
+                                                                                                                         "sha256":  "6f8f4e89fa2c3fbf539b1ffdd13cb552b8500d5d7c2ee4876c1a98a8739b893b",
+                                                                                                                         "bytes":  31242
+                                                                                                                     },
+                           "logs/runs_benchmark_other4_smoke_20260925/walker2d-medium/closure/closure_seed7.pt":  {
+                                                                                                                      "sha256":  "26913ab45da6540cd9bc91bb4200e7fea886b91893e55f2881f53faad4b4e86d",
+                                                                                                                      "bytes":  2595329
+                                                                                                                  },
+                           "logs/runs_benchmark_other4_smoke_20260925/walker2d-medium/closure/report.json":  {
+                                                                                                                 "sha256":  "34dcdc38752c4e8aa34042d5a374c2cb3e1f1263557ee8085b2b8996e6eaba16",
+                                                                                                                 "bytes":  36548
+                                                                                                             },
+                           "logs/runs_consensus_suite_smoke_20260925/protocol.json":  {
+                                                                                          "sha256":  "11c4212df412654b8b0cc4b82537fdf8eb7cf6b9f70d42b834b5914e87a22e2c",
+                                                                                          "bytes":  503
+                                                                                      },
+                           "logs/runs_consensus_suite_smoke_20260925/summary.json":  {
+                                                                                         "sha256":  "015a278d12c778c9726719522212b6fe44eebbce6130fd153beafbbc6d57839a",
+                                                                                         "bytes":  802
+                                                                                     },
+                           "logs/runs_consensus_suite_smoke_20260925/hopper-medium/seed101.json":  {
+                                                                                                       "sha256":  "9272f6d620185bbeb94b9fb659a33cdc542ac9da872eb7aff94cf9dd7accc390",
+                                                                                                       "bytes":  2260
+                                                                                                   },
+                           "logs/runs_consensus_suite_smoke_20260925/hopper-medium/seed101.pt":  {
+                                                                                                     "sha256":  "6abcc65a2c495122188c45d76467224bd6afa71bfe0e07443ac85d67c9b80be7",
+                                                                                                     "bytes":  851542
+                                                                                                 },
+                           "logs/runs_consensus_suite_smoke_20260925/hopper-medium/seed101_ablation_smoke.json":  {
+                                                                                                                      "sha256":  "c9657423493eaf852fcb04906d79ac90a8e647bb6ec87e1021a6e60c02804ef4",
+                                                                                                                      "bytes":  2317
+                                                                                                                  },
+                           "logs/runs_consensus_suite_smoke_20260925/hopper-medium/seed101_continuation_smoke.json":  {
+                                                                                                                          "sha256":  "32b1928c72a00f65762c88a8b5a28d5451674c92d2baa63eb5a4cfa4cfbfe85c",
+                                                                                                                          "bytes":  1229
+                                                                                                                      },
+                           "logs/runs_consensus_suite_smoke_20260925/hopper-medium/seed101_continuation_smoke.pt":  {
+                                                                                                                        "sha256":  "e425979a476de70fc4a402e9d64f60c09c0257c498a266172c121d09f468b53c",
+                                                                                                                        "bytes":  285510
+                                                                                                                    },
+                           "logs/runs_consensus_suite_smoke_20260925/hopper-medium/seed101_fresh_eval.json":  {
+                                                                                                                  "sha256":  "e2e4eb9f008290305e45e7660f3fa55f61d0aaac8e10c947d7972485ef2a0353",
+                                                                                                                  "bytes":  1034
+                                                                                                              },
+                           "logs/runs_consensus_suite_smoke_20260925/hopper-medium/summary.json":  {
+                                                                                                       "sha256":  "13bbc35f836195a102234a730d3629803ad3769b7b76a55865b4fa69bcb9c397",
+                                                                                                       "bytes":  723
+                                                                                                   },
+                           "logs/runs_fold_mean_suite_smoke_20260925/protocol.json":  {
+                                                                                          "sha256":  "038cbad99cb05d797077d06ec1db455313f563565c820e23436837ad26921d9b",
+                                                                                          "bytes":  415
+                                                                                      },
+                           "logs/runs_fold_mean_suite_smoke_20260925/summary.json":  {
+                                                                                         "sha256":  "a253b75aa61bbb15cf5738b91f98c94e48c691659de94461ac27506710b8e945",
+                                                                                         "bytes":  1112
+                                                                                     },
+                           "logs/runs_fold_mean_suite_smoke_20260925/hopper-medium/seed101.json":  {
+                                                                                                       "sha256":  "264c90d4fb50ae037025581508502d23de1eba655d703296c4e32ffc0ccd3fa3",
+                                                                                                       "bytes":  1258
+                                                                                                   },
+                           "logs/runs_fold_mean_suite_smoke_20260925/hopper-medium/summary.json":  {
+                                                                                                       "sha256":  "902bc042fb8645938dda7f05cf44fd3ae05b3c5caaa49f76d8dcd1d05be967c1",
+                                                                                                       "bytes":  1009
+                                                                                                   }
+                       },
+    "remove_files":  [
+                         "E:\\World model\\talp_mujoco\\code\\ablate_consensus_checkpoint.py",
+                         "E:\\World model\\talp_mujoco\\code\\aggregate_bc_hopper_pilot.py",
+                         "E:\\World model\\talp_mujoco\\code\\bc_compute_control_suite.py",
+                         "E:\\World model\\talp_mujoco\\code\\bc_re_evaluate.py",
+                         "E:\\World model\\talp_mujoco\\code\\benchmark_suite.py",
+                         "E:\\World model\\talp_mujoco\\code\\consensus_five_suite.py",
+                         "E:\\World model\\talp_mujoco\\code\\continue_bc_from_consensus.py",
+                         "E:\\World model\\talp_mujoco\\code\\crossfit_five_suite.py",
+                         "E:\\World model\\talp_mujoco\\code\\episode_crossfit_bc.py",
+                         "E:\\World model\\talp_mujoco\\code\\eval_fold_mean_five.py",
+                         "E:\\World model\\talp_mujoco\\code\\fold_consensus_bc.py",
+                         "E:\\World model\\talp_mujoco\\code\\nghien_cuu_talp_mujoco.py",
+                         "E:\\World model\\talp_mujoco\\code\\offline_bc_baseline.py",
+                         "E:\\World model\\talp_mujoco\\code\\organize_workspace.py",
+                         "E:\\World model\\talp_mujoco\\code\\reevaluate_bc_variants.py",
+                         "E:\\World model\\talp_mujoco\\code\\summarize_selection_curse.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp10_kaggle.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_closed_loop_repair.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_closure_experiment.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_compare_studies.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_factual_action_grounding.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_fresh_holdout.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_heldout_path_verifier.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_mode_offline_audit.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_realized_error_budget.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_rollout_audit.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_saturation_guard.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_selection_curse.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_selection_horizon.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_summarize_fresh.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_support_audit.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_task_feedback_jacobian.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_task_head_refit.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_task_history_audit.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_transport_experiment.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_online_closure\\cem_online.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_online_closure\\distill_to_talp.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_online_closure\\linear_probe.py",
+                         "E:\\World model\\talp_mujoco\\code\\talp_online_closure\\run_online.py"
+                     ],
+    "remove_directories":  [
+                               "E:\\World model\\talp_mujoco\\logs\\runs_benchmark_ant_methods_smoke_20260925",
+                               "E:\\World model\\talp_mujoco\\logs\\runs_benchmark_hopper_smoke_20260925",
+                               "E:\\World model\\talp_mujoco\\logs\\runs_benchmark_hopper_smoke_fixed_20260925",
+                               "E:\\World model\\talp_mujoco\\logs\\runs_benchmark_other4_smoke_20260925",
+                               "E:\\World model\\talp_mujoco\\logs\\runs_consensus_suite_smoke_20260925",
+                               "E:\\World model\\talp_mujoco\\logs\\runs_fold_mean_suite_smoke_20260925"
+                           ],
+    "status":  "Archived with SHA256 verification, then removed from active tree"
+}

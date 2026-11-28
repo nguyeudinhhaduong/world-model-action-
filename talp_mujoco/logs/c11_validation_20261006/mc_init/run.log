@@ -1,0 +1,26 @@
+[C11 0.0s] talp-c11-candidate-20261006-v2 pilot evaluate mc_init device=cpu; argv ignored
+[C11 3.4s] hopper-medium mc_init task: raw=2518.321 edits=0
+[C11 4.7s] hopper-medium mc_init bc_ensemble: raw=1477.950 edits=0
+[C11 7.3s] hopper-medium mc_init random_p10: raw=2417.221 edits=1813
+[C11 9.9s] hopper-medium mc_init proposal_p10: raw=2680.966 edits=2066
+[C11 12.7s] hopper-medium mc_init planq_p10: raw=2668.486 edits=2035
+[C11 17.3s] hopper-medium mc_init guard_p10: raw=2593.347 edits=1968
+[C11 21.7s] walker2d-medium mc_init task: raw=5659.285 edits=0
+[C11 25.3s] walker2d-medium mc_init bc_ensemble: raw=6048.294 edits=0
+[C11 28.4s] walker2d-medium mc_init random_p10: raw=4584.218 edits=2196
+[C11 31.5s] walker2d-medium mc_init proposal_p10: raw=4802.991 edits=2298
+[C11 34.6s] walker2d-medium mc_init planq_p10: raw=3875.187 edits=1909
+[C11 39.6s] walker2d-medium mc_init guard_p10: raw=4220.420 edits=2058
+[C11 42.8s] halfcheetah-medium mc_init task: raw=86.117 edits=0
+[C11 45.1s] halfcheetah-medium mc_init bc_ensemble: raw=260.501 edits=0
+[C11 47.4s] halfcheetah-medium mc_init random_p10: raw=201.914 edits=2820
+[C11 49.5s] halfcheetah-medium mc_init proposal_p10: raw=242.421 edits=2820
+[C11 52.1s] halfcheetah-medium mc_init planq_p10: raw=256.543 edits=2820
+[C11 56.3s] halfcheetah-medium mc_init guard_p10: raw=171.624 edits=2820
+[C11 63.2s] ant-medium mc_init task: raw=3005.861 edits=0
+[C11 68.6s] ant-medium mc_init bc_ensemble: raw=3972.282 edits=0
+[C11 73.6s] ant-medium mc_init random_p10: raw=3350.603 edits=1881
+[C11 78.5s] ant-medium mc_init proposal_p10: raw=3319.795 edits=1809
+[C11 83.5s] ant-medium mc_init planq_p10: raw=3105.275 edits=1742
+[C11 90.7s] ant-medium mc_init guard_p10: raw=2759.078 edits=1664
+[C11 90.7s] Finished complete; outputs=E:\World model\talp_mujoco\logs\c11_validation_20261006\mc_init

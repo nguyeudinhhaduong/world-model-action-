@@ -1,0 +1,23 @@
+{
+  "override": {
+    "data_root": "/kaggle/input/datasets/duong125/mujicoco/minari_mujoco10",
+    "out_dir": "/kaggle/working/talp_c11_v6_mujicoco"
+  },
+  "changed_fields": [
+    "data_root",
+    "out_dir"
+  ],
+  "full_training_seeds": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508
+  ],
+  "full_eval_episodes": 100,
+  "source_matches_verified_v6": true,
+  "kaggle_mount_checked": false
+}

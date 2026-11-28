@@ -1,0 +1,13 @@
+{
+  "release": "v4",
+  "variant": "duration",
+  "partial_pause_update": 105,
+  "fresh_process_resume": true,
+  "parameters_bitwise_equal": true,
+  "raw_rollouts_equal": true,
+  "pasted_cell_without_file": true,
+  "notebook_argv_ignored": true,
+  "source_sha256": "6cd24df7fddd2205d8d28767a7caa41da47e581b86a6bd712f73188185c53030",
+  "code_fingerprint": "1c09680d96fb8f98f563ed544aed3516ffe1788a7609420ef37d15b06070a36b",
+  "GPU_tested": false
+}

@@ -1,0 +1,12 @@
+Dataset notice
+
+Dataset ID: minigrid/BabyAI-KeyCorridorS3R3/optimal-v0
+Source page: https://minari.farama.org/datasets/minigrid/BabyAI-KeyCorridorS3R3/optimal-v0/
+Generator: BabyAI expert bot
+Author in metadata: Omar G. Younis
+Downloaded and checked: 2026-09-12
+
+The upstream metadata.json contains no explicit dataset-specific license field.
+MINARI.txt and MINIGRID.txt are software licenses and must not be interpreted as
+legal confirmation of the trajectory dataset's redistribution terms. Before a
+public Kaggle upload, obtain or verify the applicable permission from Farama.

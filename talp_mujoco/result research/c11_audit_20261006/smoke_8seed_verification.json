@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "version": "talp-c11-standalone-20261006-v5-audited",
+  "execution": "pasted cell; no __file__; argv contains -f kernel.json",
+  "source_sha256": "d1d2edfe08493caf01742e7e50b1fbe5af23e8ca6d8c2661695d1f3ffc28d39c",
+  "code_fingerprint": "c9387b344aa5d53b2e2c91d512557b7c203b061d26626795d56f5d4d60452348",
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508
+  ],
+  "shapes": {
+    "task": [
+      8,
+      2
+    ],
+    "bc_ensemble": [
+      8,
+      2
+    ],
+    "random_p10": [
+      8,
+      2
+    ],
+    "proposal_p10": [
+      8,
+      2
+    ],
+    "planq_p10": [
+      8,
+      2
+    ],
+    "guard_p10": [
+      8,
+      2
+    ]
+  },
+  "rollouts": 96,
+  "reset_panel": [
+    8810000,
+    8810001
+  ],
+  "seconds": 4.125,
+  "claim_status": "technical smoke only; no efficacy inference"
+}

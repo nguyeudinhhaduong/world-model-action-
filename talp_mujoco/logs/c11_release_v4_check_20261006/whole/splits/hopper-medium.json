@@ -1,0 +1,99 @@
+{
+  "manifest": {
+    "parent_split_sha256": "688d9057fd203b02e40080d598cd2d07616fadd6ae1487974adfcdca6098422b",
+    "split_seed": 20261005,
+    "max_episodes": 16,
+    "selection": "reward-independent hash; complete groups within original split",
+    "episodes": {
+      "train": [
+        142,
+        305,
+        616,
+        619,
+        734,
+        774,
+        858,
+        862,
+        909,
+        1043,
+        1044,
+        1094,
+        1156,
+        1174
+      ],
+      "validation": [
+        1173
+      ],
+      "test": [
+        205
+      ]
+    },
+    "transitions": {
+      "train": 7491,
+      "validation": 1000,
+      "test": 378
+    },
+    "sha256": "a7a6924ab91fa4281ca7646005ff72e20c318839c442cf29140c741a2009f5c6"
+  },
+  "data": {
+    "dataset_id": "mujoco/hopper/medium-v0",
+    "data_sha256": "17c1b07d01ce461bb9b2866ad0356c542678b66b886b5ed6c066733a75c52c84",
+    "metadata_sha256": "28a2dc4dfa9d152be726b7726eec5c817fa3be984f1b60393cad215625a600b6",
+    "split_sha256": "a7a6924ab91fa4281ca7646005ff72e20c318839c442cf29140c741a2009f5c6"
+  },
+  "preprocessing": {
+    "fit_split": "train",
+    "fit_transitions": 7491,
+    "obs_mean": [
+      1.3210662603378296,
+      0.01522151567041874,
+      -0.3150523900985718,
+      -0.41117772459983826,
+      0.01786608248949051,
+      2.8948938846588135,
+      -0.1110880970954895,
+      0.018512537702918053,
+      -0.21522966027259827,
+      -0.10403361916542053,
+      0.07195290923118591
+    ],
+    "obs_std": [
+      0.16832879185676575,
+      0.06187554821372032,
+      0.2411816418170929,
+      0.3217123746871948,
+      0.6230060458183289,
+      1.0593044757843018,
+      1.395584225654602,
+      1.1785169839859009,
+      2.4278769493103027,
+      3.649081230163574,
+      6.080132961273193
+    ],
+    "reward_scale": 1.0539941178438055,
+    "return_scale": 824.2790098522385
+  },
+  "environment": {
+    "id": "Hopper-v5",
+    "entry_point": "gymnasium.envs.mujoco.hopper_v5:HopperEnv",
+    "reward_threshold": 3800.0,
+    "nondeterministic": false,
+    "max_episode_steps": 1000,
+    "order_enforce": true,
+    "disable_env_checker": false,
+    "kwargs": {},
+    "additional_wrappers": [],
+    "vector_entry_point": null
+  },
+  "horizon": 1000,
+  "action_low": [
+    -1.0,
+    -1.0,
+    -1.0
+  ],
+  "action_high": [
+    1.0,
+    1.0,
+    1.0
+  ]
+}

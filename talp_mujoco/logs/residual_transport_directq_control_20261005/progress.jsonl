@@ -1,0 +1,30 @@
+{"event": "rollout", "dataset": "hopper-medium", "mode": "task", "step": 250, "alive": 18, "edits": 0}
+{"event": "mode_complete", "dataset": "hopper-medium", "mode": "task", "raw_mean": 1141.967340068056, "seconds": 0.548926830291748}
+{"event": "rollout", "dataset": "hopper-medium", "mode": "planq_p10", "step": 250, "alive": 17, "edits": 384}
+{"event": "mode_complete", "dataset": "hopper-medium", "mode": "planq_p10", "raw_mean": 1070.1602276707895, "seconds": 1.175107479095459}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "task", "step": 250, "alive": 6, "edits": 0}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "task", "step": 500, "alive": 2, "edits": 0}
+{"event": "mode_complete", "dataset": "walker2d-medium", "mode": "task", "raw_mean": 1085.0250082957841, "seconds": 0.6658623218536377}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "planq_p10", "step": 250, "alive": 10, "edits": 326}
+{"event": "rollout", "dataset": "walker2d-medium", "mode": "planq_p10", "step": 500, "alive": 3, "edits": 459}
+{"event": "mode_complete", "dataset": "walker2d-medium", "mode": "planq_p10", "raw_mean": 1594.7713621845426, "seconds": 2.1108877658843994}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "task", "step": 250, "alive": 18, "edits": 0}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "task", "step": 500, "alive": 18, "edits": 0}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "task", "step": 750, "alive": 18, "edits": 0}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "task", "step": 1000, "alive": 0, "edits": 0}
+{"event": "mode_complete", "dataset": "halfcheetah-medium", "mode": "task", "raw_mean": 139.4666255187839, "seconds": 1.172623634338379}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "planq_p10", "step": 250, "alive": 18, "edits": 384}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "planq_p10", "step": 500, "alive": 18, "edits": 753}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "planq_p10", "step": 750, "alive": 18, "edits": 1185}
+{"event": "rollout", "dataset": "halfcheetah-medium", "mode": "planq_p10", "step": 1000, "alive": 0, "edits": 1608}
+{"event": "mode_complete", "dataset": "halfcheetah-medium", "mode": "planq_p10", "raw_mean": 125.22881861887069, "seconds": 3.256155014038086}
+{"event": "rollout", "dataset": "ant-medium", "mode": "task", "step": 250, "alive": 14, "edits": 0}
+{"event": "rollout", "dataset": "ant-medium", "mode": "task", "step": 500, "alive": 11, "edits": 0}
+{"event": "rollout", "dataset": "ant-medium", "mode": "task", "step": 750, "alive": 9, "edits": 0}
+{"event": "rollout", "dataset": "ant-medium", "mode": "task", "step": 1000, "alive": 0, "edits": 0}
+{"event": "mode_complete", "dataset": "ant-medium", "mode": "task", "raw_mean": 2484.6456807496106, "seconds": 2.9255142211914062}
+{"event": "rollout", "dataset": "ant-medium", "mode": "planq_p10", "step": 250, "alive": 9, "edits": 289}
+{"event": "rollout", "dataset": "ant-medium", "mode": "planq_p10", "step": 500, "alive": 8, "edits": 476}
+{"event": "rollout", "dataset": "ant-medium", "mode": "planq_p10", "step": 750, "alive": 5, "edits": 608}
+{"event": "rollout", "dataset": "ant-medium", "mode": "planq_p10", "step": 1000, "alive": 0, "edits": 704}
+{"event": "mode_complete", "dataset": "ant-medium", "mode": "planq_p10", "raw_mean": 1980.0735309961103, "seconds": 4.554635763168335}

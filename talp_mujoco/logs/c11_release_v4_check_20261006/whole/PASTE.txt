@@ -1,0 +1,8 @@
+TALP-C11 complete; exploratory; SOTA not tested
+code=1c09680d96fb8f98f563ed544aed3516ffe1788a7609420ef37d15b06070a36b; config/seed/episode raw data in JSON files
+hopper-medium task: normalized=1.769; edits=0.0000
+hopper-medium bc_ensemble: normalized=3.964; edits=0.0000
+hopper-medium random_p10: normalized=1.787; edits=0.0541
+hopper-medium proposal_p10: normalized=1.769; edits=0.0545
+hopper-medium planq_p10: normalized=1.768; edits=0.0545
+hopper-medium guard_p10: normalized=1.784; edits=0.0360

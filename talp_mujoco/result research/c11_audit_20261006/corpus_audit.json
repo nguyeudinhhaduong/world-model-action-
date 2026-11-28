@@ -1,0 +1,306 @@
+{
+  "datasets": [
+    {
+      "dataset": "hopper-simple",
+      "env_id": "Hopper-v5",
+      "horizon": 1000,
+      "episodes": 1952,
+      "transitions": 999206,
+      "episodes_by_split": {
+        "train": 1739,
+        "validation": 106,
+        "test": 107
+      },
+      "transitions_by_split": {
+        "train": 888178,
+        "validation": 55272,
+        "test": 55756
+      },
+      "genuine_terminations": 1294,
+      "early_truncations": 0,
+      "metadata_requirements": [
+        "mujoco==3.2.3",
+        "gymnasium>=1.0.0"
+      ],
+      "additional_wrappers": [],
+      "provenance": {
+        "dataset_id": "mujoco/hopper/simple-v0",
+        "data_sha256": "1c513a5e1e0b686190566ac12b5562016955b4863a991d8b1e4b866c31a474a1",
+        "metadata_sha256": "0aae273c3c5e9e6cd49c66ef18b1da3f21b20788b5678beaf859e63c01996579",
+        "split_sha256": "446bce8e5933b0670de5d327451116deb39f71d2c97f9b440083565cf29dd754"
+      }
+    },
+    {
+      "dataset": "hopper-medium",
+      "env_id": "Hopper-v5",
+      "horizon": 1000,
+      "episodes": 1327,
+      "transitions": 999404,
+      "episodes_by_split": {
+        "train": 1184,
+        "validation": 69,
+        "test": 74
+      },
+      "transitions_by_split": {
+        "train": 892506,
+        "validation": 52927,
+        "test": 53971
+      },
+      "genuine_terminations": 641,
+      "early_truncations": 0,
+      "metadata_requirements": [
+        "mujoco==3.2.3",
+        "gymnasium>=1.0.0"
+      ],
+      "additional_wrappers": [],
+      "provenance": {
+        "dataset_id": "mujoco/hopper/medium-v0",
+        "data_sha256": "17c1b07d01ce461bb9b2866ad0356c542678b66b886b5ed6c066733a75c52c84",
+        "metadata_sha256": "28a2dc4dfa9d152be726b7726eec5c817fa3be984f1b60393cad215625a600b6",
+        "split_sha256": "688d9057fd203b02e40080d598cd2d07616fadd6ae1487974adfcdca6098422b"
+      }
+    },
+    {
+      "dataset": "hopper-expert",
+      "env_id": "Hopper-v5",
+      "horizon": 1000,
+      "episodes": 1086,
+      "transitions": 999164,
+      "episodes_by_split": {
+        "train": 969,
+        "validation": 57,
+        "test": 60
+      },
+      "transitions_by_split": {
+        "train": 892211,
+        "validation": 52021,
+        "test": 54932
+      },
+      "genuine_terminations": 308,
+      "early_truncations": 0,
+      "metadata_requirements": [
+        "mujoco==3.2.3",
+        "gymnasium>=1.0.0"
+      ],
+      "additional_wrappers": [],
+      "provenance": {
+        "dataset_id": "mujoco/hopper/expert-v0",
+        "data_sha256": "0859f299974a2ebb05d72e0935874773f412ba46a3275a3a13f7977b0caa0c5e",
+        "metadata_sha256": "a7b69aabfd3cffc3dc33a8f04981f0849a452905871e5ec8e1278ce5f22d9071",
+        "split_sha256": "54ab68a5d24228bc314ca61fd66e322b46338bccff93382f6cb8a890a96e54e4"
+      }
+    },
+    {
+      "dataset": "walker2d-simple",
+      "env_id": "Walker2d-v5",
+      "horizon": 1000,
+      "episodes": 1017,
+      "transitions": 999942,
+      "episodes_by_split": {
+        "train": 927,
+        "validation": 42,
+        "test": 48
+      },
+      "transitions_by_split": {
+        "train": 911534,
+        "validation": 40408,
+        "test": 48000
+      },
+      "genuine_terminations": 28,
+      "early_truncations": 0,
+      "metadata_requirements": [
+        "mujoco==3.2.3",
+        "gymnasium>=1.0.0"
+      ],
+      "additional_wrappers": [],
+      "provenance": {
+        "dataset_id": "mujoco/walker2d/simple-v0",
+        "data_sha256": "7ebd7ae39171b0464ab7fe15f1ece188f04b2a87a1ace407f41510626083ac57",
+        "metadata_sha256": "d8f2fa210aca68b9ed99ec66cf49ce3410ea51d65ca68eea4720ebf2b6783af9",
+        "split_sha256": "0ee2f388b6adc9cf5a8dcd143c2b5cf7c87172c1dfd39a400662721b0e5d230d"
+      }
+    },
+    {
+      "dataset": "walker2d-medium",
+      "env_id": "Walker2d-v5",
+      "horizon": 1000,
+      "episodes": 1044,
+      "transitions": 999613,
+      "episodes_by_split": {
+        "train": 952,
+        "validation": 44,
+        "test": 48
+      },
+      "transitions_by_split": {
+        "train": 909545,
+        "validation": 42589,
+        "test": 47479
+      },
+      "genuine_terminations": 58,
+      "early_truncations": 0,
+      "metadata_requirements": [
+        "mujoco==3.2.3",
+        "gymnasium>=1.0.0"
+      ],
+      "additional_wrappers": [],
+      "provenance": {
+        "dataset_id": "mujoco/walker2d/medium-v0",
+        "data_sha256": "f90c7cf09bb410713422b6e8a4bb554ffc295940491d0ecb8d1974cea2c68e10",
+        "metadata_sha256": "41e1b9a5560eaffdc414a97c2ccf004535e50a10dd1855bbb386980e10cd686b",
+        "split_sha256": "16647ee12106834273ea29327054413f53079519992cb69388e5b721302ecce3"
+      }
+    },
+    {
+      "dataset": "walker2d-expert",
+      "env_id": "Walker2d-v5",
+      "horizon": 1000,
+      "episodes": 1000,
+      "transitions": 999190,
+      "episodes_by_split": {
+        "train": 913,
+        "validation": 39,
+        "test": 48
+      },
+      "transitions_by_split": {
+        "train": 912713,
+        "validation": 38477,
+        "test": 48000
+      },
+      "genuine_terminations": 4,
+      "early_truncations": 0,
+      "metadata_requirements": [
+        "mujoco==3.2.3",
+        "gymnasium>=1.0.0"
+      ],
+      "additional_wrappers": [],
+      "provenance": {
+        "dataset_id": "mujoco/walker2d/expert-v0",
+        "data_sha256": "8efa97c5ab759d04ff807b438167644bdb94e255c649948bf1fc9b4f1a9436f5",
+        "metadata_sha256": "55b661eab8040fbdd68a71bf8c8b2444535be45b286303bc0adb622cde813c7d",
+        "split_sha256": "ba74803227edebaf2f8a6072400c497f3bcc42295028d9c102525b32f42da727"
+      }
+    },
+    {
+      "dataset": "halfcheetah-simple",
+      "env_id": "HalfCheetah-v5",
+      "horizon": 1000,
+      "episodes": 1000,
+      "transitions": 1000000,
+      "episodes_by_split": {
+        "train": 901,
+        "validation": 45,
+        "test": 54
+      },
+      "transitions_by_split": {
+        "train": 901000,
+        "validation": 45000,
+        "test": 54000
+      },
+      "genuine_terminations": 0,
+      "early_truncations": 0,
+      "metadata_requirements": [
+        "mujoco==3.2.3",
+        "gymnasium>=1.0.0"
+      ],
+      "additional_wrappers": [],
+      "provenance": {
+        "dataset_id": "mujoco/halfcheetah/simple-v0",
+        "data_sha256": "604e1937660a57d095ae37bbbcdc7355a69b9f113a0316be065117d1be49145a",
+        "metadata_sha256": "03e04d6d47e0bccbeff12716110629e49490744ace2f2311796b5ce578ff5ff3",
+        "split_sha256": "27607f12b9f8f650589d68a8f9d8fe253cb53cf52b3a8ef2b164d3af77568cb5"
+      }
+    },
+    {
+      "dataset": "halfcheetah-medium",
+      "env_id": "HalfCheetah-v5",
+      "horizon": 1000,
+      "episodes": 1000,
+      "transitions": 1000000,
+      "episodes_by_split": {
+        "train": 901,
+        "validation": 45,
+        "test": 54
+      },
+      "transitions_by_split": {
+        "train": 901000,
+        "validation": 45000,
+        "test": 54000
+      },
+      "genuine_terminations": 0,
+      "early_truncations": 0,
+      "metadata_requirements": [
+        "mujoco==3.2.3",
+        "gymnasium>=1.0.0"
+      ],
+      "additional_wrappers": [],
+      "provenance": {
+        "dataset_id": "mujoco/halfcheetah/medium-v0",
+        "data_sha256": "db46045497395bc621f2b409089e495f0e51a1182e6257f2f319f7d6654f66c5",
+        "metadata_sha256": "c622c34764eb243eaff19a6aa5c3ab75991434c0ad05c42abdf2a53281a4f277",
+        "split_sha256": "27607f12b9f8f650589d68a8f9d8fe253cb53cf52b3a8ef2b164d3af77568cb5"
+      }
+    },
+    {
+      "dataset": "halfcheetah-expert",
+      "env_id": "HalfCheetah-v5",
+      "horizon": 1000,
+      "episodes": 1000,
+      "transitions": 1000000,
+      "episodes_by_split": {
+        "train": 901,
+        "validation": 45,
+        "test": 54
+      },
+      "transitions_by_split": {
+        "train": 901000,
+        "validation": 45000,
+        "test": 54000
+      },
+      "genuine_terminations": 0,
+      "early_truncations": 0,
+      "metadata_requirements": [
+        "mujoco==3.2.3",
+        "gymnasium>=1.0.0"
+      ],
+      "additional_wrappers": [],
+      "provenance": {
+        "dataset_id": "mujoco/halfcheetah/expert-v0",
+        "data_sha256": "c31b4ee8420a6a4f6beebb974f7b6fb25a52ac6a041e442ee499a6243ecd52f6",
+        "metadata_sha256": "6104b2e8c70561f82ca3c45d3ec78c195e0becb80bb520c46d49f5ba6e00e482",
+        "split_sha256": "27607f12b9f8f650589d68a8f9d8fe253cb53cf52b3a8ef2b164d3af77568cb5"
+      }
+    },
+    {
+      "dataset": "ant-medium",
+      "env_id": "Ant-v5",
+      "horizon": 1000,
+      "episodes": 1047,
+      "transitions": 999116,
+      "episodes_by_split": {
+        "train": 955,
+        "validation": 50,
+        "test": 42
+      },
+      "transitions_by_split": {
+        "train": 911831,
+        "validation": 48058,
+        "test": 39227
+      },
+      "genuine_terminations": 91,
+      "early_truncations": 0,
+      "metadata_requirements": [
+        "mujoco==3.2.3",
+        "gymnasium>=1.0.0"
+      ],
+      "additional_wrappers": [],
+      "provenance": {
+        "dataset_id": "mujoco/ant/medium-v0",
+        "data_sha256": "c8b0b02ba2c04431dfc47e3519c47f8794800980edeaac4153b8e2d3c4ef2851",
+        "metadata_sha256": "db531cb7fba8e9c5bf7a9aec715eb4338d8bd4bd8090161c0ad736d54761fc60",
+        "split_sha256": "3adf92f31364e4e03a4f0257e889e6bab699398dff02917f84f251de3b81f99b"
+      }
+    }
+  ],
+  "total_episodes": 11473,
+  "total_transitions": 9995635
+}

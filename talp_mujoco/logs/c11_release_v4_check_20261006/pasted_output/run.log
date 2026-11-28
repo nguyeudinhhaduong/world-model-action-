@@ -1,0 +1,16 @@
+[C11 0.0s] talp-c11-standalone-20261006-v4 smoke train duration device=cpu; argv ignored
+[C11 2.2s] hopper-medium duration task 4/4 loss=0.48608
+[C11 2.2s] hopper-medium duration world 4/4 loss=14.0076
+[C11 2.2s] hopper-medium duration value 4/8 loss=0.0385264
+[C11 2.2s] hopper-medium duration value 8/8 loss=0.0447928
+[C11 2.3s] hopper-medium duration proposal 4/4 loss=-4.35996
+[C11 2.3s] hopper-medium duration task: raw=12.830 edits=0
+[C11 2.4s] hopper-medium duration bc_ensemble: raw=15.579 edits=0
+[C11 2.4s] hopper-medium duration random_p10: raw=12.804 edits=2
+[C11 2.4s] hopper-medium duration proposal_p10: raw=12.831 edits=2
+[C11 2.4s] hopper-medium duration planq_p10: raw=12.791 edits=2
+[C11 2.4s] hopper-medium duration guard_p10: raw=12.858 edits=2
+[C11 2.4s] Finished complete; outputs=E:\World model\talp_mujoco\logs\c11_release_v4_check_20261006\pasted_output
+[C11 0.0s] talp-c11-standalone-20261006-v4 smoke train duration device=cpu; argv ignored
+[C11 1.2s] hopper-medium: verified complete, skipped
+[C11 1.2s] Finished complete; outputs=E:\World model\talp_mujoco\logs\c11_release_v4_check_20261006\pasted_output

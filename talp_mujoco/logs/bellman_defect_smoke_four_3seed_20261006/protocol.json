@@ -1,0 +1,59 @@
+{
+  "version": "talp10-paired-bellman-defect-candidate-v1",
+  "exploratory": true,
+  "primary": "defect_p10",
+  "modes": [
+    "bc1",
+    "task",
+    "guard_p10",
+    "one_min_p10",
+    "deep_min_p10",
+    "horizon_min_p10",
+    "defect_p10",
+    "random_replay"
+  ],
+  "arguments": {
+    "out": "talp_mujoco\\logs\\bellman_defect_smoke_four_3seed_20261006",
+    "checkpoint_dir": "E:\\World model\\talp_mujoco\\logs\\pro_pilot_four_3seed_20261005",
+    "data_root": "E:\\World model\\talp_mujoco\\data_minari",
+    "datasets": [
+      "hopper-medium",
+      "walker2d-medium",
+      "halfcheetah-medium",
+      "ant-medium"
+    ],
+    "episodes": 6,
+    "depth": 4,
+    "validation_seed0": 6810000,
+    "oracle_seed0": 7810000,
+    "oracle_time": 20,
+    "threads": 2
+  },
+  "source_sha256": {
+    "talp10_bellman_defect.py": "a745afa97d67d0b2ccc42c649bb5f65ffbc88db8169c22ff97547ff3acda1309",
+    "run_talp_cpu.py": "67c0be77920643f4f476b84c55ef1e806e7b868fdc079cbec196de37aaa6d1f5",
+    "talp10_residual_transport.py": "4c21eed9ff814f4007f624f90d4732a9f76594557f669e48372facbd98d93156",
+    "talp10_pro.py": "4d48feb4d6d010ab1ace51965cd8eadbaecf5d31198fd4a917abf807bb42dcfe",
+    "talp10_core.py": "a5f74ec61dfca83e068b5ae27ff2ce31fc5cdc3901dc90f1421bd5b872a30b49",
+    "talp10_protocol.py": "0a66bc2ab5bfb20e13e3007085cfaa7ebffb5cad4f801b72c4ad6d679b22b9d3"
+  },
+  "packages": {
+    "torch": "2.7.1",
+    "numpy": "2.5.3",
+    "h5py": "3.15.1",
+    "gymnasium": "1.2.3",
+    "mujoco": "3.2.3",
+    "scipy": "1.18.1"
+  },
+  "checkpoint_sha256": {
+    "hopper-medium": "5963f26cc2f8695e9399da48f70ff75cf1ab04a77dafcab61c84effe5ed2abfe",
+    "walker2d-medium": "5e585eab3b96c58a24a95d248b4b71d810aec61b0938be4f4f23ef5b96389fac",
+    "halfcheetah-medium": "d52392ef46ae2bfeb346056c5feb91e726a1b7cac4c6ed287718baab54232246",
+    "ant-medium": "ce36f7664b02d7d932ec601b8f581f49d1462a5ea293712a632fc7849ac267f2"
+  },
+  "prereg_sha256": "d49c7bd2b12d0208126d73ef00d96d4980818657bcb8200fefc992a90f1c8c45",
+  "oracle_use": "diagnostic only, after choices; no fitting",
+  "offline_holdout_use": "no labels used in new method",
+  "claim_status": "candidate mechanism, no safe improvement or novelty verification",
+  "signature": "72fc34ccf5ec804501b4a2767677a5b00afb79f6ab69c9407942715d03ceaf48"
+}

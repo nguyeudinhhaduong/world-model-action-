@@ -1,0 +1,12 @@
+{
+  "datasets_completed": [
+    "hopper-medium",
+    "walker2d-medium",
+    "halfcheetah-medium",
+    "ant-medium"
+  ],
+  "online_test_used": false,
+  "oracle_labels_used_for_training": false,
+  "checkpoint_unchanged": true,
+  "source_unchanged": true
+}
