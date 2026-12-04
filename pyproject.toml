@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "car-rl"
+version = "0.2.0"
+description = "CAR-RL: Counterfactual Action Ranking in Offline RL"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+]
+
+[project.optional-dependencies]
+mujoco = [
+    "minari==0.5.3",
+    "gymnasium==1.2.3",
+    "mujoco==3.2.3",
+    "h5py==3.15.1",
+]
+dev = [
+    "pytest>=7.0",
+    "matplotlib",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "src/car_rl", "src/car_rl/legacy_talp10"]

@@ -260,8 +260,8 @@ def oracle(method, cfg, seed0, t, out):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--checkpoint-dir", type=Path, default=pro.HERE.parent/"logs/pro_pilot_four_3seed_20261005")
-    parser.add_argument("--data-root", type=Path, default=pro.HERE.parent/"data_minari")
+    parser.add_argument("--checkpoint-dir", type=Path, default=pro.HERE.parents[2]/"experiments/logs/pro_pilot_four_3seed_20261005")
+    parser.add_argument("--data-root", type=Path, default=pro.HERE.parents[2]/"data_minari")
     parser.add_argument("--datasets", nargs="+", default=["hopper-medium", "walker2d-medium", "halfcheetah-medium", "ant-medium"])
     parser.add_argument("--episodes", type=int, default=6)
     parser.add_argument("--depth", type=int, default=4)
@@ -277,7 +277,7 @@ def main():
     if not set(args.datasets) <= set(pro.core.DATASETS) or len(args.datasets) != len(set(args.datasets)):
         raise ValueError("Unknown or duplicate datasets")
     args.out.mkdir(parents=True, exist_ok=True); torch.set_num_threads(args.threads)
-    paths = [Path(__file__), pro.HERE/"run_talp_cpu.py", pro.HERE/"talp10_residual_transport.py",
+    paths = [Path(__file__), pro.HERE.parent/"run_talp_cpu.py", pro.HERE/"talp10_residual_transport.py",
              pro.HERE/"talp10_pro.py", pro.HERE/"talp10_core.py", pro.HERE/"talp10_protocol.py"]
     source = {p.name: file_hash(p) for p in paths}
     import shutil
@@ -288,7 +288,7 @@ def main():
                     arguments={k: str(v) if isinstance(v, Path) else v for k, v in vars(args).items()},
                     source_sha256=source, packages={n: package_version(n) for n in ("torch", "numpy", "h5py", "gymnasium", "mujoco", "scipy")},
                     checkpoint_sha256={n: file_hash(args.checkpoint_dir/f"{n}.pt") for n in args.datasets},
-                    prereg_sha256=file_hash(pro.HERE.parent/"research/prereg/PREREG_PAIRED_BELLMAN_DEFECT_20261005.md"),
+                    prereg_sha256=file_hash(pro.HERE.parents[2]/"docs/research/prereg/PREREG_PAIRED_BELLMAN_DEFECT_20261005.md"),
                     oracle_use="diagnostic only, after choices; no fitting", offline_holdout_use="no labels used in new method",
                     claim_status="candidate mechanism, no safe improvement or novelty verification")
     protocol["signature"] = pro.stable_hash(protocol); write_json(args.out/"protocol.json", protocol)

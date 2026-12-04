@@ -228,8 +228,8 @@ def audit(data_root: Path, out: Path, names: list[str] | None = None) -> dict:
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("--data-root", type=Path, default=Path(__file__).resolve().parents[1] / "data_minari")
-    p.add_argument("--out", type=Path, default=Path(__file__).resolve().parents[1] / "logs" / "paper_pro_20261005" / "audit")
+    p.add_argument("--data-root", type=Path, default=Path(__file__).resolve().parents[3] / "data_minari")
+    p.add_argument("--out", type=Path, default=Path(__file__).resolve().parents[3] / "experiments" / "logs" / "paper_pro_20261005" / "audit")
     p.add_argument("--datasets", nargs="+")
     args = p.parse_args()
     audit(args.data_root, args.out, args.datasets)

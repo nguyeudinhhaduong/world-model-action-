@@ -11,7 +11,7 @@ from matplotlib.transforms import offset_copy
 
 
 HERE = Path(__file__).resolve().parent
-TALP = HERE.parents[1] / 'talp_mujoco'
+EXP = HERE.parents[1] / 'experiments' / 'runs'
 
 
 def plot_panel(ax, labels, series, title, subtitle):
@@ -42,8 +42,8 @@ def plot_panel(ax, labels, series, title, subtitle):
 
 
 def main():
-    gpu_run = TALP / 'kaggle_run_c11_20261103' / 'raw_seed_analysis.json'
-    pilot_run = TALP / 'kaggle_c11_calibration_pilot' / 'audit_results.json'
+    gpu_run = EXP / 'kaggle_run_c11_20261103' / 'raw_seed_analysis.json'
+    pilot_run = EXP / 'kaggle_c11_calibration_pilot' / 'audit_results.json'
     gpu = json.loads(gpu_run.read_text(encoding='utf-8'))['datasets']
     pilot = json.loads(pilot_run.read_text(encoding='utf-8'))['datasets']
 

@@ -1,4 +1,0 @@
-interface:
-  display_name: "RL Paper Research"
-  short_description: "Novelty audits, RL diagnostics and fair experiments"
-  default_prompt: "Use $rl-paper-research to diagnose weak RL signals, test a novel mechanism, and assess paper readiness."

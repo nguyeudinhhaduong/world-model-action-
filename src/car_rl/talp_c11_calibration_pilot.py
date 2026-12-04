@@ -18,8 +18,8 @@ import traceback
 HERE = Path(__file__).resolve()
 ON_KAGGLE = Path('/kaggle/input').is_dir()
 SMOKE = os.environ.get('TALP_CAL_SMOKE') == '1'
-ROOT = HERE.parents[1]
-OUT = Path('/kaggle/working/talp_c11_calibration_pilot') if ON_KAGGLE else ROOT/'logs/c11_calibration_smoke_20261103'
+REPO = HERE.parents[2]
+OUT = Path('/kaggle/working/talp_c11_calibration_pilot') if ON_KAGGLE else REPO/'experiments/logs/c11_calibration_smoke_20261103'
 DATASETS = ('hopper-medium', 'hopper-expert') if not SMOKE else ('hopper-medium',)
 MODES = ['task', 'bc_ensemble', 'proposal_p10', 'guard_p10',
          'modelgate_p10', 'randomhalf_p10', 'calibrated_p10']
@@ -44,8 +44,8 @@ def find_inputs():
             raise RuntimeError(f'Expected one source/checkpoint directory and one corpus, got {options}, {roots}')
         # parent x5 from metadata: data, medium-v0, hopper, mujoco, corpus root.
         return options[0], roots[0].parent
-    outputs = ROOT/'kaggle_run_c11_20261103/user_outputs/talp_c11_v6'
-    return outputs/'talp_c11_source.py', ROOT/'data_minari'
+    outputs = REPO/'experiments/runs/kaggle_run_c11_20261103/user_outputs/talp_c11_v6'
+    return outputs/'talp_c11_source.py', REPO/'data_minari'
 
 
 def group_folds(D):
