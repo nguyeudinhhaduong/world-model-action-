@@ -43,5 +43,5 @@ Dùng ở cổng 2 (thiết kế) và cổng 6 (quyết định). Mỗi mục tr
 
 - [ ] SHA256 source/config/data + package versions trong output.
 - [ ] Return thô từng episode, không làm tròn.
-- [ ] Lệnh tái lập chạy được từ `talp_mujoco/`.
+- [ ] Lệnh tái lập chạy được từ thư mục gốc repository.
 - [ ] Output dir mới, không ghi đè; source snapshot đi kèm run.
