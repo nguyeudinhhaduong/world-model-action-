@@ -12,6 +12,16 @@ kaggle.json
 *.pem
 *.key
 
+# Local-only agent instructions & global skills (kept on disk, not pushed to remote)
+/AGENTS.md
+/.agents/
+
+# Local workspace data & outputs (keep folder READMEs)
+/data/*
+!/data/README.md
+/outputs/*
+!/outputs/README.md
+
 # Datasets, weights and packaged runs
 *.h5
 *.hdf5
@@ -23,29 +33,16 @@ kaggle.json
 *.zip
 /talp_c11_v6_out/
 /Ảnh ChatGPT*.png
-/data_minari/
-/experiments/audits/c11_audit_20261006/primary_sources/
-/experiments/runs/kaggle_run_c11_20261103/old_metadata/
-/experiments/runs/kaggle_run_c11_20261103/user_outputs/**/PASTE.txt
 *_eval_partial.json
 
-# Selected research artifacts that support the published reports
-/experiments/logs/*
-!/experiments/logs/c11_analysis_20261006/
-!/experiments/logs/c11_locked_candidate_oracle_20261006/
-!/experiments/logs/c11_release_v4_check_20261006/
-!/experiments/logs/c11_validation_20261006/
-!/experiments/logs/pro_pilot_four_3seed_20261005/
-!/experiments/logs/residual_transport_smoke_four_3seed_20261005/
-!/experiments/logs/residual_transport_directq_control_20261005/
-!/experiments/logs/bellman_defect_smoke_four_3seed_20261006/
-!/experiments/logs/*tests*.log
-!/experiments/logs/process_stop_20261005.json
-
-/archive/legacy_parallel_world_rl/data/
-/archive/legacy_parallel_world_rl/artifacts/
-/archive/legacy_parallel_world_rl/runs/*
-!/archive/legacy_parallel_world_rl/runs/kaggle_v2_smoke/
-/archive/legacy_parallel_world_rl/runs/kaggle_v2_smoke/*
-!/archive/legacy_parallel_world_rl/runs/kaggle_v2_smoke/package/
-/archive/legacy_parallel_world_rl/runs/kaggle_v2_smoke/package/data/
+# Archived large/raw caches inside archive/
+/archive/c11_v6_baseline/kaggle_run_c11_20261103/old_metadata/
+/archive/c11_v6_baseline/kaggle_run_c11_20261103/user_outputs/**/PASTE.txt
+/archive/historical_docs/audits/c11_audit_20261006/primary_sources/
+/archive/parallel_world_rl/data/
+/archive/parallel_world_rl/artifacts/
+/archive/parallel_world_rl/runs/*
+!/archive/parallel_world_rl/runs/kaggle_v2_smoke/
+/archive/parallel_world_rl/runs/kaggle_v2_smoke/*
+!/archive/parallel_world_rl/runs/kaggle_v2_smoke/package/
+/archive/parallel_world_rl/runs/kaggle_v2_smoke/package/data/
