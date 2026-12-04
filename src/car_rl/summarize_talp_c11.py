@@ -6,10 +6,10 @@ import json
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 REF = {'hopper': (-20.272305, 3234.3), 'walker2d': (1.629008, 4592.3),
        'halfcheetah': (-280.178953, 12135.), 'ant': (-325.6, 3879.7)}
-OUT = ROOT/'logs/c11_analysis_20261006'
+OUT = ROOT/'experiments/logs/c11_analysis_20261006'
 
 
 def ci(x):
@@ -25,7 +25,7 @@ def pair(a, b, scale):
 
 
 def analyze(runname):
-    base = ROOT/'logs'/runname
+    base = ROOT/'experiments/logs'/runname
     results, rows, pairs = {}, [], []
     for variant in ('plain', 'mc_init', 'potential', 'duration', 'double_raw'):
         for path in sorted((base/variant).glob('*-medium.json')):

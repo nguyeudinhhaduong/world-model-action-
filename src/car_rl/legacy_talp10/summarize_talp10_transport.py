@@ -17,7 +17,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--results", type=Path, required=True)
     parser.add_argument("--directq", type=Path, required=True)
-    parser.add_argument("--data-root", type=Path, default=pro.HERE.parent / "data_minari")
+    parser.add_argument("--data-root", type=Path, default=pro.HERE.parents[2] / "data_minari")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     if args.out.exists() and any(args.out.iterdir()):

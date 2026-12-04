@@ -444,9 +444,9 @@ def save_tables(out, results):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--checkpoint-dir", type=Path, default=pro.HERE.parent / "logs/pro_pilot_four_3seed_20261005")
+    parser.add_argument("--checkpoint-dir", type=Path, default=pro.HERE.parents[2] / "experiments/logs/pro_pilot_four_3seed_20261005")
     parser.add_argument("--datasets", nargs="+", default=["hopper-medium", "walker2d-medium", "halfcheetah-medium", "ant-medium"])
-    parser.add_argument("--data-root", type=Path, default=pro.HERE.parent / "data_minari")
+    parser.add_argument("--data-root", type=Path, default=pro.HERE.parents[2] / "data_minari")
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--episodes", type=int, default=6)
     parser.add_argument("--modes", nargs="+", choices=MODES, default=list(MODES))

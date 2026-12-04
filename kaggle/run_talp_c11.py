@@ -35,7 +35,7 @@ def main():
     if args.datasets:
         settings['datasets'] = args.datasets
 
-    runner = Path(__file__).resolve().parents[1] / 'talp_mujoco/code/talp_c11_kaggle.py'
+    runner = Path(__file__).resolve().parents[1] / 'src/car_rl/talp_c11_kaggle.py'
     env = {**os.environ, 'TALP_C11_CFG': json.dumps(settings), 'TALP_C11_AUTORUN': '1'}
     return subprocess.run([sys.executable, '-X', 'utf8', '-u', str(runner)], env=env).returncode
 

@@ -1,6 +1,6 @@
 # Chạy TALP-C11 trên Kaggle
 
-Các bước dưới đây chạy một smoke trên Hopper-medium với CPU. Sau khi xác nhận dữ liệu và chương trình hoạt động, bạn có thể chuyển sang pilot hoặc full trên GPU. Entry point là [run_talp_c11.py](run_talp_c11.py), dùng [mã mô hình và huấn luyện TALP-C11 v6](../talp_mujoco/code/talp_c11_kaggle.py).
+Các bước dưới đây chạy một smoke trên Hopper-medium với CPU. Sau khi xác nhận dữ liệu và chương trình hoạt động, bạn có thể chuyển sang pilot hoặc full trên GPU. Entry point là [run_talp_c11.py](run_talp_c11.py), dùng [mã mô hình và huấn luyện TALP-C11 v6](../src/car_rl/talp_c11_kaggle.py).
 
 ## 1. Tạo Notebook và tải mã
 
@@ -42,7 +42,7 @@ Smoke thành công khi log ghi `Finished complete`. Thư mục `/kaggle/working/
 
 ## 3. Chạy pilot hoặc full
 
-Bật **GPU** trong **Settings → Session options → Accelerator**. Gắn đủ corpus bằng **Add Input** và chạy lại cell tải mã nếu Kaggle khởi động lại phiên. Có thể thêm `--data-root /kaggle/input/...` vào lệnh để chỉ định đúng folder hoặc ZIP. [Cấu hình từng profile](../talp_mujoco/research/TALP_C11_KAGGLE_RUNBOOK_20261006.md)
+Bật **GPU** trong **Settings → Session options → Accelerator**. Gắn đủ corpus bằng **Add Input** và chạy lại cell tải mã nếu Kaggle khởi động lại phiên. Có thể thêm `--data-root /kaggle/input/...` vào lệnh để chỉ định đúng folder hoặc ZIP. [Cấu hình từng profile](../docs/research/TALP_C11_KAGGLE_RUNBOOK_20261006.md)
 
 ```python
 # Pilot mặc định dùng Hopper, Walker2d, HalfCheetah và Ant ở mức medium.
@@ -60,7 +60,7 @@ Bật **GPU** trong **Settings → Session options → Accelerator**. Gắn đ�
 | `pilot` | 4 tập medium | 3 | 6 |
 | `full` | 10 tập | 8 | 100 |
 
-Mỗi profile có thư mục output riêng. Khi đổi tập dữ liệu hoặc cấu hình, đặt `--out-dir` mới. Để tiếp tục một lượt đang dở, chạy lại cùng lệnh với cùng source, dữ liệu, cấu hình và phiên bản thư viện. Sang phiên Kaggle mới, lưu output notebook rồi gắn output đó bằng **Add Input** để runner tìm checkpoint tương thích. [Chi tiết checkpoint và resume](../talp_mujoco/research/TALP_C11_KAGGLE_RUNBOOK_20261006.md)
+Mỗi profile có thư mục output riêng. Khi đổi tập dữ liệu hoặc cấu hình, đặt `--out-dir` mới. Để tiếp tục một lượt đang dở, chạy lại cùng lệnh với cùng source, dữ liệu, cấu hình và phiên bản thư viện. Sang phiên Kaggle mới, lưu output notebook rồi gắn output đó bằng **Add Input** để runner tìm checkpoint tương thích. [Chi tiết checkpoint và resume](../docs/research/TALP_C11_KAGGLE_RUNBOOK_20261006.md)
 
 ## Nếu notebook báo lỗi
 
@@ -73,7 +73,7 @@ Mỗi profile có thư mục output riêng. Khi đổi tập dữ liệu hoặc 
 
 ## Dùng bản một file
 
-Nếu đã tải [talp_c11_kaggle.py](../talp_mujoco/code/talp_c11_kaggle.py) về máy, có thể dán nguyên file vào một cell Kaggle sau khi gắn corpus. Chạy cell cài biến môi trường dưới đây trước cell source để chọn smoke. Source chạy với profile full theo mặc định trên Kaggle.
+Nếu đã tải [talp_c11_kaggle.py](../src/car_rl/talp_c11_kaggle.py) về máy, có thể dán nguyên file vào một cell Kaggle sau khi gắn corpus. Chạy cell cài biến môi trường dưới đây trước cell source để chọn smoke. Source chạy với profile full theo mặc định trên Kaggle.
 
 ```python
 import json
