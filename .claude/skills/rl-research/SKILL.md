@@ -14,11 +14,11 @@ Mọi vòng nghiên cứu đi qua 8 cổng dưới đây theo thứ tự. Không
 - [references/evaluation_checklist.md](references/evaluation_checklist.md): thống kê, control, leakage. **Đọc ở cổng 2 và 6.**
 - [templates/PREREG.md](templates/PREREG.md), [templates/REPORT.md](templates/REPORT.md), [templates/LEDGER_ENTRY.md](templates/LEDGER_ENTRY.md).
 
-Đường dẫn tương đối tính từ `talp_mujoco/`.
+Đường dẫn tương đối tính từ thư mục gốc repository **CAR-RL** (trước đây là `talp_mujoco/`).
 
 ## Cổng 0 — Định vị (bắt buộc, trước mọi đề xuất)
 
-1. Đọc `research/EXPERIMENT_LEDGER.md` và báo cáo mới nhất mà ledger trỏ tới.
+1. Đọc `docs/research/EXPERIMENT_LEDGER.md` và báo cáo mới nhất mà ledger trỏ tới.
 2. Kiểm tra ý tưởng có trùng một dòng đã **REJECTED** không. Nếu trùng cơ chế (dù khác tên), nói rõ ý tưởng mới khác ở đâu và vì sao kết quả lần trước không áp dụng. Không có lý do thì không làm.
 3. Xác định câu hỏi thuộc loại nào: *method* (tăng điểm), *analysis* (giải thích cơ chế, chấp nhận kết quả âm), hay *infrastructure* (protocol, leakage, tốc độ).
 

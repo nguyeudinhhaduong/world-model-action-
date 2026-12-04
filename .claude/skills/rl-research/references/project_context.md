@@ -1,32 +1,31 @@
-# Bối cảnh dự án TALP (cập nhật 05/10/2026)
+# Bối cảnh dự án CAR-RL (trước đây là TALP)
 
-Nguồn sự thật cho lịch sử thí nghiệm là `talp_mujoco/research/EXPERIMENT_LEDGER.md`. File này tóm tắt ràng buộc và quy ước; nếu mâu thuẫn với ledger hoặc code, tin ledger/code và sửa file này.
+Nguồn sự thật cho lịch sử thí nghiệm là `docs/research/EXPERIMENT_LEDGER.md`. File này tóm tắt ràng buộc và quy ước; nếu mâu thuẫn với ledger hoặc code, tin ledger/code và sửa file này.
 
 ## Ràng buộc của người dùng
 
-- Giữ kiến trúc TALP: task branch (BC/policy) + worldview branch (proposal/sửa action) + world model (ensemble, reward, done head). Baseline chỉ là control.
-- Tài liệu nghiên cứu và comment code viết bằng tiếng Việt.
-- Không chạy thí nghiệm nặng trên máy local; chuẩn bị gói Kaggle, người dùng chạy và dán log. Máy local: CPU 20 nhân, không CUDA, RAM trống khoảng 3 GB.
+- Giữ kiến trúc TALP / CAR-RL: task branch (BC/policy) + worldview branch (proposal/sửa action) + world model (ensemble, reward, done head). Baseline chỉ là control.
+- Tài liệu nghiên cứu và comment code viết bằng tiếng Việt (hoặc rõ ràng theo chuẩn module).
+- Không chạy thí nghiệm nặng trên máy local; chuẩn bị gói Kaggle, người dùng chạy và dán log.
 - Mục tiêu: paper hội nghị (người dùng nhắm rank A/B), cần novelty kiểm chứng và so sánh công bằng với GFP/FQL.
-- Workspace không có Git; truy vết bằng SHA256 source/config/data và source snapshot đi kèm run.
+- Truy vết bằng Git + SHA256 source/config/data và source snapshot đi kèm run.
 
-## Code hiện hành (`talp_mujoco/code/`)
+## Code hiện hành (`src/car_rl/`)
 
 | File | Vai trò |
 |---|---|
-| `talp10_core.py` | MLP batched theo seed, Sampler, thống kê, `DATASETS`, `REFS` normalized |
-| `talp10_protocol.py` | Audit dữ liệu, group split, preprocessing train-only, protocol hash |
-| `talp10_pro.py` | Runner PRO v2.2: `train`, `freeze`, `test`; modes `bc1, task, random_p10, wvta_*, planq_p10, plan_*, guard_*` |
-| `talp10_residual_transport.py` | Prototype residual transport + oracle một lần sửa |
-| `summarize_talp10_*.py` | Bảng, CI, biểu đồ |
-| `test_talp10_*.py` | Regression tests (26 pass tại 05/10) |
-| `make_minari10_zip.py` | Đóng gói corpus cho Kaggle |
+| `src/car_rl/talp_c11_kaggle.py` | Runner standalone C11 v6 cho Kaggle/local |
+| `src/car_rl/talp_c11_calibration_pilot.py` | Pilot hiệu chỉnh factual-TD trên checkpoint v6 |
+| `src/car_rl/probe_talp_c11.py` | Probe oracle khóa candidate bank v4 (lịch sử) |
+| `src/car_rl/legacy_talp10/` | Bộ runner PRO v2.2 và các đối chứng cũ (`talp10_core.py`, `talp10_protocol.py`, `talp10_pro.py`, `talp10_residual_transport.py`, `talp10_bellman_defect.py`) |
+| `tests/` | Regression tests và diagnostic unit tests (`pytest` / `unittest`) |
+| `src/car_rl/make_minari10_zip.py` | Đóng gói corpus cho Kaggle |
 
-Config trong `research/pro_configs/`. Ablation JSON override DEFAULT, không kế thừa pilot; muốn ghép thì gộp thành một JSON.
+Config trong `docs/research/pro_configs/`. Ablation JSON override DEFAULT, không kế thừa pilot; muốn ghép thì gộp thành một JSON.
 
 ## Dữ liệu và benchmark
 
-- Minari MuJoCo 10 tập: hopper/walker2d/halfcheetah × simple/medium/expert + ant-medium. Corpus ở `talp_mujoco/data_minari/mujoco/`; zip Kaggle ở `archives/minari_mujoco10.zip`.
+- Minari MuJoCo 10 tập: hopper/walker2d/halfcheetah × simple/medium/expert + ant-medium. Corpus ở `data_minari/mujoco/`; zip Kaggle ở `archive/minari_mujoco10.zip`.
 - 10 tập thuộc 4 họ môi trường; các mức chất lượng cùng môi trường **chung initial state/reset**.
 - Tham chiếu SOTA: GFP (ICLR 2026) Appendix C, 1M update, 8 seed, 100 episode/seed; FQL là đối thủ mạnh. Số literature khác budget/split → chỉ để tham khảo.
 
