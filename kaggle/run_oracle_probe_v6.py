@@ -42,13 +42,13 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     repo_root = Path(__file__).resolve().parents[1]
-    probe_script = repo_root / "src" / "car_rl" / "oracle_probe_v6.py"
+    probe_script = repo_root / "src" / "oracle_probe_v6.py"
 
     kaggle_working = Path("/kaggle/working")
     default_out = (
         kaggle_working / "car_rl_oracle_probe_v6"
         if kaggle_working.is_dir()
-        else repo_root / "experiments" / "logs" / "car_rl_oracle_probe_v6_20261204"
+        else repo_root / "outputs" / "car_rl_oracle_probe_v6"
     )
     out_dir = args.out_dir or default_out
 

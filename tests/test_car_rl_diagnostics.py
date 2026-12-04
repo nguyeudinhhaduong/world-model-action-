@@ -11,9 +11,9 @@ import unittest
 import numpy as np
 
 REPO = Path(__file__).resolve().parents[1]
-SRC_CAR_RL = REPO / "src" / "car_rl"
-if str(SRC_CAR_RL) not in sys.path:
-    sys.path.insert(0, str(SRC_CAR_RL))
+SRC_DIR = REPO / "src"
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
 
 import matched_random as mr  # noqa: E402
 import oracle_probe_v6 as op  # noqa: E402
@@ -236,7 +236,7 @@ class TestCarRlDiagnostics(unittest.TestCase):
 
     def test_oracle_probe_v6_dry_run_and_cli_parsing(self) -> None:
         proc_probe = subprocess.run(
-            [sys.executable, "-X", "utf8", str(SRC_CAR_RL / "oracle_probe_v6.py"), "--dry-run-plan"],
+            [sys.executable, "-X", "utf8", str(SRC_DIR / "oracle_probe_v6.py"), "--dry-run-plan"],
             capture_output=True,
             text=True,
             check=False,
@@ -253,7 +253,7 @@ class TestCarRlDiagnostics(unittest.TestCase):
                 sys.executable,
                 "-X",
                 "utf8",
-                str(SRC_CAR_RL / "oracle_probe_v6.py"),
+                str(SRC_DIR / "oracle_probe_v6.py"),
                 "--reset-seed0",
                 "2810000",
                 "--dry-run-plan",

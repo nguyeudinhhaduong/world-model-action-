@@ -24,9 +24,6 @@ dev = [
     "matplotlib",
 ]
 
-[tool.setuptools.packages.find]
-where = ["src"]
-
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["src", "src/car_rl", "src/car_rl/legacy_talp10"]
+pythonpath = ["src"]

@@ -20,7 +20,7 @@ from typing import Any
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-REPO = HERE.parents[1]
+REPO = HERE.parent
 if str(HERE) not in sys.path:
     sys.path.insert(0, str(HERE))
 
@@ -70,7 +70,7 @@ def build_protocol_dict(args: argparse.Namespace, source_path: Path) -> dict[str
     resets = list(range(args.reset_seed0, args.reset_seed0 + args.num_resets))
     return {
         "protocol_name": "car_rl_v6_locked_bank_oracle_diagnostic",
-        "prereg_doc": "docs/research/prereg/PREREG_CAR_RL_V6_ORACLE_DIAGNOSTIC_20261204.md",
+        "prereg_doc": "docs/prereg/PREREG_CAR_RL_V6_ORACLE_DIAGNOSTIC_20261204.md",
         "claim_status": "exploratory; diagnostic on development panel (not confirmation)",
         "oracle_labels_used_for_training": False,
         "test_panel_untouched": "2_810_000+",
@@ -700,13 +700,13 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--checkpoint-dir",
         type=Path,
-        default=REPO / "experiments" / "runs" / "kaggle_run_c11_20261103" / "user_outputs" / "talp_c11_v6",
+        default=REPO / "archive" / "c11_v6_baseline" / "kaggle_run_c11_20261103" / "user_outputs" / "talp_c11_v6",
     )
     parser.add_argument("--data-root", type=Path, default=None)
     parser.add_argument(
         "--out-dir",
         type=Path,
-        default=REPO / "experiments" / "logs" / "car_rl_oracle_probe_v6_20261204",
+        default=REPO / "outputs" / "car_rl_oracle_probe_v6",
     )
     parser.add_argument("--datasets", nargs="+", default=list(DEFAULT_DATASETS))
     parser.add_argument("--reset-seed0", type=int, default=DEFAULT_RESET_SEED0)
@@ -746,6 +746,7 @@ def main(argv: list[str] | None = None) -> int:
         {
             "datasets": list(args.datasets),
             "data_root": None if args.data_root is None else str(args.data_root),
+            "data_search": list(c.CFG["data_search"]) + [str(REPO / "data")],
         }
     )
     discovered_root = c.discover_data(disc_cfg, args.out_dir)
