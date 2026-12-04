@@ -1,0 +1,15 @@
+{
+  "experiment_name": "car_rl_v6_oracle_probe_matched_random",
+  "prereg_doc": "docs/prereg/PREREG_CAR_RL_V6_ORACLE_DIAGNOSTIC_20261204.md",
+  "datasets": [
+    "hopper-medium",
+    "hopper-expert",
+    "walker2d-medium"
+  ],
+  "reset_seed0": 16810000,
+  "num_resets": 20,
+  "stages": [20, 150, 350],
+  "run_closed_loop_matched_random": true,
+  "checkpoint_dir": "archive/c11_v6_baseline/kaggle_run_c11_20261103/user_outputs/talp_c11_v6",
+  "out_dir": "outputs/car_rl_oracle_probe_v6"
+}

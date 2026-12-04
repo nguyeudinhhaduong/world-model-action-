@@ -1,12 +1,10 @@
-# Chạy TALP-C11 trên Kaggle
+# Chạy CAR-RL / TALP-C11 trên Kaggle
 
-Các bước dưới đây chạy một smoke trên Hopper-medium với CPU. Sau khi xác nhận dữ liệu và chương trình hoạt động, bạn có thể chuyển sang pilot hoặc full trên GPU. Entry point là [run_talp_c11.py](run_talp_c11.py), dùng [mã mô hình và huấn luyện TALP-C11 v6](../src/car_rl/talp_c11_kaggle.py).
+Các bước dưới đây hướng dẫn chạy smoke/pilot/full cho **TALP-C11 v6** ([src/talp_c11_kaggle.py](../src/talp_c11_kaggle.py)) và chạy chẩn đoán **Locked-Bank Oracle + Matched-Random** ([src/oracle_probe_v6.py](../src/oracle_probe_v6.py)) trên Kaggle Notebook. Xem thêm quy trình đầy đủ tại [docs/PROTOCOL_AND_RUNBOOK.md](../docs/PROTOCOL_AND_RUNBOOK.md).
 
 ## 1. Tạo Notebook và tải mã
 
-Tạo một **Kaggle Notebook** kiểu Python. Bật **Internet** trong **Settings → Session options** để tải mã và cài các dependency cần thiết. Kaggle cung cấp PyTorch sẵn. Runner cài đúng phiên bản Gymnasium, MuJoCo và h5py khi cần. [Tài liệu Kaggle Notebooks](https://www.kaggle.com/docs/notebooks)
-
-Dán cell sau và chạy.
+Tạo một **Kaggle Notebook** kiểu Python, bật **Internet** (và **GPU** nếu chạy pilot/full/probe) trong **Settings → Session options**:
 
 ```bash
 %%bash
@@ -17,15 +15,23 @@ if [ ! -d "$repo/.git" ]; then
 fi
 ```
 
-## 2. Chạy smoke
+## 2. Chạy chẩn đoán Locked-Bank Oracle + Matched-Random (Ưu tiên hiện tại)
 
-Nếu đã có corpus Minari, chọn **Add Input** để gắn thư mục chứa `main_data.hdf5` và `metadata.json`, hoặc ZIP có layout Minari. Smoke chỉ cần `mujoco/hopper/medium-v0`. Chạy cell sau để runner dò dữ liệu trong `/kaggle/input`.
+Sau khi gắn corpus Minari và dataset output chứa checkpoint v6 (`fork-of-world-model`) bằng **Add Input**, chạy:
 
-```python
-!python /tmp/world-model-action/kaggle/run_talp_c11.py --profile smoke --device cpu
+```bash
+!python /tmp/world-model-action/kaggle/run_oracle_probe_v6.py \
+  --datasets hopper-medium hopper-expert walker2d-medium \
+  --num-resets 20 \
+  --device cuda \
+  --run-closed-loop-matched-random
 ```
 
-Nếu chưa có corpus, dùng cell dưới đây để tải đúng tập Hopper-medium từ Farama và chạy smoke. [Hopper-medium trên Minari](https://minari.farama.org/v0.5.3/datasets/mujoco/hopper/medium-v0/)
+Kết quả được ghi ra `/kaggle/working/car_rl_oracle_probe_v6/` (`summary.json`, `SUMMARY.md`, và `<dataset>.json`).
+
+## 3. Chạy smoke / pilot / full TALP-C11 v6
+
+### Smoke trên CPU
 
 ```bash
 %%bash
@@ -38,19 +44,15 @@ fi
 python /tmp/world-model-action/kaggle/run_talp_c11.py --profile smoke --device cpu --data-root "$MINARI_DATASETS_PATH"
 ```
 
-Smoke thành công khi log ghi `Finished complete`. Thư mục `/kaggle/working/talp_c11_v6_smoke/` có `manifest.json` và `hopper-medium.json`. Kết quả gồm **24 rollout** từ 2 seed × 2 reset × 6 mode và dùng để kiểm tra đường chạy.
+Smoke thành công khi log ghi `Finished complete` (24 rollout từ 2 seed × 2 reset × 6 mode).
 
-## 3. Chạy pilot hoặc full
-
-Bật **GPU** trong **Settings → Session options → Accelerator**. Gắn đủ corpus bằng **Add Input** và chạy lại cell tải mã nếu Kaggle khởi động lại phiên. Có thể thêm `--data-root /kaggle/input/...` vào lệnh để chỉ định đúng folder hoặc ZIP. [Cấu hình từng profile](../docs/research/TALP_C11_KAGGLE_RUNBOOK_20261006.md)
+### Pilot hoặc Full trên GPU
 
 ```python
-# Pilot mặc định dùng Hopper, Walker2d, HalfCheetah và Ant ở mức medium.
+# Pilot mặc định: Hopper, Walker2d, HalfCheetah, Ant (medium), 3 seed, 6 reset
 !python /tmp/world-model-action/kaggle/run_talp_c11.py --profile pilot --device cuda
-```
 
-```python
-# Full mặc định dùng 10 dataset. Ví dụ này chỉ chạy Hopper-medium.
+# Full 1 tập ví dụ (Hopper-medium, 8 seed × 100 reset)
 !python /tmp/world-model-action/kaggle/run_talp_c11.py --profile full --device cuda --datasets hopper-medium --out-dir /kaggle/working/talp_c11_full_hopper
 ```
 
@@ -60,28 +62,11 @@ Bật **GPU** trong **Settings → Session options → Accelerator**. Gắn đ�
 | `pilot` | 4 tập medium | 3 | 6 |
 | `full` | 10 tập | 8 | 100 |
 
-Mỗi profile có thư mục output riêng. Khi đổi tập dữ liệu hoặc cấu hình, đặt `--out-dir` mới. Để tiếp tục một lượt đang dở, chạy lại cùng lệnh với cùng source, dữ liệu, cấu hình và phiên bản thư viện. Sang phiên Kaggle mới, lưu output notebook rồi gắn output đó bằng **Add Input** để runner tìm checkpoint tương thích. [Chi tiết checkpoint và resume](../docs/research/TALP_C11_KAGGLE_RUNBOOK_20261006.md)
-
-## Nếu notebook báo lỗi
+## Xử lý sự cố thường gặp
 
 | Dấu hiệu | Cách xử lý |
 |---|---|
-| `Missing Minari datasets` | Mở `data_discovery.json` trong thư mục output, kiểm tra các dataset thiếu và đường dẫn đã dò. Gắn đúng corpus hoặc dùng `--data-root`. |
-| `Ambiguous corpus` | Trỏ `--data-root` đến đúng một folder hoặc ZIP để giữ nguyên nguồn dữ liệu giữa các lần chạy. |
-| `CUDA` không khả dụng | Bật GPU và kiểm tra lại accelerator. Smoke có thể chạy với `--device cpu`. |
-| Checkpoint hoặc signature khác | Dùng cùng source và thông số nếu muốn resume. Khi bắt đầu thí nghiệm mới, chọn `--out-dir` mới. |
-
-## Dùng bản một file
-
-Nếu đã tải [talp_c11_kaggle.py](../src/car_rl/talp_c11_kaggle.py) về máy, có thể dán nguyên file vào một cell Kaggle sau khi gắn corpus. Chạy cell cài biến môi trường dưới đây trước cell source để chọn smoke. Source chạy với profile full theo mặc định trên Kaggle.
-
-```python
-import json
-import os
-
-os.environ["TALP_C11_CFG"] = json.dumps({
-    "profile": "smoke",
-    "device": "cpu",
-    "out_dir": "/kaggle/working/talp_c11_v6_smoke",
-})
-```
+| `Missing Minari datasets` | Mở `data_discovery.json` trong thư mục output để xem đường dẫn đã dò; gắn đúng corpus hoặc truyền `--data-root`. |
+| `Ambiguous corpus` | Trỏ `--data-root` đến đúng một folder hoặc ZIP cố định. |
+| `CUDA` không khả dụng | Kiểm tra Accelerator GPU trong Session options hoặc dùng `--device cpu` cho smoke. |
+| Checkpoint hoặc signature khác | Giữ nguyên source, cấu hình và phiên bản thư viện khi resume; dùng `--out-dir` mới khi chạy thí nghiệm mới. |

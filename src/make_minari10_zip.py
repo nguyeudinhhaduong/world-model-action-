@@ -5,8 +5,8 @@
 (hopper/walker2d/halfcheetah × simple/medium/expert) + ant/medium.
 
 Chạy (máy nào có Internet, cần minari==0.5.3):
-    python src/car_rl/make_minari10_zip.py
-- Tập đã có trong data_minari được dùng lại, thiếu thì tải bằng Minari.
+    python src/make_minari10_zip.py
+- Tập đã có trong data/ được dùng lại, thiếu thì tải bằng Minari.
 - Ghi zip kiểu STORED (HDF5 đã nén sẵn), đọc/ghi theo luồng nên không tốn RAM.
 - Kiểm tra CRC toàn bộ zip và ghi MANIFEST.json (sha256, số episode/transition).
 
@@ -43,9 +43,9 @@ DATASET_IDS = [
 TOP = "minari_mujoco10"
 ON_KAGGLE = Path("/kaggle/working").is_dir()
 HERE = Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()
-PROJECT = HERE.parents[1] if HERE.name == "car_rl" else (HERE.parent if HERE.name == "code" else HERE)
-DATA_ROOT = Path("/kaggle/working/minari_root") if ON_KAGGLE else PROJECT / "data_minari"
-OUT_ZIP = Path("/kaggle/working/minari_mujoco10.zip") if ON_KAGGLE else PROJECT / "archive" / "minari_mujoco10.zip"
+PROJECT = HERE.parent if HERE.name in ("src", "code") else HERE
+DATA_ROOT = Path("/kaggle/working/minari_root") if ON_KAGGLE else PROJECT / "data"
+OUT_ZIP = Path("/kaggle/working/minari_mujoco10.zip") if ON_KAGGLE else PROJECT / "outputs" / "minari_mujoco10.zip"
 
 
 def say(msg: str) -> None:

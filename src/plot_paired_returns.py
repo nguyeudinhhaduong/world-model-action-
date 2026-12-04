@@ -1,5 +1,6 @@
-"""Vẽ các chênh lệch paired return C11 từ kết quả audit đã lưu."""
+"""Vẽ các chênh lệch paired return C11 từ kết quả baseline đã lưu."""
 
+import argparse
 import json
 from pathlib import Path
 
@@ -10,8 +11,8 @@ import matplotlib.pyplot as plt
 from matplotlib.transforms import offset_copy
 
 
-HERE = Path(__file__).resolve().parent
-EXP = HERE.parents[1] / 'experiments' / 'runs'
+REPO = Path(__file__).resolve().parents[1]
+BASELINE = REPO / 'archive' / 'c11_v6_baseline'
 
 
 def plot_panel(ax, labels, series, title, subtitle):
@@ -42,8 +43,17 @@ def plot_panel(ax, labels, series, title, subtitle):
 
 
 def main():
-    gpu_run = EXP / 'kaggle_run_c11_20261103' / 'raw_seed_analysis.json'
-    pilot_run = EXP / 'kaggle_c11_calibration_pilot' / 'audit_results.json'
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        '--out',
+        type=Path,
+        default=REPO / 'docs' / 'figures' / 'c11-paired-returns.png',
+        help='Đường dẫn file ảnh đầu ra',
+    )
+    args = parser.parse_args()
+
+    gpu_run = BASELINE / 'kaggle_run_c11_20261103' / 'raw_seed_analysis.json'
+    pilot_run = BASELINE / 'kaggle_c11_calibration_pilot' / 'audit_results.json'
     gpu = json.loads(gpu_run.read_text(encoding='utf-8'))['datasets']
     pilot = json.loads(pilot_run.read_text(encoding='utf-8'))['datasets']
 
@@ -80,7 +90,8 @@ def main():
              'Điểm là trung bình ghép cặp, thanh là khoảng bootstrap 95% theo training seed.\n'
              'Các so sánh dùng panel development cố định.',
              fontsize=9, color='#465973', linespacing=1.35)
-    fig.savefig(HERE / 'c11-paired-returns.png', dpi=180, facecolor='white')
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(args.out, dpi=180, facecolor='white')
     plt.close(fig)
 
 
