@@ -1,6 +1,6 @@
 # Bối cảnh dự án CAR-RL (trước đây là TALP)
 
-Nguồn sự thật cho lịch sử thí nghiệm là `docs/research/EXPERIMENT_LEDGER.md`. File này tóm tắt ràng buộc và quy ước; nếu mâu thuẫn với ledger hoặc code, tin ledger/code và sửa file này.
+Nguồn sự thật cho lịch sử thí nghiệm là `docs/EXPERIMENT_LEDGER.md` và bản tổng hợp `docs/RESEARCH_SYNTHESIS.md`. File này tóm tắt ràng buộc và quy ước; nếu mâu thuẫn với ledger hoặc code, tin ledger/code và sửa file này.
 
 ## Ràng buộc của người dùng
 
@@ -10,22 +10,25 @@ Nguồn sự thật cho lịch sử thí nghiệm là `docs/research/EXPERIMENT_
 - Mục tiêu: paper hội nghị (người dùng nhắm rank A/B), cần novelty kiểm chứng và so sánh công bằng với GFP/FQL.
 - Truy vết bằng Git + SHA256 source/config/data và source snapshot đi kèm run.
 
-## Code hiện hành (`src/car_rl/`)
+## Code hiện hành (`src/`)
 
 | File | Vai trò |
 |---|---|
-| `src/car_rl/talp_c11_kaggle.py` | Runner standalone C11 v6 cho Kaggle/local |
-| `src/car_rl/talp_c11_calibration_pilot.py` | Pilot hiệu chỉnh factual-TD trên checkpoint v6 |
-| `src/car_rl/probe_talp_c11.py` | Probe oracle khóa candidate bank v4 (lịch sử) |
-| `src/car_rl/legacy_talp10/` | Bộ runner PRO v2.2 và các đối chứng cũ (`talp10_core.py`, `talp10_protocol.py`, `talp10_pro.py`, `talp10_residual_transport.py`, `talp10_bellman_defect.py`) |
+| `src/talp_c11_kaggle.py` | Runner standalone C11 v6 cho Kaggle/local |
+| `src/oracle_probe_v6.py` | Probe locked-bank oracle & matched-random cho checkpoint v6 |
+| `src/ranking_metrics.py` | Pure-NumPy phân rã lỗi & paired bootstrap theo seed |
+| `src/matched_random.py` | Control random khớp edit coverage & L2 perturbation norm |
+| `src/calibration_pilot.py` | Pilot hiệu chỉnh factual-TD trên checkpoint v6 |
+| `src/plot_paired_returns.py` | Vẽ biểu đồ kết quả baseline v6 + pilot |
+| `src/make_minari10_zip.py` | Đóng gói corpus cho Kaggle |
 | `tests/` | Regression tests và diagnostic unit tests (`pytest` / `unittest`) |
-| `src/car_rl/make_minari10_zip.py` | Đóng gói corpus cho Kaggle |
+| `archive/legacy_talp10/` | Bộ runner PRO v2.2 & tests cũ (chỉ lưu trữ) |
 
-Config trong `docs/research/pro_configs/`. Ablation JSON override DEFAULT, không kế thừa pilot; muốn ghép thì gộp thành một JSON.
+Config thí nghiệm mới đặt trong `experiments/configs/`. Output local ghi vào `outputs/` (gitignore).
 
 ## Dữ liệu và benchmark
 
-- Minari MuJoCo 10 tập: hopper/walker2d/halfcheetah × simple/medium/expert + ant-medium. Corpus ở `data_minari/mujoco/`; zip Kaggle ở `archive/minari_mujoco10.zip`.
+- Minari MuJoCo 10 tập: hopper/walker2d/halfcheetah × simple/medium/expert + ant-medium. Corpus local ở `data/`; zip Kaggle ở `outputs/minari_mujoco10.zip`.
 - 10 tập thuộc 4 họ môi trường; các mức chất lượng cùng môi trường **chung initial state/reset**.
 - Tham chiếu SOTA: GFP (ICLR 2026) Appendix C, 1M update, 8 seed, 100 episode/seed; FQL là đối thủ mạnh. Số literature khác budget/split → chỉ để tham khảo.
 

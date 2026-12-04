@@ -18,7 +18,7 @@ Mọi vòng nghiên cứu đi qua 8 cổng dưới đây theo thứ tự. Không
 
 ## Cổng 0 — Định vị (bắt buộc, trước mọi đề xuất)
 
-1. Đọc `docs/research/EXPERIMENT_LEDGER.md` và báo cáo mới nhất mà ledger trỏ tới.
+1. Đọc `docs/EXPERIMENT_LEDGER.md` và `docs/RESEARCH_SYNTHESIS.md`.
 2. Kiểm tra ý tưởng có trùng một dòng đã **REJECTED** không. Nếu trùng cơ chế (dù khác tên), nói rõ ý tưởng mới khác ở đâu và vì sao kết quả lần trước không áp dụng. Không có lý do thì không làm.
 3. Xác định câu hỏi thuộc loại nào: *method* (tăng điểm), *analysis* (giải thích cơ chế, chấp nhận kết quả âm), hay *infrastructure* (protocol, leakage, tốc độ).
 
