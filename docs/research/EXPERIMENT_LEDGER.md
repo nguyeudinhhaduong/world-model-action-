@@ -65,5 +65,6 @@ Khởi tạo ngày 05/10/2026 từ các báo cáo trong `research/`. Số liệu
 | Online reset 13.810.000 | C11 locked-bank oracle/time20 | đã xem, diagnostics only |
 | Online reset 14.810.000–14.810.005 | HalfCheetah full-vs-subset BC | đã xem, baseline only |
 | Online reset 15.810.000–15.810.019 | C11 factual-TD calibration pilot, Hopper-medium/expert | đã dùng, development; không dùng làm untouched confirmation |
+| Online reset 16.810.000–16.810.019 | CAR-RL v6 locked-bank oracle & matched-random dev diagnostic ([PREREG](prereg/PREREG_CAR_RL_V6_ORACLE_DIAGNOSTIC_20261204.md)) | đã đăng ký, chưa chạy; diagnostics only |
 
 Khi dùng block mới, cập nhật bảng này cùng lúc với prereg.
