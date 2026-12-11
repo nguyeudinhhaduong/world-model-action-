@@ -1,6 +1,6 @@
 # Tái lập nghiên cứu Minari trên Kaggle
 
-Studio Lab dùng Git để giữ mã và protocol, dùng máy cá nhân để gửi job, và dùng Kaggle để train. Mỗi job có một dataset, một training seed và một thuật toán. Máy mới cần Git, Python 3.11 trở lên và tài khoản Kaggle của người chạy. GPU của cuộc thi Generalist Gaming Agent đã được kiểm riêng với PyTorch. Các job Minari dưới đây dùng Kaggle thông thường. [Hướng dẫn RTX PRO 6000](../../kaggle/gga-rtx-pro6000/README.md)
+Studio Lab dùng Git để giữ mã và protocol, dùng máy cá nhân để gửi job, và dùng Kaggle để train. Mỗi job có một dataset, một training seed và một thuật toán. Máy mới cần Git, Python 3.11 trở lên và tài khoản Kaggle của người chạy. Các lệnh Minari `smoke` và `train` chỉ yêu cầu `NvidiaRtxPro6000`. Trước khi tải dữ liệu hay cài thư viện, runner kiểm tên GPU bằng `nvidia-smi`. Trainer kiểm lại tên thiết bị JAX trước khi cập nhật trọng số. Tài khoản và notebook Minari cần được Kaggle cấp RTX PRO 6000. Lượt đã xác minh cho cuộc thi Generalist Gaming Agent dùng notebook riêng. [Hướng dẫn RTX PRO 6000](../../kaggle/gga-rtx-pro6000/README.md)
 
 ## Từ máy mới
 
@@ -67,7 +67,9 @@ python kaggle_job.py train --slot 0 --emit job.py
 
 `list` in ánh xạ slot 0–127. `smoke` gửi lượt kiểm tra 8 bước trên GPU, dừng ở bước 4 rồi đọc lại trạng thái optimizer và RNG. `--emit` xuất nội dung script để kiểm tra trước. Để train một cấu hình, dùng lệnh bên dưới với số slot tương ứng. Khi Kaggle trả `complete`, tải output và xem `run/paper_seed.json`. Trường `status` phải là `complete`, `step` phải là `1000000` và `provenance.check_only` phải là `false` mới tính là một seed hoàn tất.
 
-`panel` dùng Kaggle CPU có Internet để đọc đủ 8 tệp HDF5, 8 metadata và kiểm các lệnh native cho 128 cấu hình. Output `panel-preflight.json` ghi hash và lệnh theo từng seed. Để resume job cũ, dùng đúng commit Git đã gửi job đó vì hash toàn bộ protocol nằm trong checkpoint. Lượt Hopper seed 3101 đầu tiên dùng commit `6986c48`.
+`panel` dùng Kaggle CPU có Internet để đọc đủ 8 tệp HDF5, 8 metadata và kiểm các lệnh native cho 128 cấu hình. Output `panel-preflight.json` ghi hash và lệnh theo từng seed. Để resume một lượt PRO 6000, dùng đúng commit Git đã gửi lượt đó vì hash toàn bộ protocol nằm trong checkpoint. Các checkpoint từ T4 thuộc cấu hình cũ.
+
+Trong một lượt Minari, metadata do Kaggle trả về ghi `NvidiaRtxPro6000` trong khi `nvidia-smi` ghi hai Tesla T4. Lượt đó thoát trước bước cài đặt. Dòng `Verified Kaggle GPU` trong log xác nhận phần cứng được cấp, còn trường `provenance.gpu` trong `run/paper_seed.json` xác nhận thiết bị JAX của lượt train hoàn tất.
 
 Ngày 11/12/2026, lần kiểm trên Kaggle phát hiện hai ký tự bị đảo trong hash metadata Walker2d-medium. Sau khi đối chiếu với Git blob ở revision nguồn, chạy lại `panel` đã khớp cả 16 hash và đủ 128 lệnh. Smoke Hopper-medium GFP seed 3101 trên Tesla T4 hoàn tất ở bước 8, artifact ghi `from_step=4` và có hai episode cho mỗi policy Actor và Flow. Notebook full training dùng cùng entrypoint với ngân sách trong protocol. [Metadata nguồn của Walker2d-medium](https://huggingface.co/datasets/farama-minari/mujoco/blob/8e62dc7f7fcb4a19f8f869c65402d4bb60049117/walker2d/medium-v0/data/metadata.json)
 

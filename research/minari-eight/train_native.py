@@ -68,8 +68,8 @@ def main():
 
     backend = jax.default_backend()
     gpu = jax.devices()[0].device_kind
-    if backend != "gpu":
-        raise RuntimeError(f"Expected a Kaggle JAX GPU, got {backend}/{gpu}")
+    if backend != "gpu" or any("RTX PRO 6000" not in device.device_kind.upper() for device in jax.devices()):
+        raise RuntimeError(f"JAX requires RTX PRO 6000, got {backend}/{jax.devices()}")
     family = args.dataset.split("/")[1]
     refs = plan["reference_scores"][family]
     sources = [HERE / name for name in ("train_native.py", "evidence.py", "paper_recipe.py", "requirements.txt")]

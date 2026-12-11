@@ -13,6 +13,16 @@ def run(args, **kwargs):
     subprocess.run([str(arg) for arg in args], check=True, **kwargs)
 
 
+def require_pro6000():
+    report = subprocess.check_output(
+        ["nvidia-smi", "--query-gpu=name", "--format=csv,noheader"], text=True
+    )
+    names = [name.strip() for name in report.splitlines() if name.strip()]
+    if not names or any("RTX PRO 6000" not in name.upper() for name in names):
+        raise RuntimeError(f"RTX PRO 6000 required, Kaggle allocated {names}")
+    print("Verified Kaggle GPU:", ", ".join(names), flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("dataset")
@@ -25,6 +35,7 @@ def main():
     plan = json.loads((source / "protocol.json").read_bytes())
     if args.dataset not in plan["datasets"] or args.seed not in plan["seeds"] or args.arm not in plan["arms"]:
         raise ValueError("Unregistered experiment")
+    require_pro6000()
     os.environ.update(PAPER_SLICE_START=str(time.time()), MINARI_DATASETS_PATH=str(source / "datasets"),
                       WANDB_MODE="disabled", PYTHONUNBUFFERED="1", OMP_NUM_THREADS="1",
                       OPENBLAS_NUM_THREADS="1", MKL_NUM_THREADS="1", MUJOCO_GL="egl")

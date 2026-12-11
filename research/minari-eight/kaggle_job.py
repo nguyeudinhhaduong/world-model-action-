@@ -9,6 +9,7 @@ from uuid import uuid4
 
 
 HERE = Path(__file__).resolve().parent
+GPU_SHAPE = "NvidiaRtxPro6000"
 
 
 def slots():
@@ -45,6 +46,30 @@ out = Path('/kaggle/working')
     return script
 
 
+def submit_pro6000(api, ref, script, sources, seconds):
+    from kagglesdk.kernels.types.kernels_api_service import ApiSaveKernelRequest
+    from kagglesdk.kernels.types.kernels_enums import KernelExecutionType
+
+    request = ApiSaveKernelRequest()
+    request.slug = ref
+    request.new_title = ref.split("/")[-1]
+    request.kernel_type = "notebook"
+    request.language = "python"
+    request.text = json.dumps({
+        "nbformat": 4, "nbformat_minor": 4,
+        "metadata": {"kernelspec": {"name": "python3", "display_name": "Python 3", "language": "python"}},
+        "cells": [{"cell_type": "code", "metadata": {}, "execution_count": None, "outputs": [], "source": script}],
+    })
+    request.is_private = True
+    request.enable_internet = True
+    request.kernel_data_sources = sources
+    request.machine_shape = GPU_SHAPE
+    request.kernel_execution_type = KernelExecutionType.SAVE_AND_RUN_ALL
+    request.session_timeout_seconds = seconds
+    with api.build_kaggle_client() as client:
+        return client.kernels.kernels_api_client.save_kernel(request)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("list", "audit", "panel", "smoke", "train"))
@@ -73,18 +98,21 @@ def main():
     tag = args.mode if args.slot is None else f"{args.mode}-{args.slot:03d}"
     slug = f"minari8-{tag}-{uuid4().hex[:8]}"
     ref = f"{owner}/{slug}"
-    metadata = {
-        "id": ref, "title": slug, "code_file": "job.py", "language": "python", "kernel_type": "script",
-        "is_private": True, "enable_gpu": gpu, "enable_internet": args.mode != "audit",
-        "competition_sources": [], "dataset_sources": [], "kernel_sources": [args.resume_source] if args.resume_source else [],
-    }
-    with tempfile.TemporaryDirectory() as folder:
-        path = Path(folder)
-        (path / "job.py").write_text(script, encoding="utf-8")
-        (path / "kernel-metadata.json").write_text(json.dumps(metadata), encoding="utf-8")
-        print(f"Submitting https://www.kaggle.com/code/{ref}", flush=True)
-        limits = {"audit": "600", "panel": "3600", "smoke": "5400", "train": "43200"}
-        response = api.kernels_push(folder, timeout=limits[args.mode])
+    print(f"Submitting https://www.kaggle.com/code/{ref}", flush=True)
+    if gpu:
+        sources = [args.resume_source] if args.resume_source else []
+        response = submit_pro6000(api, ref, script, sources, 5400 if args.mode == "smoke" else 43200)
+    else:
+        metadata = {
+            "id": ref, "title": slug, "code_file": "job.py", "language": "python", "kernel_type": "script",
+            "is_private": True, "enable_gpu": False, "enable_internet": args.mode == "panel",
+            "competition_sources": [], "dataset_sources": [], "kernel_sources": [],
+        }
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder)
+            (path / "job.py").write_text(script, encoding="utf-8")
+            (path / "kernel-metadata.json").write_text(json.dumps(metadata), encoding="utf-8")
+            response = api.kernels_push(folder, timeout="3600" if args.mode == "panel" else "600")
     if response.error or response.invalid_kernel_sources or not response.version_number:
         raise RuntimeError(f"Kaggle submission failed: {response.error}")
     print(f"{ref}/{response.version_number}")
