@@ -25,7 +25,7 @@
   },
   "metadata_sha256": {
     "mujoco/hopper/medium-v0": "28a2dc4dfa9d152be726b7726eec5c817fa3be984f1b60393cad215625a600b6",
-    "mujoco/walker2d/medium-v0": "41e1b9a5560eaffdc414a97c2ccf004535e50a10dd1855bbb386980e10dc686b",
+    "mujoco/walker2d/medium-v0": "41e1b9a5560eaffdc414a97c2ccf004535e50a10dd1855bbb386980e10cd686b",
     "mujoco/halfcheetah/medium-v0": "c622c34764eb243eaff19a6aa5c3ab75991434c0ad05c42abdf2a53281a4f277",
     "mujoco/hopper/expert-v0": "a7b69aabfd3cffc3dc33a8f04981f0849a452905871e5ec8e1278ce5f22d9071",
     "mujoco/walker2d/expert-v0": "55b661eab8040fbdd68a71bf8c8b2444535be45b286303bc0adb622cde813c7d",

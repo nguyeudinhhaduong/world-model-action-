@@ -17,9 +17,12 @@ def slots():
 
 
 def build(mode, slot, resume_source=None):
-    files = ["audit.py", "hopper-2101.json"] if mode == "audit" else [
-        "train_native.py", "evidence.py", "paper_recipe.py", "requirements.txt", "protocol.json", "train_job.py",
-    ]
+    if mode == "audit":
+        files = ["audit.py", "hopper-2101.json"]
+    elif mode == "panel":
+        files = ["panel_preflight.py", "paper_recipe.py", "protocol.json"]
+    else:
+        files = ["train_native.py", "evidence.py", "paper_recipe.py", "requirements.txt", "protocol.json", "train_job.py"]
     sources = {name: (HERE / name).read_text(encoding="utf-8") for name in files}
     script = """from pathlib import Path
 import subprocess
@@ -32,6 +35,8 @@ out = Path('/kaggle/working')
     script += "for name, source in sources.items():\n    (root / name).write_text(source, encoding='utf-8')\n"
     if mode == "audit":
         script += "subprocess.run([sys.executable, 'audit.py', '--output', str(out / 'audit.json')], cwd=root, check=True)\n"
+    elif mode == "panel":
+        script += "subprocess.run([sys.executable, 'panel_preflight.py'], cwd=root, check=True)\n"
     else:
         args = [*map(str, slots()[slot]), mode]
         if resume_source:
@@ -42,7 +47,7 @@ out = Path('/kaggle/working')
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("list", "audit", "smoke", "train"))
+    parser.add_argument("mode", choices=("list", "audit", "panel", "smoke", "train"))
     parser.add_argument("--slot", type=int, choices=range(len(slots())), metavar="0..127")
     parser.add_argument("--emit", type=Path, help="Write the script without submitting")
     parser.add_argument("--resume-source", metavar="OWNER/SLUG", help="Attach a previous private job's outputs")
@@ -51,8 +56,9 @@ def main():
         for index, row in enumerate(slots()):
             print(index, *row)
         return
-    if (args.mode == "audit") != (args.slot is None):
-        parser.error("smoke/train require a slot, audit takes no slot")
+    gpu = args.mode in ("smoke", "train")
+    if gpu != (args.slot is not None):
+        parser.error("smoke/train require a slot, audit/panel take no slot")
     if args.resume_source and (args.mode != "train" or not re.fullmatch(r"[\w-]+/[\w-]+", args.resume_source)):
         parser.error("--resume-source requires train and OWNER/SLUG")
     script = build(args.mode, args.slot, args.resume_source)
@@ -67,10 +73,9 @@ def main():
     tag = args.mode if args.slot is None else f"{args.mode}-{args.slot:03d}"
     slug = f"minari8-{tag}-{uuid4().hex[:8]}"
     ref = f"{owner}/{slug}"
-    gpu = args.mode != "audit"
     metadata = {
         "id": ref, "title": slug, "code_file": "job.py", "language": "python", "kernel_type": "script",
-        "is_private": True, "enable_gpu": gpu, "enable_internet": gpu,
+        "is_private": True, "enable_gpu": gpu, "enable_internet": args.mode != "audit",
         "competition_sources": [], "dataset_sources": [], "kernel_sources": [args.resume_source] if args.resume_source else [],
     }
     with tempfile.TemporaryDirectory() as folder:
@@ -78,8 +83,9 @@ def main():
         (path / "job.py").write_text(script, encoding="utf-8")
         (path / "kernel-metadata.json").write_text(json.dumps(metadata), encoding="utf-8")
         print(f"Submitting https://www.kaggle.com/code/{ref}", flush=True)
-        response = api.kernels_push(folder, timeout="43200" if gpu else "600")
-    if response.error or not response.version_number:
+        limits = {"audit": "600", "panel": "3600", "smoke": "5400", "train": "43200"}
+        response = api.kernels_push(folder, timeout=limits[args.mode])
+    if response.error or response.invalid_kernel_sources or not response.version_number:
         raise RuntimeError(f"Kaggle submission failed: {response.error}")
     print(f"{ref}/{response.version_number}")
 

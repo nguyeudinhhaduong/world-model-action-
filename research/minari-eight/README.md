@@ -60,11 +60,16 @@ Panel gồm Hopper, Walker2d và HalfCheetah ở mức medium và simple, thêm 
 
 ```sh
 python kaggle_job.py list
+python kaggle_job.py panel
 python kaggle_job.py smoke --slot 0
 python kaggle_job.py train --slot 0 --emit job.py
 ```
 
 `list` in ánh xạ slot 0–127. `smoke` gửi lượt kiểm tra 8 bước trên GPU, dừng ở bước 4 rồi đọc lại trạng thái optimizer và RNG. `--emit` xuất nội dung script để kiểm tra trước. Để train một cấu hình, dùng lệnh bên dưới với số slot tương ứng. Khi Kaggle trả `complete`, tải output và xem `run/paper_seed.json`. Trường `status` phải là `complete`, `step` phải là `1000000` và `provenance.check_only` phải là `false` mới tính là một seed hoàn tất.
+
+`panel` dùng Kaggle CPU có Internet để đọc đủ 8 tệp HDF5, 8 metadata và kiểm các lệnh native cho 128 cấu hình. Output `panel-preflight.json` ghi hash và lệnh theo từng seed. Để resume job cũ, dùng đúng commit Git đã gửi job đó vì hash toàn bộ protocol nằm trong checkpoint. Lượt Hopper seed 3101 đầu tiên dùng commit `6986c48`.
+
+Ngày 11/12/2026, lần kiểm trên Kaggle phát hiện hai ký tự bị đảo trong hash metadata Walker2d-medium. Sau khi đối chiếu với Git blob ở revision nguồn, chạy lại `panel` đã khớp cả 16 hash và đủ 128 lệnh. Smoke Hopper-medium GFP seed 3101 trên Tesla T4 hoàn tất ở bước 8, artifact ghi `from_step=4` và có hai episode cho mỗi policy Actor và Flow. Notebook full training dùng cùng entrypoint với ngân sách trong protocol. [Metadata nguồn của Walker2d-medium](https://huggingface.co/datasets/farama-minari/mujoco/blob/8e62dc7f7fcb4a19f8f869c65402d4bb60049117/walker2d/medium-v0/data/metadata.json)
 
 ```sh
 python kaggle_job.py train --slot 0
