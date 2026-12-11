@@ -1,0 +1,136 @@
+{
+  "upstream": "https://github.com/Simple-Robotics/guided-flow-policy.git",
+  "revision": "1abbd5f0e287caf9bda70e7bc655d0a499ac8401",
+  "datasets": [
+    "mujoco/hopper/medium-v0",
+    "mujoco/walker2d/medium-v0",
+    "mujoco/halfcheetah/medium-v0",
+    "mujoco/hopper/expert-v0",
+    "mujoco/walker2d/expert-v0",
+    "mujoco/hopper/simple-v0",
+    "mujoco/walker2d/simple-v0",
+    "mujoco/halfcheetah/simple-v0"
+  ],
+  "dataset_repository": "farama-minari/mujoco",
+  "dataset_revision": "8e62dc7f7fcb4a19f8f869c65402d4bb60049117",
+  "corpus_sha256": {
+    "mujoco/hopper/medium-v0": "17c1b07d01ce461bb9b2866ad0356c542678b66b886b5ed6c066733a75c52c84",
+    "mujoco/walker2d/medium-v0": "f90c7cf09bb410713422b6e8a4bb554ffc295940491d0ecb8d1974cea2c68e10",
+    "mujoco/halfcheetah/medium-v0": "db46045497395bc621f2b409089e495f0e51a1182e6257f2f319f7d6654f66c5",
+    "mujoco/hopper/expert-v0": "0859f299974a2ebb05d72e0935874773f412ba46a3275a3a13f7977b0caa0c5e",
+    "mujoco/walker2d/expert-v0": "8efa97c5ab759d04ff807b438167644bdb94e255c649948bf1fc9b4f1a9436f5",
+    "mujoco/hopper/simple-v0": "1c513a5e1e0b686190566ac12b5562016955b4863a991d8b1e4b866c31a474a1",
+    "mujoco/walker2d/simple-v0": "7ebd7ae39171b0464ab7fe15f1ece188f04b2a87a1ace407f41510626083ac57",
+    "mujoco/halfcheetah/simple-v0": "604e1937660a57d095ae37bbbcdc7355a69b9f113a0316be065117d1be49145a"
+  },
+  "metadata_sha256": {
+    "mujoco/hopper/medium-v0": "28a2dc4dfa9d152be726b7726eec5c817fa3be984f1b60393cad215625a600b6",
+    "mujoco/walker2d/medium-v0": "41e1b9a5560eaffdc414a97c2ccf004535e50a10dd1855bbb386980e10dc686b",
+    "mujoco/halfcheetah/medium-v0": "c622c34764eb243eaff19a6aa5c3ab75991434c0ad05c42abdf2a53281a4f277",
+    "mujoco/hopper/expert-v0": "a7b69aabfd3cffc3dc33a8f04981f0849a452905871e5ec8e1278ce5f22d9071",
+    "mujoco/walker2d/expert-v0": "55b661eab8040fbdd68a71bf8c8b2444535be45b286303bc0adb622cde813c7d",
+    "mujoco/hopper/simple-v0": "0aae273c3c5e9e6cd49c66ef18b1da3f21b20788b5678beaf859e63c01996579",
+    "mujoco/walker2d/simple-v0": "d8f2fa210aca68b9ed99ec66cf49ce3410ea51d65ca68eea4720ebf2b6783af9",
+    "mujoco/halfcheetah/simple-v0": "03e04d6d47e0bccbeff12716110629e49490744ace2f2311796b5ce578ff5ff3"
+  },
+  "reference_scores": {
+    "hopper": [
+      -20.272305,
+      3234.3
+    ],
+    "walker2d": [
+      1.629008,
+      4592.3
+    ],
+    "halfcheetah": [
+      -280.178953,
+      12135
+    ]
+  },
+  "published_columns": [
+    "FQL",
+    "GFP actor",
+    "GFP VaBC",
+    "VRD-Q",
+    "VRD-R"
+  ],
+  "published_scores": {
+    "mujoco/hopper/medium-v0": [
+      81.9,
+      79.6,
+      78.2,
+      107.3,
+      104.3
+    ],
+    "mujoco/walker2d/medium-v0": [
+      127.6,
+      133.7,
+      126.1,
+      135.6,
+      134.0
+    ],
+    "mujoco/halfcheetah/medium-v0": [
+      100.2,
+      121.3,
+      108.6,
+      117.4,
+      123.9
+    ],
+    "mujoco/hopper/expert-v0": [
+      99.6,
+      103.9,
+      108.8,
+      107.3,
+      101.4
+    ],
+    "mujoco/walker2d/expert-v0": [
+      148.0,
+      149.9,
+      150.8,
+      152.3,
+      151.4
+    ],
+    "mujoco/hopper/simple-v0": [
+      57.2,
+      91.6,
+      87.4,
+      99.1,
+      99.2
+    ],
+    "mujoco/walker2d/simple-v0": [
+      89.4,
+      90.0,
+      89.7,
+      91.5,
+      91.5
+    ],
+    "mujoco/halfcheetah/simple-v0": [
+      59.2,
+      72.5,
+      64.4,
+      71.4,
+      70.3
+    ]
+  },
+  "arms": [
+    "gfp",
+    "fql"
+  ],
+  "steps": 1000000,
+  "batch": 1024,
+  "envs": 10,
+  "episodes": 100,
+  "eval_interval": 200000,
+  "log_interval": 20000,
+  "checkpoint_interval": 20000,
+  "seeds": [
+    3101,
+    3102,
+    3103,
+    3104,
+    3105,
+    3106,
+    3107,
+    3108
+  ]
+}

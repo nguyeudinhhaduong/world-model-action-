@@ -7,10 +7,12 @@ Lượt kiểm tra ngày 11/12/2026 hoàn thành trên **NVIDIA RTX PRO 6000 Bla
 ## Chạy thử
 
 1. Tham gia cuộc thi trên Kaggle bằng tài khoản bạn dùng để chạy notebook.
-2. Tải [run.py](run.py) về máy, cài hoặc cập nhật Kaggle CLI rồi đăng nhập. Nếu đã cấu hình `KAGGLE_API_TOKEN` hoặc thông tin xác thực Kaggle trên máy, có thể dùng lại. [Tài liệu xác thực của Kaggle](https://github.com/Kaggle/kaggle-cli/blob/main/docs/README.md#authentication)
+2. Clone repo, cài hai phiên bản client đã dùng để xác minh lượt chạy và đăng nhập bằng tài khoản Kaggle của bạn. Nếu máy đã có `KAGGLE_API_TOKEN` hoặc thông tin xác thực Kaggle, có thể dùng lại. [Tài liệu xác thực của Kaggle](https://github.com/Kaggle/kaggle-cli/blob/main/docs/README.md#authentication)
 
    ```sh
-   python -m pip install --upgrade kaggle
+   git clone https://github.com/nguyeudinhhaduong/world-model-action-.git
+   cd world-model-action-/kaggle/gga-rtx-pro6000
+   python -m pip install kaggle==2.2.5 kagglesdk==0.1.38
    kaggle auth login
    ```
 

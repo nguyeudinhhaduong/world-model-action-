@@ -1,0 +1,25 @@
+{
+  "dataset": "mujoco/hopper/medium-v0",
+  "seed": 2101,
+  "episodes": 100,
+  "checkpoint_sha256": "78effc23b3a04f792ed806e761638e723645057e8326bc949f5ba43e147cd627",
+  "actor_choices": 51,
+  "frozen_scores": {
+    "Actor": 59.2320622356825,
+    "VaBC": 63.35944768626277,
+    "Paired": 58.41165901322734,
+    "Mean": 60.55000474297408,
+    "Absolute": 59.82018433343317
+  },
+  "gate": 61.03276033788788,
+  "reverse_control": 61.55874958405739,
+  "gaps": {
+    "Actor": 1.8006981022053656,
+    "VaBC": -2.3266873483749
+  },
+  "bonferroni_bootstrap_lower": {
+    "Actor": -2.034149672062185,
+    "VaBC": -5.277160205130596
+  },
+  "advance_to_live_rollout": false
+}

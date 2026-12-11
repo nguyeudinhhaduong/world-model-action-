@@ -1,5 +1,9 @@
 # World Model Action
 
+## Chạy Studio Lab từ máy khác
+
+Máy cá nhân chạy CLI. Kaggle cấp máy và chạy notebook riêng tư. Repo giữ code, protocol, điểm theo episode và chứng minh Lean để người khác kiểm tra. [Thử RTX PRO 6000 cho Generalist Gaming Agent](kaggle/gga-rtx-pro6000/README.md) · [Tái lập thí nghiệm Minari, Lean và ma trận 8 tập × 8 seed](research/minari-eight/README.md)
+
 Dự án nghiên cứu cách **dùng mô hình thế giới để quyết định khi nào nên thay hành động của policy tham chiếu**. Nhánh hiện hành, **TALP-C11**, học từ dữ liệu offline Minari và đánh giá trên MuJoCo. Nhánh **Parallel World RL** thử nghiệm học song song policy và mô hình thế giới trên BabyAI KeyCorridor.
 
 **Kết quả chính.** Trên Hopper-medium, proposal cải thiện **+315,7 raw return** so với behavior cloning (BC) head0 ở cả 8 training seed. Thêm world-model guard chưa cho thấy lợi ích so với proposal trên tập này và làm giảm return trên Hopper-expert và Walker2d-medium. Pilot hiệu chỉnh factual TD dừng theo tiêu chí đã định trước. [Báo cáo nghiên cứu và tiềm năng](docs/research-report.md)
